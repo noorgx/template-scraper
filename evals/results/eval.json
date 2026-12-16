@@ -1,0 +1,569 @@
+{
+ "model": "qwen3.5:4b",
+ "prompt_version": "t1",
+ "generate": {
+  "bookshelf": {
+   "ok": false,
+   "attempts": 4,
+   "errors": [],
+   "last_problems": [
+    "rating is empty on 100% of items",
+    "author values all start with 'by': cut the label with a regex",
+    "in_stock is False on all 40 items: set true_values to the words that mean true"
+   ],
+   "calls": 4,
+   "input": 10826,
+   "output": 13295,
+   "seconds": 173.8,
+   "items": 500,
+   "record_exact": 0.0,
+   "field_accuracy": 0.0,
+   "weak_fields": {
+    "title": 0.0,
+    "author": 0.0,
+    "price": 0.0,
+    "rating": 0.0,
+    "in_stock": 0.0,
+    "url": 0.0
+   },
+   "wall_s": 18.6,
+   "template": null
+  },
+  "hireboard": {
+   "ok": true,
+   "attempts": 2,
+   "errors": [
+    "Ollama returned invalid Template: 1 validation error for Template\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+   ],
+   "last_problems": [],
+   "calls": 2,
+   "input": 4283,
+   "output": 523,
+   "seconds": 7.7,
+   "items": 500,
+   "record_exact": 1.0,
+   "field_accuracy": 1.0,
+   "weak_fields": {},
+   "wall_s": 361.4,
+   "template": {
+    "item_selector": ".job-card",
+    "fields": [
+     {
+      "name": "title",
+      "selector": "h2.job-title a",
+      "attr": "text",
+      "type": "string",
+      "required": true
+     },
+     {
+      "name": "company",
+      "selector": ".meta .company",
+      "attr": "text",
+      "type": "string",
+      "required": true
+     },
+     {
+      "name": "location",
+      "selector": ".meta .loc",
+      "attr": "text",
+      "type": "string",
+      "required": true
+     },
+     {
+      "name": "salary_min",
+      "selector": ".salary",
+      "attr": "text",
+      "regex": "\\$([\\d,]+) -",
+      "type": "integer",
+      "required": true
+     },
+     {
+      "name": "salary_max",
+      "selector": ".salary",
+      "attr": "text",
+      "regex": " - \\$([\\d,]+)",
+      "type": "integer",
+      "required": true
+     },
+     {
+      "name": "posted",
+      "selector": "time[datetime]",
+      "attr": "datetime",
+      "type": "date",
+      "date_format": "%Y-%m-%d",
+      "required": true
+     },
+     {
+      "name": "url",
+      "selector": "h2.job-title a",
+      "attr": "href",
+      "type": "url",
+      "required": true
+     }
+    ],
+    "next_page_selector": ".pager .next",
+    "render": "http"
+   }
+  },
+  "homefinder": {
+   "ok": true,
+   "attempts": 2,
+   "errors": [],
+   "last_problems": [],
+   "calls": 2,
+   "input": 3653,
+   "output": 7084,
+   "seconds": 180.4,
+   "items": 500,
+   "record_exact": 1.0,
+   "field_accuracy": 1.0,
+   "weak_fields": {},
+   "wall_s": 0.0,
+   "template": {
+    "item_selector": ".home",
+    "fields": [
+     {
+      "name": "address",
+      "selector": "a.addr",
+      "attr": "text",
+      "type": "string",
+      "required": true
+     },
+     {
+      "name": "price",
+      "selector": ".price",
+      "attr": "text",
+      "type": "integer",
+      "required": true
+     },
+     {
+      "name": "beds",
+      "selector": "li.beds",
+      "attr": "text",
+      "type": "integer",
+      "required": true
+     },
+     {
+      "name": "baths",
+      "selector": "li.baths",
+      "attr": "text",
+      "type": "integer",
+      "required": true
+     },
+     {
+      "name": "sqft",
+      "selector": "li.sqft",
+      "attr": "text",
+      "type": "integer",
+      "required": true
+     },
+     {
+      "name": "url",
+      "selector": "a.addr",
+      "attr": "href",
+      "type": "url",
+      "required": true
+     }
+    ],
+    "next_page_selector": ".pager a.next",
+    "render": "http"
+   }
+  },
+  "voltmart": {
+   "ok": true,
+   "attempts": 1,
+   "errors": [],
+   "last_problems": [],
+   "calls": 1,
+   "input": 1451,
+   "output": 9039,
+   "seconds": 144.6,
+   "items": 500,
+   "record_exact": 1.0,
+   "field_accuracy": 1.0,
+   "weak_fields": {},
+   "wall_s": 0.0,
+   "template": {
+    "item_selector": ".product",
+    "fields": [
+     {
+      "name": "name",
+      "selector": "a.name",
+      "attr": "text",
+      "type": "string",
+      "required": true
+     },
+     {
+      "name": "price",
+      "selector": "span.was, span.now",
+      "attr": "text",
+      "type": "number",
+      "required": true
+     },
+     {
+      "name": "sale_price",
+      "selector": "span.was + span.now",
+      "attr": "text",
+      "type": "number",
+      "required": false
+     },
+     {
+      "name": "sku",
+      "selector": "[data-sku]",
+      "attr": "data-sku",
+      "type": "string",
+      "required": true
+     },
+     {
+      "name": "stock",
+      "selector": "span.stock",
+      "attr": "text",
+      "regex": "\\d+",
+      "type": "integer",
+      "required": true
+     },
+     {
+      "name": "url",
+      "selector": "a.name",
+      "attr": "href",
+      "type": "url",
+      "required": true
+     }
+    ],
+    "next_page_selector": ".pager a.next",
+    "render": "http"
+   }
+  },
+  "gigguide": {
+   "ok": true,
+   "attempts": 3,
+   "errors": [
+    "Ollama returned invalid Template: 1 validation error for Template\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+   ],
+   "last_problems": [],
+   "calls": 3,
+   "input": 5394,
+   "output": 665,
+   "seconds": 15.5,
+   "items": 500,
+   "record_exact": 1.0,
+   "field_accuracy": 1.0,
+   "weak_fields": {},
+   "wall_s": 161.9,
+   "template": {
+    "item_selector": ".event",
+    "fields": [
+     {
+      "name": "name",
+      "selector": "a > strong",
+      "attr": "text",
+      "type": "string",
+      "required": true
+     },
+     {
+      "name": "date",
+      "selector": "span.when",
+      "attr": "text",
+      "type": "date",
+      "date_format": "%a %d %B %Y",
+      "required": true
+     },
+     {
+      "name": "venue",
+      "selector": "span.where",
+      "attr": "text",
+      "regex": "^([^,]+),\\s*(.+)$",
+      "type": "string",
+      "required": true
+     },
+     {
+      "name": "city",
+      "selector": "span.where",
+      "attr": "text",
+      "regex": ",\\s*([^,]+)$",
+      "type": "string",
+      "required": true
+     },
+     {
+      "name": "price",
+      "selector": "span.from",
+      "attr": "text",
+      "regex": "^From\\s*\\$?([\\d.]+)",
+      "type": "number",
+      "required": true
+     },
+     {
+      "name": "url",
+      "selector": "a[href]",
+      "attr": "href",
+      "type": "url",
+      "required": true
+     }
+    ],
+    "next_page_selector": ".pager a.next",
+    "render": "http"
+   }
+  },
+  "pantry": {
+   "ok": true,
+   "attempts": 4,
+   "errors": [],
+   "last_problems": [],
+   "calls": 4,
+   "input": 7558,
+   "output": 10074,
+   "seconds": 214.8,
+   "items": 500,
+   "record_exact": 1.0,
+   "field_accuracy": 1.0,
+   "weak_fields": {},
+   "wall_s": 0.0,
+   "template": {
+    "item_selector": ".recipe-card",
+    "fields": [
+     {
+      "name": "title",
+      "selector": "a h4",
+      "attr": "text",
+      "type": "string",
+      "required": true
+     },
+     {
+      "name": "author",
+      "selector": "p.by",
+      "attr": "text",
+      "regex": "by\\s+(.+)",
+      "type": "string",
+      "required": true
+     },
+     {
+      "name": "minutes",
+      "selector": "p.time",
+      "attr": "text",
+      "type": "integer",
+      "required": true
+     },
+     {
+      "name": "rating",
+      "selector": "p.score",
+      "attr": "text",
+      "regex": "^\\s*([\\d.]+)\\s+stars",
+      "type": "number",
+      "required": true
+     },
+     {
+      "name": "reviews",
+      "selector": "p.score",
+      "attr": "text",
+      "regex": "^.*\\(([\\d]+).*",
+      "type": "integer",
+      "required": true
+     },
+     {
+      "name": "url",
+      "selector": "a",
+      "attr": "href",
+      "type": "url",
+      "required": true
+     }
+    ],
+    "next_page_selector": ".pager a.next",
+    "render": "http"
+   }
+  }
+ },
+ "drift": {
+  "hireboard": {
+   "detected": true,
+   "problems": [
+    "item_selector matched nothing on 2 of 2 pages",
+    "title is empty on 100% of items",
+    "company is empty on 100% of items",
+    "location is empty on 100% of items",
+    "salary_min is empty on 100% of items",
+    "salary_max is empty on 100% of items",
+    "posted is empty on 100% of items",
+    "url is empty on 100% of items"
+   ],
+   "old_template_on_new": {
+    "items": 500,
+    "record_exact": 0.0,
+    "field_accuracy": 0.0,
+    "weak_fields": {
+     "title": 0.0,
+     "company": 0.0,
+     "location": 0.0,
+     "salary_min": 0.0,
+     "salary_max": 0.0,
+     "posted": 0.0,
+     "url": 0.0
+    }
+   },
+   "repaired": false,
+   "attempts": 3,
+   "errors": [
+    "Ollama returned invalid Template: 1 validation error for Template\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+   ],
+   "last_problems": [
+    "item_selector matched nothing on 2 of 2 pages",
+    "title is empty on 100% of items",
+    "company is empty on 100% of items",
+    "location is empty on 100% of items",
+    "salary_min is empty on 100% of items",
+    "salary_max is empty on 100% of items",
+    "posted is empty on 100% of items",
+    "url is empty on 100% of items"
+   ],
+   "calls": 3,
+   "input": 6039,
+   "output": 631,
+   "seconds": 25.3,
+   "items": 500,
+   "record_exact": 0.0,
+   "field_accuracy": 0.0,
+   "weak_fields": {
+    "title": 0.0,
+    "company": 0.0,
+    "location": 0.0,
+    "salary_min": 0.0,
+    "salary_max": 0.0,
+    "posted": 0.0,
+    "url": 0.0
+   }
+  },
+  "voltmart": {
+   "detected": true,
+   "problems": [
+    "item_selector matched nothing on 2 of 2 pages",
+    "name is empty on 100% of items",
+    "price is empty on 100% of items",
+    "sku is empty on 100% of items",
+    "stock is empty on 100% of items",
+    "url is empty on 100% of items"
+   ],
+   "old_template_on_new": {
+    "items": 500,
+    "record_exact": 0.0,
+    "field_accuracy": 0.1087,
+    "weak_fields": {
+     "name": 0.0,
+     "price": 0.0,
+     "sale_price": 0.652,
+     "sku": 0.0,
+     "stock": 0.0,
+     "url": 0.0
+    }
+   },
+   "repaired": true,
+   "attempts": 1,
+   "errors": [],
+   "last_problems": [],
+   "calls": 1,
+   "input": 2046,
+   "output": 6045,
+   "seconds": 128.1,
+   "items": 500,
+   "record_exact": 1.0,
+   "field_accuracy": 1.0,
+   "weak_fields": {}
+  }
+ },
+ "baseline": {
+  "bookshelf": {
+   "calls": 5,
+   "input": 14758,
+   "output": 7096,
+   "seconds": 96.6,
+   "items": 100,
+   "record_exact": 1.0,
+   "field_accuracy": 1.0,
+   "weak_fields": {}
+  },
+  "hireboard": {
+   "calls": 5,
+   "input": 16812,
+   "output": 9176,
+   "seconds": 221.1,
+   "items": 100,
+   "record_exact": 1.0,
+   "field_accuracy": 1.0,
+   "weak_fields": {}
+  },
+  "homefinder": {
+   "calls": 5,
+   "input": 13469,
+   "output": 7789,
+   "seconds": 136.1,
+   "items": 100,
+   "record_exact": 1.0,
+   "field_accuracy": 1.0,
+   "weak_fields": {}
+  },
+  "voltmart": {
+   "calls": 5,
+   "input": 10467,
+   "output": 7862,
+   "seconds": 169.4,
+   "items": 100,
+   "record_exact": 0.62,
+   "field_accuracy": 0.8733,
+   "weak_fields": {
+    "price": 0.62,
+    "sale_price": 0.62
+   }
+  },
+  "gigguide": {
+   "calls": 5,
+   "input": 11461,
+   "output": 7951,
+   "seconds": 147.0,
+   "items": 100,
+   "record_exact": 1.0,
+   "field_accuracy": 1.0,
+   "weak_fields": {}
+  },
+  "pantry": {
+   "calls": 5,
+   "input": 11592,
+   "output": 7518,
+   "seconds": 166.8,
+   "items": 100,
+   "record_exact": 1.0,
+   "field_accuracy": 1.0,
+   "weak_fields": {}
+  }
+ },
+ "cost": {
+  "assumptions": {
+   "pages_per_site_month": 25000,
+   "generations": 1,
+   "repairs": 1,
+   "tokens_per_generation": [
+    5528,
+    6780
+   ],
+   "tokens_per_repair": [
+    4042,
+    3338
+   ],
+   "tokens_per_page_llm": [
+    2619,
+    1580
+   ]
+  },
+  "by_model": {
+   "claude-opus-5-5": {
+    "template_usd_per_1000_pages": 0.00963,
+    "llm_every_page_usd_per_1000_pages": 42.069
+   },
+   "claude-sonnet-5-5": {
+    "template_usd_per_1000_pages": 0.00481,
+    "llm_every_page_usd_per_1000_pages": 21.035
+   },
+   "claude-haiku-5-5": {
+    "template_usd_per_1000_pages": 0.00024,
+    "llm_every_page_usd_per_1000_pages": 1.052
+   }
+  }
+ }
+}

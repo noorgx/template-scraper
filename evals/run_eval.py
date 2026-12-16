@@ -83,7 +83,7 @@ def tokens(usage: list[Usage]) -> dict:
 def main() -> None:
     mode = os.environ.get("TS_LLM", "replay")
     inner = OllamaLLM(think=os.environ.get("TS_THINK", "1") == "1")
-    llm = ReplayLLM(REC, mode, inner if mode == "record" else None, model=inner.model)
+    llm = ReplayLLM(REC, mode, inner if mode == "record" else None, model=inner.model, think=inner.think)
     out: dict = {
         "model": inner.model,
         "prompt_version": gen.PROMPT_VERSION,
@@ -101,6 +101,9 @@ def main() -> None:
         out["generate"][site] = {
             "ok": res.ok,
             "attempts": len(res.attempts),
+            "errors": res.errors,
+            # What the checks still reported on the last attempt (empty when it passed).
+            "last_problems": res.attempts[-1].report.problems if res.attempts and not res.ok else [],
             **tokens(res.usage),
             **score(got, site),
             "wall_s": round(time.time() - t0, 1),
@@ -126,6 +129,8 @@ def main() -> None:
                 "old_template_on_new": score(old_on_new, site),
                 "repaired": bool(rep and rep.ok),
                 "attempts": len(rep.attempts) if rep else 0,
+                "errors": rep.errors if rep else [],
+                "last_problems": rep.attempts[-1].report.problems if rep and rep.attempts and not rep.ok else [],
                 **tokens(rep.usage if rep else []),
                 **score(got2, site),
             }
@@ -144,6 +149,7 @@ def main() -> None:
             mode,
             OllamaLLM(think=False) if mode == "record" else None,
             model=inner.model,
+            think=False,
         )
         recs, usage = [], []
         for h in p[:BASELINE_PAGES]:
