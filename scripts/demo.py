@@ -33,7 +33,8 @@ for site, kind in SITES.items():
     r = c.post("/api/sites", json={"id": site, "kind": kind, "start_url": urls[0], "sample_urls": urls}).json()
     say(site, "onboard", r.get("ok"), "v", r.get("version"), "attempts", r.get("attempts"), r.get("problems"))
 
-onboarded = [s for s in SITES if c.get(f"/api/sites/{s}").json().get("active_version")]
+active = {s["id"]: s.get("active_version") for s in c.get("/api/sites").json()}
+onboarded = [s for s in SITES if active.get(s)]
 for site in onboarded:
     r = c.post(f"/api/sites/{site}/runs", json={}).json()
     say(site, "run", r.get("runner"), r.get("pages"), r.get("items"), r.get("seconds"), "drift" if r.get("drift") else "ok")
