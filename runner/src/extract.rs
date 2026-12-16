@@ -29,11 +29,24 @@ fn sel(s: &str) -> Result<Selector> {
 impl Compiled {
     pub fn new(template: Template) -> Result<Self> {
         let item = sel(&template.item_selector)?;
-        let next = template.next_page_selector.as_deref().map(sel).transpose()?;
+        let next = template
+            .next_page_selector
+            .as_deref()
+            .map(sel)
+            .transpose()?;
         let mut fields = Vec::new();
         for f in &template.fields {
-            let s = if f.selector.trim().is_empty() { None } else { Some(sel(&f.selector)?) };
-            let r = f.regex.as_deref().map(FancyRegex::new).transpose().with_context(|| format!("bad regex in {}", f.name))?;
+            let s = if f.selector.trim().is_empty() {
+                None
+            } else {
+                Some(sel(&f.selector)?)
+            };
+            let r = f
+                .regex
+                .as_deref()
+                .map(FancyRegex::new)
+                .transpose()
+                .with_context(|| format!("bad regex in {}", f.name))?;
             fields.push((f.clone(), s, r));
         }
         Ok(Self {
@@ -55,6 +68,9 @@ impl Compiled {
     fn raw(&self, item: ElementRef, rule: &FieldRule, s: &Option<Selector>) -> Option<String> {
         let node = match s {
             None => item,
+            // The item itself first, then its descendants: the same order as the Python runner
+            // (lexbor), so a rule like "[data-sku]" on the item element reads the item.
+            Some(s) if s.matches(&item) => item,
             Some(s) => item.select(s).next()?,
         };
         if rule.attr == "text" {
@@ -65,11 +81,16 @@ impl Compiled {
     }
 
     fn map_value(&self, value: String, map: &serde_json::Map<String, Value>) -> String {
-        let as_str = |v: &Value| v.as_str().map(str::to_string).unwrap_or_else(|| v.to_string());
+        let as_str = |v: &Value| {
+            v.as_str()
+                .map(str::to_string)
+                .unwrap_or_else(|| v.to_string())
+        };
         if let Some(v) = map.get(&value) {
             return as_str(v);
         }
-        let words: std::collections::HashSet<&str> = self.word.find_iter(&value).map(|m| m.as_str()).collect();
+        let words: std::collections::HashSet<&str> =
+            self.word.find_iter(&value).map(|m| m.as_str()).collect();
         for (k, v) in map {
             if words.contains(k.as_str()) {
                 return as_str(v);
@@ -81,14 +102,29 @@ impl Compiled {
     fn convert(&self, raw: Option<String>, rule: &FieldRule, rx: &Option<FancyRegex>) -> Value {
         let bool_default = rule.kind == "boolean" && rule.true_values.is_some();
         let Some(mut value) = raw else {
-            return if bool_default { Value::Bool(false) } else { Value::Null };
+            return if bool_default {
+                Value::Bool(false)
+            } else {
+                Value::Null
+            };
         };
         if let Some(rx) = rx {
             match rx.captures(&value).ok().flatten() {
-                None => return if bool_default { Value::Bool(false) } else { Value::Null },
+                None => {
+                    return if bool_default {
+                        Value::Bool(false)
+                    } else {
+                        Value::Null
+                    };
+                }
                 Some(c) => {
                     value = if c.len() > 1 {
-                        (1..c.len()).filter_map(|i| c.get(i)).map(|m| m.as_str()).find(|s| !s.is_empty()).unwrap_or("").to_string()
+                        (1..c.len())
+                            .filter_map(|i| c.get(i))
+                            .map(|m| m.as_str())
+                            .find(|s| !s.is_empty())
+                            .unwrap_or("")
+                            .to_string()
                     } else {
                         c.get(0).map(|m| m.as_str().to_string()).unwrap_or_default()
                     };
@@ -101,18 +137,30 @@ impl Compiled {
         let value = value.trim().to_string();
         match rule.kind.as_str() {
             "boolean" => match &rule.true_values {
-                Some(tv) => Value::Bool(tv.iter().any(|t| value.to_lowercase().contains(&t.to_lowercase()))),
-                None => Value::Bool(matches!(value.to_lowercase().as_str(), "true" | "yes" | "1")),
+                Some(tv) => Value::Bool(
+                    tv.iter()
+                        .any(|t| value.to_lowercase().contains(&t.to_lowercase())),
+                ),
+                None => Value::Bool(matches!(
+                    value.to_lowercase().as_str(),
+                    "true" | "yes" | "1"
+                )),
             },
             "integer" | "number" => {
                 let cleaned = value.replace([',', ' '], "");
-                let Some(m) = self.num.find(&cleaned) else { return Value::Null };
-                let Ok(n) = m.as_str().parse::<f64>() else { return Value::Null };
+                let Some(m) = self.num.find(&cleaned) else {
+                    return Value::Null;
+                };
+                let Ok(n) = m.as_str().parse::<f64>() else {
+                    return Value::Null;
+                };
                 let n = n * rule.multiply.unwrap_or(1.0);
                 if rule.kind == "integer" {
                     Value::Number(Number::from(n.round_ties_even() as i64))
                 } else {
-                    Number::from_f64((n * 100.0).round_ties_even() / 100.0).map(Value::Number).unwrap_or(Value::Null)
+                    Number::from_f64((n * 100.0).round_ties_even() / 100.0)
+                        .map(Value::Number)
+                        .unwrap_or(Value::Null)
                 }
             }
             "date" => match &rule.date_format {
@@ -123,7 +171,11 @@ impl Compiled {
                 None => Value::Null,
             },
             _ => {
-                if value.is_empty() { Value::Null } else { Value::String(value) }
+                if value.is_empty() {
+                    Value::Null
+                } else {
+                    Value::String(value)
+                }
             }
         }
     }
@@ -134,7 +186,12 @@ impl Compiled {
             .map(|item| {
                 self.fields
                     .iter()
-                    .map(|(rule, s, rx)| (rule.name.clone(), self.convert(self.raw(item, rule, s), rule, rx)))
+                    .map(|(rule, s, rx)| {
+                        (
+                            rule.name.clone(),
+                            self.convert(self.raw(item, rule, s), rule, rx),
+                        )
+                    })
                     .collect()
             })
             .collect()
@@ -143,7 +200,10 @@ impl Compiled {
     pub fn next_page(&self, html: &str) -> Option<String> {
         let s = self.next.as_ref()?;
         let doc = Html::parse_document(html);
-        doc.select(s).next().and_then(|n| n.value().attr("href")).map(str::to_string)
+        doc.select(s)
+            .next()
+            .and_then(|n| n.value().attr("href"))
+            .map(str::to_string)
     }
 }
 
@@ -157,8 +217,44 @@ pub fn fill_rates(records: &[Record], fields: &[FieldRule]) -> HashMap<String, f
     fields
         .iter()
         .map(|f| {
-            let filled = records.iter().filter(|r| r.get(&f.name).is_some_and(|v| !v.is_null() && v != "")).count();
-            (f.name.clone(), if records.is_empty() { 0.0 } else { filled as f64 / records.len() as f64 })
+            let filled = records
+                .iter()
+                .filter(|r| r.get(&f.name).is_some_and(|v| !v.is_null() && v != ""))
+                .count();
+            (
+                f.name.clone(),
+                if records.is_empty() {
+                    0.0
+                } else {
+                    filled as f64 / records.len() as f64
+                },
+            )
         })
         .collect()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_rule_matching_the_item_itself_reads_the_item_first() {
+        let t: Template = serde_json::from_value(serde_json::json!({
+            "item_selector": ".product",
+            "fields": [{ "name": "sku", "selector": "[data-sku]", "attr": "data-sku" }]
+        }))
+        .unwrap();
+        let c = Compiled::new(t).unwrap();
+        let html = r#"<div class="product" data-sku="A1"><span data-sku="B2">x</span></div><div class="product" data-sku="C3"><b>y</b></div>"#;
+        let skus: Vec<_> = c
+            .extract(html)
+            .iter()
+            .map(|r| r["sku"].as_str().unwrap().to_string())
+            .collect();
+        assert_eq!(
+            skus,
+            ["A1", "C3"],
+            "same order as the Python runner (lexbor)"
+        );
+    }
 }

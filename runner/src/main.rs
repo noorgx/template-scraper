@@ -29,7 +29,9 @@ struct Cli {
 
 #[derive(Subcommand)]
 enum Cmd {
-    Files { paths: Vec<PathBuf> },
+    Files {
+        paths: Vec<PathBuf>,
+    },
     Urls {
         #[arg(long)]
         urls_file: PathBuf,
@@ -78,7 +80,9 @@ async fn fetch(c: &reqwest::Client, url: &str) -> Result<String> {
 #[tokio::main]
 async fn main() -> Result<()> {
     let cli = Cli::parse();
-    let template: Template = serde_json::from_str(&fs::read_to_string(&cli.template).context("read template")?).context("parse template")?;
+    let template: Template =
+        serde_json::from_str(&fs::read_to_string(&cli.template).context("read template")?)
+            .context("parse template")?;
     if template.render == "browser" {
         bail!("this template needs a browser (render=browser); use the Python runner");
     }
@@ -88,20 +92,44 @@ async fn main() -> Result<()> {
         Cmd::Files { paths } => paths
             .iter()
             .map(|p| match fs::read_to_string(p) {
-                Ok(html) => Page { source: p.display().to_string(), records: compiled.extract(&html), error: None },
-                Err(e) => Page { source: p.display().to_string(), records: vec![], error: Some(e.to_string()) },
+                Ok(html) => Page {
+                    source: p.display().to_string(),
+                    records: compiled.extract(&html),
+                    error: None,
+                },
+                Err(e) => Page {
+                    source: p.display().to_string(),
+                    records: vec![],
+                    error: Some(e.to_string()),
+                },
             })
             .collect(),
-        Cmd::Urls { urls_file, concurrency } => {
+        Cmd::Urls {
+            urls_file,
+            concurrency,
+        } => {
             let c = client()?;
-            let urls: Vec<String> = fs::read_to_string(urls_file)?.lines().map(str::trim).filter(|l| !l.is_empty()).map(String::from).collect();
+            let urls: Vec<String> = fs::read_to_string(urls_file)?
+                .lines()
+                .map(str::trim)
+                .filter(|l| !l.is_empty())
+                .map(String::from)
+                .collect();
             stream::iter(urls)
                 .map(|u| {
                     let (c, compiled) = (c.clone(), compiled.clone());
                     async move {
                         match fetch(&c, &u).await {
-                            Ok(html) => Page { records: compiled.extract(&html), source: u, error: None },
-                            Err(e) => Page { source: u, records: vec![], error: Some(e.to_string()) },
+                            Ok(html) => Page {
+                                records: compiled.extract(&html),
+                                source: u,
+                                error: None,
+                            },
+                            Err(e) => Page {
+                                source: u,
+                                records: vec![],
+                                error: Some(e.to_string()),
+                            },
                         }
                     }
                 })
@@ -119,10 +147,23 @@ async fn main() -> Result<()> {
                 }
                 match fetch(&c, &u).await {
                     Ok(html) => {
-                        url = compiled.next_page(&html).map(|href| reqwest::Url::parse(&u).and_then(|b| b.join(&href)).map(|x| x.to_string()).unwrap_or(href));
-                        out.push(Page { records: compiled.extract(&html), source: u, error: None });
+                        url = compiled.next_page(&html).map(|href| {
+                            reqwest::Url::parse(&u)
+                                .and_then(|b| b.join(&href))
+                                .map(|x| x.to_string())
+                                .unwrap_or(href)
+                        });
+                        out.push(Page {
+                            records: compiled.extract(&html),
+                            source: u,
+                            error: None,
+                        });
                     }
-                    Err(e) => out.push(Page { source: u, records: vec![], error: Some(e.to_string()) }),
+                    Err(e) => out.push(Page {
+                        source: u,
+                        records: vec![],
+                        error: Some(e.to_string()),
+                    }),
                 }
             }
             out
@@ -130,7 +171,11 @@ async fn main() -> Result<()> {
     };
     let seconds = started.elapsed().as_secs_f64();
 
-    let mut sink: Box<dyn Write> = if cli.out == "-" { Box::new(std::io::sink()) } else { Box::new(std::io::BufWriter::new(fs::File::create(&cli.out)?)) };
+    let mut sink: Box<dyn Write> = if cli.out == "-" {
+        Box::new(std::io::sink())
+    } else {
+        Box::new(std::io::BufWriter::new(fs::File::create(&cli.out)?))
+    };
     let mut all: Vec<Record> = Vec::new();
     for p in &pages {
         for r in &p.records {
@@ -141,8 +186,18 @@ async fn main() -> Result<()> {
         all.extend(p.records.iter().cloned());
     }
     sink.flush()?;
-    let errors: Vec<_> = pages.iter().filter_map(|p| p.error.as_ref().map(|e| json!({"source": p.source, "error": e}))).collect();
-    let empty_pages = pages.iter().filter(|p| p.error.is_none() && p.records.is_empty()).count();
+    let errors: Vec<_> = pages
+        .iter()
+        .filter_map(|p| {
+            p.error
+                .as_ref()
+                .map(|e| json!({"source": p.source, "error": e}))
+        })
+        .collect();
+    let empty_pages = pages
+        .iter()
+        .filter(|p| p.error.is_none() && p.records.is_empty())
+        .count();
     println!(
         "{}",
         json!({
