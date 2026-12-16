@@ -62,3 +62,13 @@ def test_onboard_run_drift_repair(svc, testweb):
         assert c.execute("select count(*), max(status) from drift_events").fetchone() == (1, "repaired")
         assert c.execute("select string_agg(status, ',' order by version) from templates").fetchone()[0] == "retired,active"
     httpx.post(f"{testweb}/_admin/reset")
+
+
+def test_running_a_site_without_an_active_template_is_a_409_not_a_500():
+    from fastapi.testclient import TestClient
+
+    from template_scraper.api import app
+
+    with TestClient(app) as client:
+        r = client.post("/api/sites/never-onboarded/runs", json={})
+    assert r.status_code == 409, r.text

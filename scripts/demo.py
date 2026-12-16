@@ -33,10 +33,12 @@ for site, kind in SITES.items():
     r = c.post("/api/sites", json={"id": site, "kind": kind, "start_url": urls[0], "sample_urls": urls}).json()
     say(site, "onboard", r.get("ok"), "v", r.get("version"), "attempts", r.get("attempts"), r.get("problems"))
 
-for site in SITES:
+onboarded = [s for s in SITES if c.get(f"/api/sites/{s}").json().get("active_version")]
+for site in onboarded:
     r = c.post(f"/api/sites/{site}/runs", json={}).json()
     say(site, "run", r.get("runner"), r.get("pages"), r.get("items"), r.get("seconds"), "drift" if r.get("drift") else "ok")
 
+REDESIGN = [s for s in REDESIGN if s in onboarded]
 for site in REDESIGN:
     httpx.post(f"{HOST_WEB}/_admin/layout", json={"site": site, "layout": "v2"})
 for site in REDESIGN:

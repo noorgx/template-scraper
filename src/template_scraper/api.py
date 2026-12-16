@@ -5,7 +5,7 @@ from __future__ import annotations
 import os
 from contextlib import asynccontextmanager
 
-from fastapi import FastAPI, Request
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import JSONResponse, Response
 from prometheus_client import CONTENT_TYPE_LATEST, Counter, generate_latest
 from psycopg.rows import dict_row
@@ -119,6 +119,8 @@ def site(site_id: str, request: Request):
 @app.post("/api/sites/{site_id}/runs")
 def run(site_id: str, body: RunIn, request: Request):
     s = svc(request)
+    if s.active(site_id) is None:
+        raise HTTPException(409, f"site {site_id!r} has no active template: onboarding has not passed the checks yet")
     urls = body.urls or s.crawl_urls(site_id, body.max_pages)
     out = s.run(site_id, urls, body.runner)
     RUNS.labels(out["runner"], str(bool(out["drift"])).lower()).inc()
