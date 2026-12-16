@@ -90,7 +90,7 @@ class OllamaLLM:
         self,
         model: str = "qwen3.5:4b",
         base_url: str = "http://127.0.0.1:11437",
-        timeout: float = 300.0,
+        timeout: float = 600.0,
         think: bool = False,
     ):
         self.model = model
@@ -147,6 +147,7 @@ class ReplayLLM:
         mode: str = "replay",
         inner: LLM | None = None,
         model: str | None = None,
+        think: bool | None = None,
     ):
         if mode not in ("record", "replay"):
             raise ValueError(mode)
@@ -154,6 +155,8 @@ class ReplayLLM:
             raise ValueError("record mode needs an inner adapter")
         self.path, self.mode, self.inner = Path(path), mode, inner
         self.model = model or (inner.model if inner else "replay")
+        self._think = bool(getattr(inner, "think", False)) if think is None else think
+        self._temperature = 0.0
         self._lock = threading.Lock()
         self._cache: dict[str, dict] = {}
         if self.path.exists():
@@ -162,16 +165,46 @@ class ReplayLLM:
                     row = json.loads(line)
                     self._cache[row["key"]] = row
 
+    # Settings the generation loop changes between attempts. Kept here (so replay builds the same
+    # keys as the recording run) and passed on to the wrapped model when there is one.
+    @property
+    def think(self) -> bool:
+        return self._think
+
+    @think.setter
+    def think(self, value: bool) -> None:
+        self._think = value
+        if self.inner is not None and hasattr(self.inner, "think"):
+            self.inner.think = value  # type: ignore[attr-defined]
+
+    @property
+    def temperature(self) -> float:
+        return self._temperature
+
+    @temperature.setter
+    def temperature(self, value: float) -> None:
+        self._temperature = value
+        if self.inner is not None and hasattr(self.inner, "temperature"):
+            self.inner.temperature = value  # type: ignore[attr-defined]
+
     def key(self, step: str, system: str, user: str, schema: type[BaseModel]) -> str:
-        raw = json.dumps([self.model, step, system, user, schema.__name__], ensure_ascii=False)
+        # Settings are part of the key: a retry without thinking is a different call.
+        settings = [self.think, self.temperature] if (self.think or self.temperature) else []
+        # The output schema is part of the key too: a changed schema must not reuse old answers.
+        shape = hashlib.sha256(json.dumps(schema.model_json_schema(), sort_keys=True).encode()).hexdigest()[:12]
+        raw = json.dumps([self.model, step, system, user, schema.__name__, shape, *settings], ensure_ascii=False)
         return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:24]
 
     def structured(self, step: str, system: str, user: str, schema: type[T]) -> tuple[T, Usage]:
         k = self.key(step, system, user, schema)
         row = self._cache.get(k)
         if row is not None:
-            u = row["usage"]
-            return schema.model_validate(row["output"]), Usage(model=self.model, step=step, **u)
+            try:
+                return schema.model_validate(row["output"]), Usage(model=self.model, step=step, **row["usage"])
+            except ValidationError as e:
+                if self.mode == "replay":
+                    raise LLMError(f"recorded {schema.__name__} no longer valid: {e}") from e
+                # Record mode: ask the model again.
         if self.mode == "replay":
             raise LLMError(f"no recording for {step} ({k}); run with TS_LLM=record")
         assert self.inner is not None

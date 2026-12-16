@@ -42,11 +42,13 @@ SCHEMAS: dict[str, TargetSchema] = {
                 name="salary_min",
                 type="integer",
                 description="lower end of the yearly salary in USD, full number e.g. 120000",
+                min=10_000,
             ),
             F(
                 name="salary_max",
                 type="integer",
                 description="upper end of the yearly salary in USD, full number",
+                min=10_000,
             ),
             F(name="posted", type="date", description="date posted, ISO YYYY-MM-DD"),
             F(name="url", type="url", description="link to the job page"),

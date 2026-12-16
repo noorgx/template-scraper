@@ -51,3 +51,26 @@ def test_repair_prompt_carries_the_old_template_and_the_problems():
     )
     assert res.ok
     assert "article.product_pod" in llm.prompts[0] and "matched nothing" in llm.prompts[0]
+
+
+def test_a_failed_model_call_is_one_attempt_not_the_end():
+    from template_scraper.llm import LLMError
+
+    class Flaky(ScriptedLLM):
+        def structured(self, step, system, user, schema):
+            if not self.prompts:
+                self.prompts.append(user)
+                raise LLMError("timed out")
+            return super().structured(step, system, user, schema)
+
+    res = gen.generate(Flaky(ref("bookshelf-v1")), SCHEMAS["books"], samples())
+    assert res.ok and res.errors == ["timed out"]
+
+
+def test_an_invalid_selector_is_a_problem_for_the_model_not_a_crash():
+    bad = ref("bookshelf-v1").model_copy(deep=True)
+    bad.fields[0].selector = "h3 >> a"
+    llm = ScriptedLLM(bad, ref("bookshelf-v1"))
+    res = gen.generate(llm, SCHEMAS["books"], samples())
+    assert res.ok and len(res.attempts) == 2
+    assert "is not valid CSS" in llm.prompts[1]

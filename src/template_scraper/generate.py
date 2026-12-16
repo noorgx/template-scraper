@@ -48,6 +48,7 @@ class Attempt:
 class Result:
     template: Template | None
     attempts: list[Attempt] = field(default_factory=list)
+    errors: list[str] = field(default_factory=list)
 
     @property
     def ok(self) -> bool:
@@ -113,6 +114,53 @@ def _cut_numbers(template: Template, html: str, schema: TargetSchema) -> list[st
     return out
 
 
+def _cut_text(template: Template, html: str, schema: TargetSchema) -> list[str]:
+    """Text the regex stopped too early: raw "by Gita Ferreira", captured "Gita"."""
+    from selectolax.lexbor import LexborHTMLParser
+
+    text = {f.name for f in schema.fields if f.type == "string"}
+    out = []
+    for r in template.fields:
+        if r.name not in text or not r.regex:
+            continue
+        items = LexborHTMLParser(html).css(template.item_selector)[:8]
+        cut, example = 0, None
+        for item in items:
+            raw = raw_value(item, r) or ""
+            got = convert(raw, r)
+            if not isinstance(got, str) or not got:
+                continue
+            at = raw.find(got)
+            rest = raw[at + len(got) :] if at >= 0 else ""
+            # The value goes on with more words right after the capture.
+            if re.match(r"^ \w", rest):
+                cut += 1
+                example = example or (raw, got)
+        if items and cut >= 0.8 * len(items):
+            out.append(
+                f"{r.name}: regex {r.regex!r} captured {example[1]!r} from {example[0]!r}: the value goes on; widen the group to the end"
+            )
+    return out
+
+
+def bad_selectors(template: Template) -> list[str]:
+    """Selectors the parser rejects: reported as problems instead of crashing the run."""
+    from selectolax.lexbor import LexborHTMLParser
+
+    probe = LexborHTMLParser("<html><body><div></div></body></html>")
+    out = []
+    for name, sel in [("item_selector", template.item_selector), ("next_page_selector", template.next_page_selector or "")] + [
+        (r.name, r.selector) for r in template.fields
+    ]:
+        if not sel.strip():
+            continue
+        try:
+            probe.css_first(sel)
+        except Exception:  # noqa: BLE001 - selectolax raises its own error type
+            out.append(f"{name}: {sel!r} is not valid CSS")
+    return out
+
+
 def _enforce(template: Template, schema: TargetSchema) -> Template:
     # Types and required flags come from the schema, not from the model.
     by_name = {f.name: f for f in schema.fields}
@@ -138,24 +186,48 @@ def _feedback(attempt: Attempt, samples: list[str]) -> str:
 
 def _loop(llm: LLM, step: str, first_prompt: str, samples: list[str], schema: TargetSchema) -> Result:
     result = Result(template=None)
+    thinking = getattr(llm, "think", None)
     prompt = first_prompt
     for n in range(MAX_ATTEMPTS):
         if hasattr(llm, "temperature"):
             llm.temperature = 0.0 if n == 0 else 0.6  # type: ignore[attr-defined]
         try:
             template, usage = llm.structured(step, SYSTEM, prompt, Template)
-        except LLMError:
-            break
+        except LLMError as e:
+            # A timeout or malformed output is one failed attempt, not the end of the loop. A model
+            # that thinks can think until the timeout: the next attempt answers without thinking.
+            result.errors.append(str(e)[:300])
+            if getattr(llm, "think", False):
+                llm.think = False  # type: ignore[attr-defined]
+            continue
         template = _enforce(template, schema)
+        invalid = bad_selectors(template)
+        if invalid:
+            report = Report(pages=len(samples), items=0, fill={}, problems=invalid)
+            attempt = Attempt(template, report, usage)
+            result.attempts.append(attempt)
+            prompt = (
+                first_prompt
+                + "\n\n"
+                + f"Your template:\n{template.model_dump_json(exclude_none=True)}\n\nProblems:\n- "
+                + "\n- ".join(invalid)
+                + "\n\nWrite a corrected template."
+            )
+            continue
         pages = [extract(h, template) for h in samples]
         report = check(pages, template, schema)
         report.problems.extend(_cut_numbers(template, samples[0], schema))
+        report.problems.extend(_cut_text(template, samples[0], schema))
         attempt = Attempt(template, report, usage)
         result.attempts.append(attempt)
         if attempt.report.ok:
             result.template = template
+            if thinking is not None:
+                llm.think = thinking  # type: ignore[attr-defined]
             return result
         prompt = first_prompt + "\n\n" + _feedback(attempt, samples)
+    if thinking is not None:
+        llm.think = thinking  # type: ignore[attr-defined]
     merged = _merge(result.attempts, samples, schema)
     if merged is not None:
         result.template = merged
@@ -196,6 +268,7 @@ def _merge(attempts: list[Attempt], samples: list[str], schema: TargetSchema) ->
     )
     report = check([extract(h, t) for h in samples], t, schema)
     report.problems.extend(_cut_numbers(t, samples[0], schema))
+    report.problems.extend(_cut_text(t, samples[0], schema))
     return t if report.ok else None
 
 

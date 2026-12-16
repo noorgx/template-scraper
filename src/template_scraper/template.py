@@ -13,9 +13,12 @@ FieldType = Literal["string", "integer", "number", "boolean", "date", "url"]
 class FieldRule(BaseModel):
     name: str = Field(description="Output field name from the target schema")
     selector: str = Field(description="CSS selector relative to the item element; empty string means the item element itself")
+    # One attribute name only: a small model otherwise packs other keys into it ("text.regex ...").
     attr: str = Field(
         default="text",
-        description='"text" for the element text, or an attribute name such as href, title, class, datetime, data-sku',
+        pattern=r"^[A-Za-z_][-A-Za-z0-9_:]*$",
+        description='"text" for the element text, or ONE attribute name such as href, title, class, datetime, data-sku. '
+        "Put regex, map and type in their own keys.",
     )
     regex: str | None = Field(
         default=None,
@@ -59,6 +62,9 @@ class TargetField(BaseModel):
     type: FieldType
     description: str
     required: bool = True
+    # Plausible range for numbers (a yearly salary is not 85): catches a missing "multiply".
+    min: float | None = None
+    max: float | None = None
 
 
 class TargetSchema(BaseModel):
