@@ -9,3 +9,5 @@ node_modules/
 dist/
 artifacts/
 evals/rendered/
+.terraform/
+*.tfstate*

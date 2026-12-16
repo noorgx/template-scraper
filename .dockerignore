@@ -1,0 +1,9 @@
+.venv
+web/node_modules
+web/dist
+runner/target
+artifacts
+.git
+.env
+evals/rendered
+**/__pycache__

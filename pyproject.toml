@@ -3,7 +3,7 @@ name = "template-scraper"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 dependencies = [
     "anthropic>=2.21.0",
     "fastapi>=0.168.1",
@@ -33,7 +33,7 @@ dev = [
 
 [tool.ruff]
 line-length = 130
-target-version = "py313"
+target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
@@ -48,3 +48,5 @@ pythonpath = ["tests"]
 "src/template_scraper/generate.py" = ["E501"]
 "src/template_scraper/testweb.py" = ["E501"]
 "scripts/generate_sites.py" = ["E501"]
+"scripts/generate_diagrams.py" = ["E501"]
+"scripts/bench_runners.py" = ["E501"]

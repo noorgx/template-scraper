@@ -203,9 +203,11 @@ def llm_from_env(env: dict[str, str]) -> LLM:
     if kind == "claude":
         return ClaudeLLM(model=model or "claude-opus-5-5")
     if kind == "ollama":
+        # Templates are written once per layout, so the model may think first (TS_THINK=0 turns it off).
         return OllamaLLM(
             model=model or "qwen3.5:4b",
             base_url=env.get("OLLAMA_URL", "http://127.0.0.1:11437"),
+            think=env.get("TS_THINK", "1") == "1",
         )
     if kind == "record":
         inner: LLM = (

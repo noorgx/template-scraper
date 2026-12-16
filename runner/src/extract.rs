@@ -147,13 +147,9 @@ impl Compiled {
     }
 }
 
-/// strptime and chrono share most directives; this covers the ones Python accepts and chrono spells differently.
+/// strptime and chrono share most directives; this maps the one Python accepts that chrono spells differently.
 fn py_to_chrono(fmt: &str) -> String {
-    let mut out = fmt.to_string();
-    for (py, ch) in [("%-d", "%e")] {
-        out = out.replace(py, ch);
-    }
-    out
+    fmt.replace("%-d", "%e")
 }
 
 /// Per-field fill rates over a run: the drift signal.

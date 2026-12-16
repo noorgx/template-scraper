@@ -8,6 +8,36 @@ services:
     volumes: [db:/var/lib/postgresql/data]
     healthcheck: { test: ["CMD-SHELL", "pg_isready -U ts"], interval: 3s, retries: 20 }
 
+  # The test web: 6 invented sites, layouts switchable to simulate a redesign.
+  testweb:
+    build: .
+    command: ["uvicorn", "template_scraper.testweb:app", "--host", "0.0.0.0", "--port", "8090"]
+    ports: ["8090:8090"]
+
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://ts:ts_local_only@db:5432/ts
+      TS_LLM: ${TS_LLM:-ollama}
+      OLLAMA_URL: http://ollama:11434
+    ports: ["8010:8000"]
+    depends_on: { db: { condition: service_healthy } }
+
+  worker:
+    build: .
+    command: ["python", "-m", "template_scraper.worker"]
+    environment:
+      DATABASE_URL: postgresql://ts:ts_local_only@db:5432/ts
+      TS_LLM: ${TS_LLM:-ollama}
+      OLLAMA_URL: http://ollama:11434
+    depends_on: { db: { condition: service_healthy } }
+
+  web:
+    build: web
+    environment: { API_UPSTREAM: "http://api:8000" }
+    ports: ["5190:80"]
+    depends_on: [api]
+
   ollama:
     image: ollama/ollama:latest
     profiles: [llm]

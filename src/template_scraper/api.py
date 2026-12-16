@@ -126,6 +126,17 @@ def run(site_id: str, body: RunIn, request: Request):
     return out
 
 
+@app.get("/api/eval")
+def eval_results():
+    from .report import EVAL
+
+    if not EVAL.exists():
+        return problem(404, "no eval results yet: run evals/run_eval.py")
+    import json
+
+    return json.loads(EVAL.read_text())
+
+
 @app.get("/api/report")
 def report(request: Request):
     """Cost per 1,000 pages: templates (model tokens per site and repair) vs a model on every page."""
