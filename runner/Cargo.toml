@@ -1,0 +1,23 @@
+[package]
+name = "template-runner"
+version = "0.1.0"
+edition = "2024"
+description = "Applies an extraction template to many pages: no model calls, just selectors and rules"
+license = "MIT"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+clap = { version = "4", features = ["derive"] }
+fancy-regex = "0.14"
+futures = "0.3"
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+scraper = "0.23"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+
+[profile.release]
+lto = true
+codegen-units = 1

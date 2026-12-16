@@ -1,0 +1,42 @@
+{
+ "item_selector": "div.job-card",
+ "next_page_selector": "a.next",
+ "fields": [
+  {
+   "name": "title",
+   "selector": ".job-title a"
+  },
+  {
+   "name": "company",
+   "selector": ".company"
+  },
+  {
+   "name": "location",
+   "selector": ".loc"
+  },
+  {
+   "name": "salary_min",
+   "selector": ".salary",
+   "regex": "\\$([\\d,]+) -",
+   "type": "integer"
+  },
+  {
+   "name": "salary_max",
+   "selector": ".salary",
+   "regex": "- \\$([\\d,]+)",
+   "type": "integer"
+  },
+  {
+   "name": "posted",
+   "selector": "time",
+   "attr": "datetime",
+   "type": "date"
+  },
+  {
+   "name": "url",
+   "selector": ".job-title a",
+   "attr": "href",
+   "type": "url"
+  }
+ ]
+}

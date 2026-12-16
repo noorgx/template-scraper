@@ -1,0 +1,37 @@
+{
+ "item_selector": "section.tile",
+ "next_page_selector": "a.next",
+ "fields": [
+  {
+   "name": "name",
+   "selector": "h3 a"
+  },
+  {
+   "name": "price",
+   "selector": "span.list",
+   "type": "number"
+  },
+  {
+   "name": "sale_price",
+   "selector": "span.deal",
+   "type": "number",
+   "required": false
+  },
+  {
+   "name": "sku",
+   "selector": ".code",
+   "regex": "SKU (\\S+)"
+  },
+  {
+   "name": "stock",
+   "selector": ".qty",
+   "type": "integer"
+  },
+  {
+   "name": "url",
+   "selector": "h3 a",
+   "attr": "href",
+   "type": "url"
+  }
+ ]
+}

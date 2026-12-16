@@ -1,0 +1,4552 @@
+{
+ "page-1.html": [
+  {
+   "title": "Product Designer",
+   "company": "Copperfield",
+   "location": "Bilbao",
+   "salary_min": 125000,
+   "salary_max": 140000,
+   "posted": "2026-12-13",
+   "url": "/jobs/job-1.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Stackyard",
+   "location": "Austin",
+   "salary_min": 100000,
+   "salary_max": 115000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-2.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Kelpworks",
+   "location": "Tallinn",
+   "salary_min": 120000,
+   "salary_max": 165000,
+   "posted": "2026-12-04",
+   "url": "/jobs/job-3.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Pinecrest",
+   "location": "Halifax",
+   "salary_min": 95000,
+   "salary_max": 115000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-4.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Tidewater",
+   "location": "Cork",
+   "salary_min": 135000,
+   "salary_max": 175000,
+   "posted": "2026-12-13",
+   "url": "/jobs/job-5.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Copperfield",
+   "location": "Austin",
+   "salary_min": 60000,
+   "salary_max": 90000,
+   "posted": "2026-12-13",
+   "url": "/jobs/job-6.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Copperfield",
+   "location": "Osaka",
+   "salary_min": 125000,
+   "salary_max": 145000,
+   "posted": "2026-12-13",
+   "url": "/jobs/job-7.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Brightloop",
+   "location": "Halifax",
+   "salary_min": 50000,
+   "salary_max": 70000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-8.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Driftmark",
+   "location": "Leeds",
+   "salary_min": 85000,
+   "salary_max": 110000,
+   "posted": "2026-11-11",
+   "url": "/jobs/job-9.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Lumenfold",
+   "location": "Bilbao",
+   "salary_min": 130000,
+   "salary_max": 145000,
+   "posted": "2026-12-09",
+   "url": "/jobs/job-10.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Brightloop",
+   "location": "Krak\u00f3w",
+   "salary_min": 95000,
+   "salary_max": 110000,
+   "posted": "2026-11-11",
+   "url": "/jobs/job-11.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Tidewater",
+   "location": "Cork",
+   "salary_min": 70000,
+   "salary_max": 95000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-12.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Stackyard",
+   "location": "Bilbao",
+   "salary_min": 135000,
+   "salary_max": 175000,
+   "posted": "2026-12-15",
+   "url": "/jobs/job-13.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Driftmark",
+   "location": "Ghent",
+   "salary_min": 120000,
+   "salary_max": 150000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-14.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Tidewater",
+   "location": "Denver",
+   "salary_min": 100000,
+   "salary_max": 110000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-15.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Stackyard",
+   "location": "Cork",
+   "salary_min": 100000,
+   "salary_max": 130000,
+   "posted": "2026-12-10",
+   "url": "/jobs/job-16.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Quarry Labs",
+   "location": "Ghent",
+   "salary_min": 80000,
+   "salary_max": 105000,
+   "posted": "2026-11-15",
+   "url": "/jobs/job-17.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Kelpworks",
+   "location": "Leeds",
+   "salary_min": 85000,
+   "salary_max": 130000,
+   "posted": "2026-11-14",
+   "url": "/jobs/job-18.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Quarry Labs",
+   "location": "Lyon",
+   "salary_min": 85000,
+   "salary_max": 120000,
+   "posted": "2026-11-13",
+   "url": "/jobs/job-19.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Copperfield",
+   "location": "Denver",
+   "salary_min": 75000,
+   "salary_max": 85000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-20.html"
+  }
+ ],
+ "page-2.html": [
+  {
+   "title": "Data Analyst",
+   "company": "Tidewater",
+   "location": "Denver",
+   "salary_min": 120000,
+   "salary_max": 165000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-21.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Pinecrest",
+   "location": "Lyon",
+   "salary_min": 80000,
+   "salary_max": 125000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-22.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Stackyard",
+   "location": "Austin",
+   "salary_min": 60000,
+   "salary_max": 100000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-23.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Pinecrest",
+   "location": "Ghent",
+   "salary_min": 125000,
+   "salary_max": 140000,
+   "posted": "2026-11-28",
+   "url": "/jobs/job-24.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Northbeam",
+   "location": "Osaka",
+   "salary_min": 95000,
+   "salary_max": 115000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-25.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Pinecrest",
+   "location": "Cork",
+   "salary_min": 105000,
+   "salary_max": 150000,
+   "posted": "2026-11-30",
+   "url": "/jobs/job-26.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Kelpworks",
+   "location": "Leeds",
+   "salary_min": 130000,
+   "salary_max": 145000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-27.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Quarry Labs",
+   "location": "Ghent",
+   "salary_min": 110000,
+   "salary_max": 150000,
+   "posted": "2026-11-28",
+   "url": "/jobs/job-28.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Tidewater",
+   "location": "Cork",
+   "salary_min": 80000,
+   "salary_max": 105000,
+   "posted": "2026-12-04",
+   "url": "/jobs/job-29.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Tidewater",
+   "location": "Halifax",
+   "salary_min": 105000,
+   "salary_max": 115000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-30.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Quarry Labs",
+   "location": "Cork",
+   "salary_min": 55000,
+   "salary_max": 100000,
+   "posted": "2026-11-06",
+   "url": "/jobs/job-31.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Brightloop",
+   "location": "Halifax",
+   "salary_min": 70000,
+   "salary_max": 115000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-32.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Kelpworks",
+   "location": "Austin",
+   "salary_min": 55000,
+   "salary_max": 90000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-33.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Lumenfold",
+   "location": "Leeds",
+   "salary_min": 75000,
+   "salary_max": 100000,
+   "posted": "2026-11-27",
+   "url": "/jobs/job-34.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Brightloop",
+   "location": "Denver",
+   "salary_min": 85000,
+   "salary_max": 105000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-35.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Tidewater",
+   "location": "Porto",
+   "salary_min": 130000,
+   "salary_max": 160000,
+   "posted": "2026-11-11",
+   "url": "/jobs/job-36.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Lumenfold",
+   "location": "Porto",
+   "salary_min": 90000,
+   "salary_max": 120000,
+   "posted": "2026-11-18",
+   "url": "/jobs/job-37.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Tidewater",
+   "location": "Osaka",
+   "salary_min": 50000,
+   "salary_max": 75000,
+   "posted": "2026-11-11",
+   "url": "/jobs/job-38.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Tidewater",
+   "location": "Denver",
+   "salary_min": 115000,
+   "salary_max": 155000,
+   "posted": "2026-12-15",
+   "url": "/jobs/job-39.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Brightloop",
+   "location": "Leeds",
+   "salary_min": 55000,
+   "salary_max": 85000,
+   "posted": "2026-11-14",
+   "url": "/jobs/job-40.html"
+  }
+ ],
+ "page-3.html": [
+  {
+   "title": "Frontend Developer",
+   "company": "Northbeam",
+   "location": "Bilbao",
+   "salary_min": 50000,
+   "salary_max": 65000,
+   "posted": "2026-12-01",
+   "url": "/jobs/job-41.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Kelpworks",
+   "location": "Krak\u00f3w",
+   "salary_min": 65000,
+   "salary_max": 110000,
+   "posted": "2026-12-15",
+   "url": "/jobs/job-42.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Lumenfold",
+   "location": "Cork",
+   "salary_min": 105000,
+   "salary_max": 115000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-43.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Stackyard",
+   "location": "Porto",
+   "salary_min": 125000,
+   "salary_max": 135000,
+   "posted": "2026-11-26",
+   "url": "/jobs/job-44.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Driftmark",
+   "location": "Denver",
+   "salary_min": 75000,
+   "salary_max": 95000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-45.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Stackyard",
+   "location": "Krak\u00f3w",
+   "salary_min": 120000,
+   "salary_max": 145000,
+   "posted": "2026-11-15",
+   "url": "/jobs/job-46.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Stackyard",
+   "location": "Porto",
+   "salary_min": 130000,
+   "salary_max": 145000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-47.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Lumenfold",
+   "location": "Lyon",
+   "salary_min": 55000,
+   "salary_max": 70000,
+   "posted": "2026-12-10",
+   "url": "/jobs/job-48.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Brightloop",
+   "location": "Lyon",
+   "salary_min": 90000,
+   "salary_max": 105000,
+   "posted": "2026-12-10",
+   "url": "/jobs/job-49.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Driftmark",
+   "location": "Cork",
+   "salary_min": 105000,
+   "salary_max": 150000,
+   "posted": "2026-11-20",
+   "url": "/jobs/job-50.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Quarry Labs",
+   "location": "Porto",
+   "salary_min": 100000,
+   "salary_max": 115000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-51.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Lumenfold",
+   "location": "Austin",
+   "salary_min": 75000,
+   "salary_max": 120000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-52.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Lumenfold",
+   "location": "Austin",
+   "salary_min": 110000,
+   "salary_max": 150000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-53.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Tidewater",
+   "location": "Halifax",
+   "salary_min": 50000,
+   "salary_max": 60000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-54.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Stackyard",
+   "location": "Krak\u00f3w",
+   "salary_min": 50000,
+   "salary_max": 70000,
+   "posted": "2026-11-27",
+   "url": "/jobs/job-55.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Stackyard",
+   "location": "Porto",
+   "salary_min": 85000,
+   "salary_max": 120000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-56.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Copperfield",
+   "location": "Cork",
+   "salary_min": 95000,
+   "salary_max": 140000,
+   "posted": "2026-11-06",
+   "url": "/jobs/job-57.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Lumenfold",
+   "location": "Denver",
+   "salary_min": 70000,
+   "salary_max": 105000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-58.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Northbeam",
+   "location": "Denver",
+   "salary_min": 135000,
+   "salary_max": 180000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-59.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Brightloop",
+   "location": "Halifax",
+   "salary_min": 110000,
+   "salary_max": 150000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-60.html"
+  }
+ ],
+ "page-4.html": [
+  {
+   "title": "QA Engineer",
+   "company": "Brightloop",
+   "location": "Porto",
+   "salary_min": 90000,
+   "salary_max": 130000,
+   "posted": "2026-12-01",
+   "url": "/jobs/job-61.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Kelpworks",
+   "location": "Halifax",
+   "salary_min": 60000,
+   "salary_max": 100000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-62.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Kelpworks",
+   "location": "Denver",
+   "salary_min": 65000,
+   "salary_max": 80000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-63.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Quarry Labs",
+   "location": "Austin",
+   "salary_min": 100000,
+   "salary_max": 140000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-64.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Pinecrest",
+   "location": "Lyon",
+   "salary_min": 135000,
+   "salary_max": 165000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-65.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Kelpworks",
+   "location": "Lyon",
+   "salary_min": 100000,
+   "salary_max": 115000,
+   "posted": "2026-12-14",
+   "url": "/jobs/job-66.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Driftmark",
+   "location": "Lyon",
+   "salary_min": 125000,
+   "salary_max": 155000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-67.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Pinecrest",
+   "location": "Lyon",
+   "salary_min": 120000,
+   "salary_max": 160000,
+   "posted": "2026-12-09",
+   "url": "/jobs/job-68.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Lumenfold",
+   "location": "Lyon",
+   "salary_min": 135000,
+   "salary_max": 165000,
+   "posted": "2026-11-06",
+   "url": "/jobs/job-69.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Northbeam",
+   "location": "Tallinn",
+   "salary_min": 110000,
+   "salary_max": 140000,
+   "posted": "2026-12-05",
+   "url": "/jobs/job-70.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Brightloop",
+   "location": "Krak\u00f3w",
+   "salary_min": 80000,
+   "salary_max": 100000,
+   "posted": "2026-11-28",
+   "url": "/jobs/job-71.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Lumenfold",
+   "location": "Tallinn",
+   "salary_min": 85000,
+   "salary_max": 100000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-72.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Kelpworks",
+   "location": "Osaka",
+   "salary_min": 65000,
+   "salary_max": 105000,
+   "posted": "2026-12-04",
+   "url": "/jobs/job-73.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Kelpworks",
+   "location": "Cork",
+   "salary_min": 120000,
+   "salary_max": 135000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-74.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Driftmark",
+   "location": "Tallinn",
+   "salary_min": 85000,
+   "salary_max": 95000,
+   "posted": "2026-12-05",
+   "url": "/jobs/job-75.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Lumenfold",
+   "location": "Bilbao",
+   "salary_min": 115000,
+   "salary_max": 140000,
+   "posted": "2026-11-07",
+   "url": "/jobs/job-76.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Quarry Labs",
+   "location": "Bilbao",
+   "salary_min": 85000,
+   "salary_max": 115000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-77.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Tidewater",
+   "location": "Lyon",
+   "salary_min": 95000,
+   "salary_max": 135000,
+   "posted": "2026-11-18",
+   "url": "/jobs/job-78.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Kelpworks",
+   "location": "Austin",
+   "salary_min": 50000,
+   "salary_max": 80000,
+   "posted": "2026-11-28",
+   "url": "/jobs/job-79.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Lumenfold",
+   "location": "Ghent",
+   "salary_min": 130000,
+   "salary_max": 175000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-80.html"
+  }
+ ],
+ "page-5.html": [
+  {
+   "title": "QA Engineer",
+   "company": "Kelpworks",
+   "location": "Lyon",
+   "salary_min": 95000,
+   "salary_max": 110000,
+   "posted": "2026-12-04",
+   "url": "/jobs/job-81.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Copperfield",
+   "location": "Cork",
+   "salary_min": 85000,
+   "salary_max": 130000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-82.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Northbeam",
+   "location": "Denver",
+   "salary_min": 120000,
+   "salary_max": 130000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-83.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Stackyard",
+   "location": "Tallinn",
+   "salary_min": 55000,
+   "salary_max": 75000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-84.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Copperfield",
+   "location": "Krak\u00f3w",
+   "salary_min": 110000,
+   "salary_max": 150000,
+   "posted": "2026-12-13",
+   "url": "/jobs/job-85.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Kelpworks",
+   "location": "Porto",
+   "salary_min": 55000,
+   "salary_max": 95000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-86.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Lumenfold",
+   "location": "Krak\u00f3w",
+   "salary_min": 85000,
+   "salary_max": 95000,
+   "posted": "2026-11-07",
+   "url": "/jobs/job-87.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Brightloop",
+   "location": "Denver",
+   "salary_min": 120000,
+   "salary_max": 140000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-88.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Copperfield",
+   "location": "Denver",
+   "salary_min": 95000,
+   "salary_max": 135000,
+   "posted": "2026-11-30",
+   "url": "/jobs/job-89.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Copperfield",
+   "location": "Lyon",
+   "salary_min": 65000,
+   "salary_max": 110000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-90.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Brightloop",
+   "location": "Krak\u00f3w",
+   "salary_min": 120000,
+   "salary_max": 140000,
+   "posted": "2026-12-04",
+   "url": "/jobs/job-91.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Stackyard",
+   "location": "Porto",
+   "salary_min": 130000,
+   "salary_max": 165000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-92.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Quarry Labs",
+   "location": "Osaka",
+   "salary_min": 130000,
+   "salary_max": 175000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-93.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Pinecrest",
+   "location": "Austin",
+   "salary_min": 90000,
+   "salary_max": 120000,
+   "posted": "2026-12-13",
+   "url": "/jobs/job-94.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Lumenfold",
+   "location": "Cork",
+   "salary_min": 130000,
+   "salary_max": 170000,
+   "posted": "2026-12-03",
+   "url": "/jobs/job-95.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Quarry Labs",
+   "location": "Lyon",
+   "salary_min": 90000,
+   "salary_max": 115000,
+   "posted": "2026-12-15",
+   "url": "/jobs/job-96.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Copperfield",
+   "location": "Denver",
+   "salary_min": 70000,
+   "salary_max": 85000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-97.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Lumenfold",
+   "location": "Cork",
+   "salary_min": 125000,
+   "salary_max": 165000,
+   "posted": "2026-11-27",
+   "url": "/jobs/job-98.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Tidewater",
+   "location": "Ghent",
+   "salary_min": 85000,
+   "salary_max": 115000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-99.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Tidewater",
+   "location": "Porto",
+   "salary_min": 100000,
+   "salary_max": 125000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-100.html"
+  }
+ ],
+ "page-6.html": [
+  {
+   "title": "Frontend Developer",
+   "company": "Quarry Labs",
+   "location": "Denver",
+   "salary_min": 130000,
+   "salary_max": 165000,
+   "posted": "2026-11-12",
+   "url": "/jobs/job-101.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Quarry Labs",
+   "location": "Halifax",
+   "salary_min": 75000,
+   "salary_max": 105000,
+   "posted": "2026-11-30",
+   "url": "/jobs/job-102.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Lumenfold",
+   "location": "Krak\u00f3w",
+   "salary_min": 90000,
+   "salary_max": 120000,
+   "posted": "2026-11-12",
+   "url": "/jobs/job-103.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Driftmark",
+   "location": "Bilbao",
+   "salary_min": 80000,
+   "salary_max": 120000,
+   "posted": "2026-12-05",
+   "url": "/jobs/job-104.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Kelpworks",
+   "location": "Cork",
+   "salary_min": 120000,
+   "salary_max": 165000,
+   "posted": "2026-11-28",
+   "url": "/jobs/job-105.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Kelpworks",
+   "location": "Austin",
+   "salary_min": 120000,
+   "salary_max": 145000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-106.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Brightloop",
+   "location": "Austin",
+   "salary_min": 80000,
+   "salary_max": 125000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-107.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Brightloop",
+   "location": "Leeds",
+   "salary_min": 50000,
+   "salary_max": 65000,
+   "posted": "2026-11-17",
+   "url": "/jobs/job-108.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Quarry Labs",
+   "location": "Ghent",
+   "salary_min": 120000,
+   "salary_max": 160000,
+   "posted": "2026-11-30",
+   "url": "/jobs/job-109.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Stackyard",
+   "location": "Denver",
+   "salary_min": 125000,
+   "salary_max": 145000,
+   "posted": "2026-12-13",
+   "url": "/jobs/job-110.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Quarry Labs",
+   "location": "Leeds",
+   "salary_min": 80000,
+   "salary_max": 115000,
+   "posted": "2026-11-18",
+   "url": "/jobs/job-111.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Northbeam",
+   "location": "Lyon",
+   "salary_min": 70000,
+   "salary_max": 85000,
+   "posted": "2026-11-14",
+   "url": "/jobs/job-112.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Copperfield",
+   "location": "Ghent",
+   "salary_min": 90000,
+   "salary_max": 125000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-113.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Kelpworks",
+   "location": "Krak\u00f3w",
+   "salary_min": 115000,
+   "salary_max": 140000,
+   "posted": "2026-12-14",
+   "url": "/jobs/job-114.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Driftmark",
+   "location": "Lyon",
+   "salary_min": 75000,
+   "salary_max": 115000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-115.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Kelpworks",
+   "location": "Austin",
+   "salary_min": 100000,
+   "salary_max": 125000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-116.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Stackyard",
+   "location": "Lyon",
+   "salary_min": 100000,
+   "salary_max": 125000,
+   "posted": "2026-12-02",
+   "url": "/jobs/job-117.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Copperfield",
+   "location": "Porto",
+   "salary_min": 130000,
+   "salary_max": 170000,
+   "posted": "2026-12-06",
+   "url": "/jobs/job-118.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Quarry Labs",
+   "location": "Leeds",
+   "salary_min": 60000,
+   "salary_max": 85000,
+   "posted": "2026-12-09",
+   "url": "/jobs/job-119.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Quarry Labs",
+   "location": "Tallinn",
+   "salary_min": 130000,
+   "salary_max": 155000,
+   "posted": "2026-11-15",
+   "url": "/jobs/job-120.html"
+  }
+ ],
+ "page-7.html": [
+  {
+   "title": "Frontend Developer",
+   "company": "Copperfield",
+   "location": "Halifax",
+   "salary_min": 80000,
+   "salary_max": 110000,
+   "posted": "2026-12-01",
+   "url": "/jobs/job-121.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Stackyard",
+   "location": "Bilbao",
+   "salary_min": 50000,
+   "salary_max": 65000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-122.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Quarry Labs",
+   "location": "Porto",
+   "salary_min": 95000,
+   "salary_max": 105000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-123.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Northbeam",
+   "location": "Leeds",
+   "salary_min": 110000,
+   "salary_max": 135000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-124.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Quarry Labs",
+   "location": "Tallinn",
+   "salary_min": 75000,
+   "salary_max": 115000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-125.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Tidewater",
+   "location": "Cork",
+   "salary_min": 130000,
+   "salary_max": 155000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-126.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Kelpworks",
+   "location": "Ghent",
+   "salary_min": 100000,
+   "salary_max": 110000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-127.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Copperfield",
+   "location": "Tallinn",
+   "salary_min": 110000,
+   "salary_max": 155000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-128.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Brightloop",
+   "location": "Leeds",
+   "salary_min": 120000,
+   "salary_max": 150000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-129.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Kelpworks",
+   "location": "Porto",
+   "salary_min": 55000,
+   "salary_max": 100000,
+   "posted": "2026-11-27",
+   "url": "/jobs/job-130.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Pinecrest",
+   "location": "Bilbao",
+   "salary_min": 60000,
+   "salary_max": 80000,
+   "posted": "2026-11-13",
+   "url": "/jobs/job-131.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Driftmark",
+   "location": "Denver",
+   "salary_min": 85000,
+   "salary_max": 115000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-132.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Brightloop",
+   "location": "Austin",
+   "salary_min": 100000,
+   "salary_max": 120000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-133.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Copperfield",
+   "location": "Tallinn",
+   "salary_min": 80000,
+   "salary_max": 90000,
+   "posted": "2026-12-03",
+   "url": "/jobs/job-134.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Lumenfold",
+   "location": "Osaka",
+   "salary_min": 110000,
+   "salary_max": 145000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-135.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Tidewater",
+   "location": "Osaka",
+   "salary_min": 55000,
+   "salary_max": 100000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-136.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Tidewater",
+   "location": "Krak\u00f3w",
+   "salary_min": 75000,
+   "salary_max": 120000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-137.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Brightloop",
+   "location": "Krak\u00f3w",
+   "salary_min": 60000,
+   "salary_max": 90000,
+   "posted": "2026-11-24",
+   "url": "/jobs/job-138.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Lumenfold",
+   "location": "Osaka",
+   "salary_min": 90000,
+   "salary_max": 100000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-139.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Pinecrest",
+   "location": "Lyon",
+   "salary_min": 100000,
+   "salary_max": 145000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-140.html"
+  }
+ ],
+ "page-8.html": [
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Copperfield",
+   "location": "Lyon",
+   "salary_min": 100000,
+   "salary_max": 120000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-141.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Kelpworks",
+   "location": "Halifax",
+   "salary_min": 90000,
+   "salary_max": 105000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-142.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Quarry Labs",
+   "location": "Krak\u00f3w",
+   "salary_min": 55000,
+   "salary_max": 100000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-143.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Copperfield",
+   "location": "Krak\u00f3w",
+   "salary_min": 55000,
+   "salary_max": 65000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-144.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Quarry Labs",
+   "location": "Austin",
+   "salary_min": 130000,
+   "salary_max": 155000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-145.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Kelpworks",
+   "location": "Halifax",
+   "salary_min": 95000,
+   "salary_max": 105000,
+   "posted": "2026-12-13",
+   "url": "/jobs/job-146.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Northbeam",
+   "location": "Lyon",
+   "salary_min": 135000,
+   "salary_max": 150000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-147.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Northbeam",
+   "location": "Tallinn",
+   "salary_min": 75000,
+   "salary_max": 120000,
+   "posted": "2026-11-27",
+   "url": "/jobs/job-148.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Quarry Labs",
+   "location": "Leeds",
+   "salary_min": 75000,
+   "salary_max": 100000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-149.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Kelpworks",
+   "location": "Denver",
+   "salary_min": 100000,
+   "salary_max": 130000,
+   "posted": "2026-11-11",
+   "url": "/jobs/job-150.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Quarry Labs",
+   "location": "Bilbao",
+   "salary_min": 85000,
+   "salary_max": 105000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-151.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Tidewater",
+   "location": "Cork",
+   "salary_min": 110000,
+   "salary_max": 155000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-152.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Quarry Labs",
+   "location": "Porto",
+   "salary_min": 125000,
+   "salary_max": 165000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-153.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Driftmark",
+   "location": "Denver",
+   "salary_min": 65000,
+   "salary_max": 80000,
+   "posted": "2026-11-30",
+   "url": "/jobs/job-154.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Stackyard",
+   "location": "Halifax",
+   "salary_min": 125000,
+   "salary_max": 135000,
+   "posted": "2026-12-05",
+   "url": "/jobs/job-155.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Driftmark",
+   "location": "Denver",
+   "salary_min": 50000,
+   "salary_max": 60000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-156.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Copperfield",
+   "location": "Lyon",
+   "salary_min": 60000,
+   "salary_max": 105000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-157.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Driftmark",
+   "location": "Cork",
+   "salary_min": 60000,
+   "salary_max": 70000,
+   "posted": "2026-12-10",
+   "url": "/jobs/job-158.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Lumenfold",
+   "location": "Austin",
+   "salary_min": 110000,
+   "salary_max": 140000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-159.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Copperfield",
+   "location": "Ghent",
+   "salary_min": 115000,
+   "salary_max": 140000,
+   "posted": "2026-11-28",
+   "url": "/jobs/job-160.html"
+  }
+ ],
+ "page-9.html": [
+  {
+   "title": "Data Analyst",
+   "company": "Tidewater",
+   "location": "Krak\u00f3w",
+   "salary_min": 55000,
+   "salary_max": 100000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-161.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Northbeam",
+   "location": "Leeds",
+   "salary_min": 85000,
+   "salary_max": 120000,
+   "posted": "2026-11-17",
+   "url": "/jobs/job-162.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Copperfield",
+   "location": "Cork",
+   "salary_min": 85000,
+   "salary_max": 105000,
+   "posted": "2026-12-10",
+   "url": "/jobs/job-163.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Lumenfold",
+   "location": "Tallinn",
+   "salary_min": 55000,
+   "salary_max": 95000,
+   "posted": "2026-11-27",
+   "url": "/jobs/job-164.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Brightloop",
+   "location": "Denver",
+   "salary_min": 110000,
+   "salary_max": 150000,
+   "posted": "2026-12-06",
+   "url": "/jobs/job-165.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Stackyard",
+   "location": "Osaka",
+   "salary_min": 80000,
+   "salary_max": 115000,
+   "posted": "2026-12-03",
+   "url": "/jobs/job-166.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Driftmark",
+   "location": "Cork",
+   "salary_min": 70000,
+   "salary_max": 95000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-167.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Pinecrest",
+   "location": "Osaka",
+   "salary_min": 50000,
+   "salary_max": 75000,
+   "posted": "2026-12-07",
+   "url": "/jobs/job-168.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Driftmark",
+   "location": "Leeds",
+   "salary_min": 115000,
+   "salary_max": 145000,
+   "posted": "2026-11-13",
+   "url": "/jobs/job-169.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Stackyard",
+   "location": "Halifax",
+   "salary_min": 50000,
+   "salary_max": 80000,
+   "posted": "2026-12-01",
+   "url": "/jobs/job-170.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Driftmark",
+   "location": "Tallinn",
+   "salary_min": 75000,
+   "salary_max": 105000,
+   "posted": "2026-11-13",
+   "url": "/jobs/job-171.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Driftmark",
+   "location": "Cork",
+   "salary_min": 70000,
+   "salary_max": 90000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-172.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Tidewater",
+   "location": "Krak\u00f3w",
+   "salary_min": 100000,
+   "salary_max": 125000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-173.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Lumenfold",
+   "location": "Ghent",
+   "salary_min": 135000,
+   "salary_max": 180000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-174.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Quarry Labs",
+   "location": "Bilbao",
+   "salary_min": 50000,
+   "salary_max": 80000,
+   "posted": "2026-11-17",
+   "url": "/jobs/job-175.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Pinecrest",
+   "location": "Ghent",
+   "salary_min": 135000,
+   "salary_max": 145000,
+   "posted": "2026-11-20",
+   "url": "/jobs/job-176.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Kelpworks",
+   "location": "Ghent",
+   "salary_min": 135000,
+   "salary_max": 160000,
+   "posted": "2026-11-11",
+   "url": "/jobs/job-177.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Tidewater",
+   "location": "Porto",
+   "salary_min": 70000,
+   "salary_max": 90000,
+   "posted": "2026-12-06",
+   "url": "/jobs/job-178.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Kelpworks",
+   "location": "Porto",
+   "salary_min": 125000,
+   "salary_max": 165000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-179.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Copperfield",
+   "location": "Porto",
+   "salary_min": 115000,
+   "salary_max": 160000,
+   "posted": "2026-11-20",
+   "url": "/jobs/job-180.html"
+  }
+ ],
+ "page-10.html": [
+  {
+   "title": "Data Analyst",
+   "company": "Northbeam",
+   "location": "Osaka",
+   "salary_min": 50000,
+   "salary_max": 75000,
+   "posted": "2026-11-26",
+   "url": "/jobs/job-181.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Stackyard",
+   "location": "Bilbao",
+   "salary_min": 55000,
+   "salary_max": 85000,
+   "posted": "2026-11-06",
+   "url": "/jobs/job-182.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Kelpworks",
+   "location": "Ghent",
+   "salary_min": 95000,
+   "salary_max": 110000,
+   "posted": "2026-12-01",
+   "url": "/jobs/job-183.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Brightloop",
+   "location": "Tallinn",
+   "salary_min": 95000,
+   "salary_max": 140000,
+   "posted": "2026-12-06",
+   "url": "/jobs/job-184.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Tidewater",
+   "location": "Leeds",
+   "salary_min": 55000,
+   "salary_max": 65000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-185.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Stackyard",
+   "location": "Krak\u00f3w",
+   "salary_min": 65000,
+   "salary_max": 80000,
+   "posted": "2026-11-12",
+   "url": "/jobs/job-186.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Copperfield",
+   "location": "Austin",
+   "salary_min": 75000,
+   "salary_max": 100000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-187.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Brightloop",
+   "location": "Halifax",
+   "salary_min": 110000,
+   "salary_max": 150000,
+   "posted": "2026-11-07",
+   "url": "/jobs/job-188.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Stackyard",
+   "location": "Austin",
+   "salary_min": 95000,
+   "salary_max": 105000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-189.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Stackyard",
+   "location": "Porto",
+   "salary_min": 75000,
+   "salary_max": 110000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-190.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Driftmark",
+   "location": "Leeds",
+   "salary_min": 130000,
+   "salary_max": 145000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-191.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Copperfield",
+   "location": "Bilbao",
+   "salary_min": 65000,
+   "salary_max": 110000,
+   "posted": "2026-12-01",
+   "url": "/jobs/job-192.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Lumenfold",
+   "location": "Leeds",
+   "salary_min": 90000,
+   "salary_max": 100000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-193.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Copperfield",
+   "location": "Tallinn",
+   "salary_min": 55000,
+   "salary_max": 80000,
+   "posted": "2026-11-17",
+   "url": "/jobs/job-194.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Lumenfold",
+   "location": "Tallinn",
+   "salary_min": 65000,
+   "salary_max": 110000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-195.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Northbeam",
+   "location": "Leeds",
+   "salary_min": 65000,
+   "salary_max": 105000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-196.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Driftmark",
+   "location": "Leeds",
+   "salary_min": 75000,
+   "salary_max": 110000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-197.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Lumenfold",
+   "location": "Denver",
+   "salary_min": 50000,
+   "salary_max": 95000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-198.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Brightloop",
+   "location": "Bilbao",
+   "salary_min": 125000,
+   "salary_max": 140000,
+   "posted": "2026-11-28",
+   "url": "/jobs/job-199.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Northbeam",
+   "location": "Cork",
+   "salary_min": 95000,
+   "salary_max": 140000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-200.html"
+  }
+ ],
+ "page-11.html": [
+  {
+   "title": "Data Engineer",
+   "company": "Northbeam",
+   "location": "Ghent",
+   "salary_min": 85000,
+   "salary_max": 125000,
+   "posted": "2026-11-17",
+   "url": "/jobs/job-201.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Northbeam",
+   "location": "Cork",
+   "salary_min": 55000,
+   "salary_max": 80000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-202.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Brightloop",
+   "location": "Ghent",
+   "salary_min": 115000,
+   "salary_max": 150000,
+   "posted": "2026-12-08",
+   "url": "/jobs/job-203.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Tidewater",
+   "location": "Cork",
+   "salary_min": 115000,
+   "salary_max": 140000,
+   "posted": "2026-11-12",
+   "url": "/jobs/job-204.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Lumenfold",
+   "location": "Bilbao",
+   "salary_min": 100000,
+   "salary_max": 110000,
+   "posted": "2026-12-06",
+   "url": "/jobs/job-205.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Tidewater",
+   "location": "Leeds",
+   "salary_min": 85000,
+   "salary_max": 95000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-206.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Kelpworks",
+   "location": "Osaka",
+   "salary_min": 50000,
+   "salary_max": 90000,
+   "posted": "2026-12-04",
+   "url": "/jobs/job-207.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Driftmark",
+   "location": "Austin",
+   "salary_min": 110000,
+   "salary_max": 150000,
+   "posted": "2026-12-08",
+   "url": "/jobs/job-208.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Quarry Labs",
+   "location": "Denver",
+   "salary_min": 85000,
+   "salary_max": 130000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-209.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Stackyard",
+   "location": "Leeds",
+   "salary_min": 90000,
+   "salary_max": 125000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-210.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Stackyard",
+   "location": "Bilbao",
+   "salary_min": 100000,
+   "salary_max": 115000,
+   "posted": "2026-12-03",
+   "url": "/jobs/job-211.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Pinecrest",
+   "location": "Bilbao",
+   "salary_min": 65000,
+   "salary_max": 80000,
+   "posted": "2026-11-12",
+   "url": "/jobs/job-212.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Brightloop",
+   "location": "Ghent",
+   "salary_min": 110000,
+   "salary_max": 145000,
+   "posted": "2026-12-13",
+   "url": "/jobs/job-213.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Kelpworks",
+   "location": "Austin",
+   "salary_min": 100000,
+   "salary_max": 110000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-214.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Quarry Labs",
+   "location": "Cork",
+   "salary_min": 85000,
+   "salary_max": 100000,
+   "posted": "2026-11-12",
+   "url": "/jobs/job-215.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Lumenfold",
+   "location": "Cork",
+   "salary_min": 130000,
+   "salary_max": 160000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-216.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Copperfield",
+   "location": "Lyon",
+   "salary_min": 55000,
+   "salary_max": 85000,
+   "posted": "2026-12-06",
+   "url": "/jobs/job-217.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Kelpworks",
+   "location": "Krak\u00f3w",
+   "salary_min": 55000,
+   "salary_max": 90000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-218.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Tidewater",
+   "location": "Ghent",
+   "salary_min": 70000,
+   "salary_max": 105000,
+   "posted": "2026-11-06",
+   "url": "/jobs/job-219.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Kelpworks",
+   "location": "Denver",
+   "salary_min": 100000,
+   "salary_max": 125000,
+   "posted": "2026-12-14",
+   "url": "/jobs/job-220.html"
+  }
+ ],
+ "page-12.html": [
+  {
+   "title": "Data Engineer",
+   "company": "Tidewater",
+   "location": "Ghent",
+   "salary_min": 65000,
+   "salary_max": 85000,
+   "posted": "2026-12-03",
+   "url": "/jobs/job-221.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Quarry Labs",
+   "location": "Bilbao",
+   "salary_min": 90000,
+   "salary_max": 125000,
+   "posted": "2026-12-07",
+   "url": "/jobs/job-222.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Quarry Labs",
+   "location": "Leeds",
+   "salary_min": 80000,
+   "salary_max": 110000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-223.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Brightloop",
+   "location": "Cork",
+   "salary_min": 75000,
+   "salary_max": 95000,
+   "posted": "2026-11-24",
+   "url": "/jobs/job-224.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Pinecrest",
+   "location": "Porto",
+   "salary_min": 120000,
+   "salary_max": 140000,
+   "posted": "2026-12-02",
+   "url": "/jobs/job-225.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Northbeam",
+   "location": "Halifax",
+   "salary_min": 90000,
+   "salary_max": 120000,
+   "posted": "2026-12-07",
+   "url": "/jobs/job-226.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Quarry Labs",
+   "location": "Ghent",
+   "salary_min": 80000,
+   "salary_max": 100000,
+   "posted": "2026-12-03",
+   "url": "/jobs/job-227.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Stackyard",
+   "location": "Lyon",
+   "salary_min": 120000,
+   "salary_max": 130000,
+   "posted": "2026-11-06",
+   "url": "/jobs/job-228.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Quarry Labs",
+   "location": "Ghent",
+   "salary_min": 75000,
+   "salary_max": 100000,
+   "posted": "2026-12-14",
+   "url": "/jobs/job-229.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Lumenfold",
+   "location": "Leeds",
+   "salary_min": 55000,
+   "salary_max": 90000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-230.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Northbeam",
+   "location": "Krak\u00f3w",
+   "salary_min": 120000,
+   "salary_max": 145000,
+   "posted": "2026-11-13",
+   "url": "/jobs/job-231.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Lumenfold",
+   "location": "Cork",
+   "salary_min": 55000,
+   "salary_max": 95000,
+   "posted": "2026-12-15",
+   "url": "/jobs/job-232.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Stackyard",
+   "location": "Denver",
+   "salary_min": 115000,
+   "salary_max": 135000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-233.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Driftmark",
+   "location": "Halifax",
+   "salary_min": 60000,
+   "salary_max": 70000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-234.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Northbeam",
+   "location": "Krak\u00f3w",
+   "salary_min": 130000,
+   "salary_max": 170000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-235.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Copperfield",
+   "location": "Austin",
+   "salary_min": 55000,
+   "salary_max": 65000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-236.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Northbeam",
+   "location": "Lyon",
+   "salary_min": 75000,
+   "salary_max": 120000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-237.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Northbeam",
+   "location": "Denver",
+   "salary_min": 85000,
+   "salary_max": 95000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-238.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Northbeam",
+   "location": "Osaka",
+   "salary_min": 65000,
+   "salary_max": 105000,
+   "posted": "2026-11-24",
+   "url": "/jobs/job-239.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Lumenfold",
+   "location": "Leeds",
+   "salary_min": 120000,
+   "salary_max": 130000,
+   "posted": "2026-11-18",
+   "url": "/jobs/job-240.html"
+  }
+ ],
+ "page-13.html": [
+  {
+   "title": "Frontend Developer",
+   "company": "Driftmark",
+   "location": "Krak\u00f3w",
+   "salary_min": 130000,
+   "salary_max": 170000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-241.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Northbeam",
+   "location": "Porto",
+   "salary_min": 80000,
+   "salary_max": 110000,
+   "posted": "2026-11-17",
+   "url": "/jobs/job-242.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Stackyard",
+   "location": "Halifax",
+   "salary_min": 115000,
+   "salary_max": 145000,
+   "posted": "2026-11-06",
+   "url": "/jobs/job-243.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Lumenfold",
+   "location": "Leeds",
+   "salary_min": 90000,
+   "salary_max": 135000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-244.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Kelpworks",
+   "location": "Denver",
+   "salary_min": 125000,
+   "salary_max": 145000,
+   "posted": "2026-11-20",
+   "url": "/jobs/job-245.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Pinecrest",
+   "location": "Leeds",
+   "salary_min": 85000,
+   "salary_max": 100000,
+   "posted": "2026-11-07",
+   "url": "/jobs/job-246.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Northbeam",
+   "location": "Austin",
+   "salary_min": 105000,
+   "salary_max": 145000,
+   "posted": "2026-11-24",
+   "url": "/jobs/job-247.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Quarry Labs",
+   "location": "Bilbao",
+   "salary_min": 130000,
+   "salary_max": 160000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-248.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Tidewater",
+   "location": "Austin",
+   "salary_min": 110000,
+   "salary_max": 150000,
+   "posted": "2026-12-14",
+   "url": "/jobs/job-249.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Lumenfold",
+   "location": "Tallinn",
+   "salary_min": 75000,
+   "salary_max": 105000,
+   "posted": "2026-11-30",
+   "url": "/jobs/job-250.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Kelpworks",
+   "location": "Krak\u00f3w",
+   "salary_min": 85000,
+   "salary_max": 100000,
+   "posted": "2026-12-14",
+   "url": "/jobs/job-251.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Brightloop",
+   "location": "Osaka",
+   "salary_min": 70000,
+   "salary_max": 115000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-252.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Tidewater",
+   "location": "Porto",
+   "salary_min": 120000,
+   "salary_max": 150000,
+   "posted": "2026-12-13",
+   "url": "/jobs/job-253.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Quarry Labs",
+   "location": "Denver",
+   "salary_min": 55000,
+   "salary_max": 95000,
+   "posted": "2026-12-14",
+   "url": "/jobs/job-254.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Driftmark",
+   "location": "Osaka",
+   "salary_min": 55000,
+   "salary_max": 75000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-255.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Copperfield",
+   "location": "Cork",
+   "salary_min": 90000,
+   "salary_max": 100000,
+   "posted": "2026-11-13",
+   "url": "/jobs/job-256.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Stackyard",
+   "location": "Leeds",
+   "salary_min": 65000,
+   "salary_max": 110000,
+   "posted": "2026-11-14",
+   "url": "/jobs/job-257.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Driftmark",
+   "location": "Ghent",
+   "salary_min": 55000,
+   "salary_max": 85000,
+   "posted": "2026-11-07",
+   "url": "/jobs/job-258.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Lumenfold",
+   "location": "Osaka",
+   "salary_min": 60000,
+   "salary_max": 100000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-259.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Brightloop",
+   "location": "Krak\u00f3w",
+   "salary_min": 90000,
+   "salary_max": 115000,
+   "posted": "2026-12-04",
+   "url": "/jobs/job-260.html"
+  }
+ ],
+ "page-14.html": [
+  {
+   "title": "Frontend Developer",
+   "company": "Northbeam",
+   "location": "Krak\u00f3w",
+   "salary_min": 70000,
+   "salary_max": 90000,
+   "posted": "2026-12-09",
+   "url": "/jobs/job-261.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Copperfield",
+   "location": "Krak\u00f3w",
+   "salary_min": 135000,
+   "salary_max": 145000,
+   "posted": "2026-11-15",
+   "url": "/jobs/job-262.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Quarry Labs",
+   "location": "Krak\u00f3w",
+   "salary_min": 85000,
+   "salary_max": 125000,
+   "posted": "2026-12-09",
+   "url": "/jobs/job-263.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Brightloop",
+   "location": "Porto",
+   "salary_min": 100000,
+   "salary_max": 120000,
+   "posted": "2026-12-10",
+   "url": "/jobs/job-264.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Quarry Labs",
+   "location": "Cork",
+   "salary_min": 100000,
+   "salary_max": 125000,
+   "posted": "2026-11-17",
+   "url": "/jobs/job-265.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Tidewater",
+   "location": "Leeds",
+   "salary_min": 100000,
+   "salary_max": 145000,
+   "posted": "2026-11-07",
+   "url": "/jobs/job-266.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Kelpworks",
+   "location": "Bilbao",
+   "salary_min": 105000,
+   "salary_max": 140000,
+   "posted": "2026-12-14",
+   "url": "/jobs/job-267.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Pinecrest",
+   "location": "Krak\u00f3w",
+   "salary_min": 60000,
+   "salary_max": 100000,
+   "posted": "2026-11-24",
+   "url": "/jobs/job-268.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Stackyard",
+   "location": "Cork",
+   "salary_min": 130000,
+   "salary_max": 160000,
+   "posted": "2026-12-01",
+   "url": "/jobs/job-269.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Copperfield",
+   "location": "Austin",
+   "salary_min": 130000,
+   "salary_max": 175000,
+   "posted": "2026-12-09",
+   "url": "/jobs/job-270.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Tidewater",
+   "location": "Krak\u00f3w",
+   "salary_min": 70000,
+   "salary_max": 90000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-271.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Quarry Labs",
+   "location": "Porto",
+   "salary_min": 70000,
+   "salary_max": 100000,
+   "posted": "2026-11-11",
+   "url": "/jobs/job-272.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Lumenfold",
+   "location": "Denver",
+   "salary_min": 70000,
+   "salary_max": 115000,
+   "posted": "2026-12-09",
+   "url": "/jobs/job-273.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Northbeam",
+   "location": "Halifax",
+   "salary_min": 110000,
+   "salary_max": 135000,
+   "posted": "2026-11-27",
+   "url": "/jobs/job-274.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Kelpworks",
+   "location": "Denver",
+   "salary_min": 100000,
+   "salary_max": 140000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-275.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Northbeam",
+   "location": "Leeds",
+   "salary_min": 70000,
+   "salary_max": 110000,
+   "posted": "2026-11-11",
+   "url": "/jobs/job-276.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Northbeam",
+   "location": "Porto",
+   "salary_min": 100000,
+   "salary_max": 140000,
+   "posted": "2026-11-07",
+   "url": "/jobs/job-277.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Lumenfold",
+   "location": "Leeds",
+   "salary_min": 75000,
+   "salary_max": 95000,
+   "posted": "2026-12-15",
+   "url": "/jobs/job-278.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Driftmark",
+   "location": "Tallinn",
+   "salary_min": 105000,
+   "salary_max": 135000,
+   "posted": "2026-12-09",
+   "url": "/jobs/job-279.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Driftmark",
+   "location": "Austin",
+   "salary_min": 75000,
+   "salary_max": 110000,
+   "posted": "2026-12-09",
+   "url": "/jobs/job-280.html"
+  }
+ ],
+ "page-15.html": [
+  {
+   "title": "Data Engineer",
+   "company": "Northbeam",
+   "location": "Krak\u00f3w",
+   "salary_min": 95000,
+   "salary_max": 115000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-281.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Lumenfold",
+   "location": "Austin",
+   "salary_min": 85000,
+   "salary_max": 125000,
+   "posted": "2026-12-07",
+   "url": "/jobs/job-282.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Copperfield",
+   "location": "Lyon",
+   "salary_min": 50000,
+   "salary_max": 95000,
+   "posted": "2026-11-14",
+   "url": "/jobs/job-283.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Lumenfold",
+   "location": "Denver",
+   "salary_min": 95000,
+   "salary_max": 115000,
+   "posted": "2026-12-01",
+   "url": "/jobs/job-284.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Driftmark",
+   "location": "Tallinn",
+   "salary_min": 110000,
+   "salary_max": 125000,
+   "posted": "2026-12-02",
+   "url": "/jobs/job-285.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Driftmark",
+   "location": "Austin",
+   "salary_min": 130000,
+   "salary_max": 160000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-286.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Brightloop",
+   "location": "Leeds",
+   "salary_min": 60000,
+   "salary_max": 90000,
+   "posted": "2026-12-06",
+   "url": "/jobs/job-287.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Quarry Labs",
+   "location": "Porto",
+   "salary_min": 110000,
+   "salary_max": 145000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-288.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Brightloop",
+   "location": "Austin",
+   "salary_min": 85000,
+   "salary_max": 120000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-289.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Brightloop",
+   "location": "Halifax",
+   "salary_min": 120000,
+   "salary_max": 140000,
+   "posted": "2026-11-17",
+   "url": "/jobs/job-290.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Stackyard",
+   "location": "Leeds",
+   "salary_min": 100000,
+   "salary_max": 125000,
+   "posted": "2026-11-24",
+   "url": "/jobs/job-291.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Lumenfold",
+   "location": "Bilbao",
+   "salary_min": 125000,
+   "salary_max": 145000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-292.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Tidewater",
+   "location": "Ghent",
+   "salary_min": 135000,
+   "salary_max": 165000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-293.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Brightloop",
+   "location": "Lyon",
+   "salary_min": 95000,
+   "salary_max": 140000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-294.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Copperfield",
+   "location": "Osaka",
+   "salary_min": 80000,
+   "salary_max": 110000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-295.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Lumenfold",
+   "location": "Porto",
+   "salary_min": 125000,
+   "salary_max": 135000,
+   "posted": "2026-11-20",
+   "url": "/jobs/job-296.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Stackyard",
+   "location": "Denver",
+   "salary_min": 60000,
+   "salary_max": 80000,
+   "posted": "2026-12-05",
+   "url": "/jobs/job-297.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Tidewater",
+   "location": "Osaka",
+   "salary_min": 65000,
+   "salary_max": 75000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-298.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Kelpworks",
+   "location": "Leeds",
+   "salary_min": 125000,
+   "salary_max": 145000,
+   "posted": "2026-11-20",
+   "url": "/jobs/job-299.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Northbeam",
+   "location": "Cork",
+   "salary_min": 100000,
+   "salary_max": 115000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-300.html"
+  }
+ ],
+ "page-16.html": [
+  {
+   "title": "Frontend Developer",
+   "company": "Quarry Labs",
+   "location": "Leeds",
+   "salary_min": 85000,
+   "salary_max": 120000,
+   "posted": "2026-11-14",
+   "url": "/jobs/job-301.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Northbeam",
+   "location": "Bilbao",
+   "salary_min": 50000,
+   "salary_max": 80000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-302.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Driftmark",
+   "location": "Bilbao",
+   "salary_min": 65000,
+   "salary_max": 90000,
+   "posted": "2026-11-13",
+   "url": "/jobs/job-303.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Driftmark",
+   "location": "Cork",
+   "salary_min": 55000,
+   "salary_max": 70000,
+   "posted": "2026-11-18",
+   "url": "/jobs/job-304.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Lumenfold",
+   "location": "Osaka",
+   "salary_min": 60000,
+   "salary_max": 100000,
+   "posted": "2026-12-06",
+   "url": "/jobs/job-305.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Brightloop",
+   "location": "Osaka",
+   "salary_min": 90000,
+   "salary_max": 105000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-306.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Quarry Labs",
+   "location": "Ghent",
+   "salary_min": 135000,
+   "salary_max": 175000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-307.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Brightloop",
+   "location": "Austin",
+   "salary_min": 65000,
+   "salary_max": 80000,
+   "posted": "2026-12-13",
+   "url": "/jobs/job-308.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Tidewater",
+   "location": "Denver",
+   "salary_min": 110000,
+   "salary_max": 145000,
+   "posted": "2026-11-13",
+   "url": "/jobs/job-309.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Pinecrest",
+   "location": "Halifax",
+   "salary_min": 75000,
+   "salary_max": 115000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-310.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Copperfield",
+   "location": "Tallinn",
+   "salary_min": 125000,
+   "salary_max": 170000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-311.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Lumenfold",
+   "location": "Leeds",
+   "salary_min": 105000,
+   "salary_max": 145000,
+   "posted": "2026-12-08",
+   "url": "/jobs/job-312.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Quarry Labs",
+   "location": "Leeds",
+   "salary_min": 80000,
+   "salary_max": 90000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-313.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Brightloop",
+   "location": "Tallinn",
+   "salary_min": 80000,
+   "salary_max": 110000,
+   "posted": "2026-12-05",
+   "url": "/jobs/job-314.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Stackyard",
+   "location": "Tallinn",
+   "salary_min": 120000,
+   "salary_max": 140000,
+   "posted": "2026-12-02",
+   "url": "/jobs/job-315.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Tidewater",
+   "location": "Osaka",
+   "salary_min": 135000,
+   "salary_max": 150000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-316.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Northbeam",
+   "location": "Leeds",
+   "salary_min": 70000,
+   "salary_max": 105000,
+   "posted": "2026-12-07",
+   "url": "/jobs/job-317.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Northbeam",
+   "location": "Porto",
+   "salary_min": 65000,
+   "salary_max": 85000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-318.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Northbeam",
+   "location": "Krak\u00f3w",
+   "salary_min": 65000,
+   "salary_max": 90000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-319.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Lumenfold",
+   "location": "Austin",
+   "salary_min": 105000,
+   "salary_max": 150000,
+   "posted": "2026-12-01",
+   "url": "/jobs/job-320.html"
+  }
+ ],
+ "page-17.html": [
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Lumenfold",
+   "location": "Tallinn",
+   "salary_min": 120000,
+   "salary_max": 155000,
+   "posted": "2026-12-03",
+   "url": "/jobs/job-321.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Kelpworks",
+   "location": "Ghent",
+   "salary_min": 60000,
+   "salary_max": 85000,
+   "posted": "2026-11-12",
+   "url": "/jobs/job-322.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Tidewater",
+   "location": "Halifax",
+   "salary_min": 100000,
+   "salary_max": 115000,
+   "posted": "2026-12-08",
+   "url": "/jobs/job-323.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Stackyard",
+   "location": "Krak\u00f3w",
+   "salary_min": 100000,
+   "salary_max": 120000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-324.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Kelpworks",
+   "location": "Krak\u00f3w",
+   "salary_min": 125000,
+   "salary_max": 165000,
+   "posted": "2026-11-30",
+   "url": "/jobs/job-325.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Stackyard",
+   "location": "Ghent",
+   "salary_min": 90000,
+   "salary_max": 110000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-326.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Stackyard",
+   "location": "Tallinn",
+   "salary_min": 60000,
+   "salary_max": 95000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-327.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Northbeam",
+   "location": "Halifax",
+   "salary_min": 70000,
+   "salary_max": 100000,
+   "posted": "2026-11-15",
+   "url": "/jobs/job-328.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Stackyard",
+   "location": "Austin",
+   "salary_min": 120000,
+   "salary_max": 160000,
+   "posted": "2026-11-07",
+   "url": "/jobs/job-329.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Kelpworks",
+   "location": "Leeds",
+   "salary_min": 50000,
+   "salary_max": 80000,
+   "posted": "2026-12-05",
+   "url": "/jobs/job-330.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Driftmark",
+   "location": "Halifax",
+   "salary_min": 100000,
+   "salary_max": 140000,
+   "posted": "2026-11-11",
+   "url": "/jobs/job-331.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Brightloop",
+   "location": "Cork",
+   "salary_min": 105000,
+   "salary_max": 125000,
+   "posted": "2026-12-02",
+   "url": "/jobs/job-332.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Quarry Labs",
+   "location": "Osaka",
+   "salary_min": 65000,
+   "salary_max": 85000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-333.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Pinecrest",
+   "location": "Cork",
+   "salary_min": 135000,
+   "salary_max": 170000,
+   "posted": "2026-11-13",
+   "url": "/jobs/job-334.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Driftmark",
+   "location": "Porto",
+   "salary_min": 60000,
+   "salary_max": 80000,
+   "posted": "2026-11-14",
+   "url": "/jobs/job-335.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Quarry Labs",
+   "location": "Cork",
+   "salary_min": 60000,
+   "salary_max": 95000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-336.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Stackyard",
+   "location": "Porto",
+   "salary_min": 125000,
+   "salary_max": 170000,
+   "posted": "2026-11-15",
+   "url": "/jobs/job-337.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Northbeam",
+   "location": "Ghent",
+   "salary_min": 135000,
+   "salary_max": 165000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-338.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Stackyard",
+   "location": "Tallinn",
+   "salary_min": 115000,
+   "salary_max": 155000,
+   "posted": "2026-11-14",
+   "url": "/jobs/job-339.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Driftmark",
+   "location": "Tallinn",
+   "salary_min": 115000,
+   "salary_max": 145000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-340.html"
+  }
+ ],
+ "page-18.html": [
+  {
+   "title": "Engineering Manager",
+   "company": "Copperfield",
+   "location": "Tallinn",
+   "salary_min": 50000,
+   "salary_max": 70000,
+   "posted": "2026-11-13",
+   "url": "/jobs/job-341.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Stackyard",
+   "location": "Lyon",
+   "salary_min": 125000,
+   "salary_max": 170000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-342.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Driftmark",
+   "location": "Halifax",
+   "salary_min": 105000,
+   "salary_max": 130000,
+   "posted": "2026-11-20",
+   "url": "/jobs/job-343.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Pinecrest",
+   "location": "Krak\u00f3w",
+   "salary_min": 105000,
+   "salary_max": 120000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-344.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Quarry Labs",
+   "location": "Austin",
+   "salary_min": 100000,
+   "salary_max": 120000,
+   "posted": "2026-11-26",
+   "url": "/jobs/job-345.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Lumenfold",
+   "location": "Bilbao",
+   "salary_min": 55000,
+   "salary_max": 80000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-346.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Lumenfold",
+   "location": "Ghent",
+   "salary_min": 80000,
+   "salary_max": 105000,
+   "posted": "2026-12-08",
+   "url": "/jobs/job-347.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Quarry Labs",
+   "location": "Tallinn",
+   "salary_min": 135000,
+   "salary_max": 155000,
+   "posted": "2026-12-06",
+   "url": "/jobs/job-348.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Brightloop",
+   "location": "Tallinn",
+   "salary_min": 95000,
+   "salary_max": 125000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-349.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Copperfield",
+   "location": "Ghent",
+   "salary_min": 65000,
+   "salary_max": 110000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-350.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Tidewater",
+   "location": "Lyon",
+   "salary_min": 75000,
+   "salary_max": 105000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-351.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Stackyard",
+   "location": "Osaka",
+   "salary_min": 60000,
+   "salary_max": 85000,
+   "posted": "2026-12-09",
+   "url": "/jobs/job-352.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Stackyard",
+   "location": "Denver",
+   "salary_min": 125000,
+   "salary_max": 160000,
+   "posted": "2026-11-26",
+   "url": "/jobs/job-353.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Tidewater",
+   "location": "Lyon",
+   "salary_min": 95000,
+   "salary_max": 115000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-354.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Stackyard",
+   "location": "Halifax",
+   "salary_min": 85000,
+   "salary_max": 115000,
+   "posted": "2026-12-07",
+   "url": "/jobs/job-355.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Driftmark",
+   "location": "Denver",
+   "salary_min": 100000,
+   "salary_max": 120000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-356.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Stackyard",
+   "location": "Cork",
+   "salary_min": 100000,
+   "salary_max": 145000,
+   "posted": "2026-11-15",
+   "url": "/jobs/job-357.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Driftmark",
+   "location": "Denver",
+   "salary_min": 50000,
+   "salary_max": 65000,
+   "posted": "2026-11-11",
+   "url": "/jobs/job-358.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Tidewater",
+   "location": "Porto",
+   "salary_min": 65000,
+   "salary_max": 90000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-359.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Driftmark",
+   "location": "Krak\u00f3w",
+   "salary_min": 125000,
+   "salary_max": 140000,
+   "posted": "2026-11-30",
+   "url": "/jobs/job-360.html"
+  }
+ ],
+ "page-19.html": [
+  {
+   "title": "Data Analyst",
+   "company": "Lumenfold",
+   "location": "Tallinn",
+   "salary_min": 95000,
+   "salary_max": 120000,
+   "posted": "2026-11-12",
+   "url": "/jobs/job-361.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Copperfield",
+   "location": "Porto",
+   "salary_min": 115000,
+   "salary_max": 145000,
+   "posted": "2026-12-07",
+   "url": "/jobs/job-362.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Quarry Labs",
+   "location": "Tallinn",
+   "salary_min": 125000,
+   "salary_max": 165000,
+   "posted": "2026-11-15",
+   "url": "/jobs/job-363.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Stackyard",
+   "location": "Krak\u00f3w",
+   "salary_min": 110000,
+   "salary_max": 130000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-364.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Lumenfold",
+   "location": "Porto",
+   "salary_min": 100000,
+   "salary_max": 130000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-365.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Copperfield",
+   "location": "Krak\u00f3w",
+   "salary_min": 110000,
+   "salary_max": 145000,
+   "posted": "2026-11-17",
+   "url": "/jobs/job-366.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Driftmark",
+   "location": "Halifax",
+   "salary_min": 50000,
+   "salary_max": 95000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-367.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Brightloop",
+   "location": "Ghent",
+   "salary_min": 125000,
+   "salary_max": 155000,
+   "posted": "2026-11-26",
+   "url": "/jobs/job-368.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Pinecrest",
+   "location": "Leeds",
+   "salary_min": 75000,
+   "salary_max": 95000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-369.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Stackyard",
+   "location": "Cork",
+   "salary_min": 95000,
+   "salary_max": 110000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-370.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Copperfield",
+   "location": "Denver",
+   "salary_min": 75000,
+   "salary_max": 90000,
+   "posted": "2026-12-07",
+   "url": "/jobs/job-371.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Lumenfold",
+   "location": "Leeds",
+   "salary_min": 90000,
+   "salary_max": 110000,
+   "posted": "2026-12-01",
+   "url": "/jobs/job-372.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Lumenfold",
+   "location": "Tallinn",
+   "salary_min": 85000,
+   "salary_max": 130000,
+   "posted": "2026-12-05",
+   "url": "/jobs/job-373.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Kelpworks",
+   "location": "Halifax",
+   "salary_min": 125000,
+   "salary_max": 135000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-374.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Quarry Labs",
+   "location": "Bilbao",
+   "salary_min": 130000,
+   "salary_max": 170000,
+   "posted": "2026-11-26",
+   "url": "/jobs/job-375.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Quarry Labs",
+   "location": "Cork",
+   "salary_min": 60000,
+   "salary_max": 100000,
+   "posted": "2026-12-07",
+   "url": "/jobs/job-376.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Tidewater",
+   "location": "Osaka",
+   "salary_min": 100000,
+   "salary_max": 130000,
+   "posted": "2026-11-15",
+   "url": "/jobs/job-377.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Brightloop",
+   "location": "Ghent",
+   "salary_min": 75000,
+   "salary_max": 95000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-378.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Brightloop",
+   "location": "Halifax",
+   "salary_min": 105000,
+   "salary_max": 140000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-379.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Copperfield",
+   "location": "Cork",
+   "salary_min": 55000,
+   "salary_max": 80000,
+   "posted": "2026-12-10",
+   "url": "/jobs/job-380.html"
+  }
+ ],
+ "page-20.html": [
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Pinecrest",
+   "location": "Krak\u00f3w",
+   "salary_min": 105000,
+   "salary_max": 135000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-381.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Brightloop",
+   "location": "Lyon",
+   "salary_min": 120000,
+   "salary_max": 140000,
+   "posted": "2026-12-06",
+   "url": "/jobs/job-382.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Kelpworks",
+   "location": "Osaka",
+   "salary_min": 50000,
+   "salary_max": 85000,
+   "posted": "2026-12-06",
+   "url": "/jobs/job-383.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Tidewater",
+   "location": "Krak\u00f3w",
+   "salary_min": 90000,
+   "salary_max": 115000,
+   "posted": "2026-11-15",
+   "url": "/jobs/job-384.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Brightloop",
+   "location": "Ghent",
+   "salary_min": 95000,
+   "salary_max": 135000,
+   "posted": "2026-11-27",
+   "url": "/jobs/job-385.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Kelpworks",
+   "location": "Bilbao",
+   "salary_min": 135000,
+   "salary_max": 150000,
+   "posted": "2026-11-18",
+   "url": "/jobs/job-386.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Quarry Labs",
+   "location": "Osaka",
+   "salary_min": 105000,
+   "salary_max": 150000,
+   "posted": "2026-12-04",
+   "url": "/jobs/job-387.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Lumenfold",
+   "location": "Denver",
+   "salary_min": 125000,
+   "salary_max": 135000,
+   "posted": "2026-12-13",
+   "url": "/jobs/job-388.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Kelpworks",
+   "location": "Denver",
+   "salary_min": 110000,
+   "salary_max": 145000,
+   "posted": "2026-12-15",
+   "url": "/jobs/job-389.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Copperfield",
+   "location": "Austin",
+   "salary_min": 95000,
+   "salary_max": 115000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-390.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Quarry Labs",
+   "location": "Tallinn",
+   "salary_min": 75000,
+   "salary_max": 110000,
+   "posted": "2026-11-09",
+   "url": "/jobs/job-391.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Kelpworks",
+   "location": "Tallinn",
+   "salary_min": 65000,
+   "salary_max": 75000,
+   "posted": "2026-12-15",
+   "url": "/jobs/job-392.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Pinecrest",
+   "location": "Porto",
+   "salary_min": 120000,
+   "salary_max": 160000,
+   "posted": "2026-12-04",
+   "url": "/jobs/job-393.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Pinecrest",
+   "location": "Denver",
+   "salary_min": 115000,
+   "salary_max": 155000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-394.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Stackyard",
+   "location": "Porto",
+   "salary_min": 75000,
+   "salary_max": 110000,
+   "posted": "2026-12-10",
+   "url": "/jobs/job-395.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Driftmark",
+   "location": "Denver",
+   "salary_min": 65000,
+   "salary_max": 90000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-396.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Northbeam",
+   "location": "Leeds",
+   "salary_min": 100000,
+   "salary_max": 145000,
+   "posted": "2026-12-09",
+   "url": "/jobs/job-397.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Tidewater",
+   "location": "Cork",
+   "salary_min": 95000,
+   "salary_max": 115000,
+   "posted": "2026-11-17",
+   "url": "/jobs/job-398.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Quarry Labs",
+   "location": "Bilbao",
+   "salary_min": 125000,
+   "salary_max": 170000,
+   "posted": "2026-11-24",
+   "url": "/jobs/job-399.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Quarry Labs",
+   "location": "Krak\u00f3w",
+   "salary_min": 130000,
+   "salary_max": 175000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-400.html"
+  }
+ ],
+ "page-21.html": [
+  {
+   "title": "Frontend Developer",
+   "company": "Copperfield",
+   "location": "Cork",
+   "salary_min": 65000,
+   "salary_max": 85000,
+   "posted": "2026-12-10",
+   "url": "/jobs/job-401.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Pinecrest",
+   "location": "Denver",
+   "salary_min": 65000,
+   "salary_max": 105000,
+   "posted": "2026-12-12",
+   "url": "/jobs/job-402.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Lumenfold",
+   "location": "Tallinn",
+   "salary_min": 85000,
+   "salary_max": 100000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-403.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Driftmark",
+   "location": "Austin",
+   "salary_min": 70000,
+   "salary_max": 85000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-404.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Northbeam",
+   "location": "Ghent",
+   "salary_min": 110000,
+   "salary_max": 120000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-405.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Lumenfold",
+   "location": "Leeds",
+   "salary_min": 65000,
+   "salary_max": 80000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-406.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Copperfield",
+   "location": "Leeds",
+   "salary_min": 65000,
+   "salary_max": 90000,
+   "posted": "2026-12-02",
+   "url": "/jobs/job-407.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Copperfield",
+   "location": "Bilbao",
+   "salary_min": 110000,
+   "salary_max": 130000,
+   "posted": "2026-12-08",
+   "url": "/jobs/job-408.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Driftmark",
+   "location": "Denver",
+   "salary_min": 105000,
+   "salary_max": 115000,
+   "posted": "2026-12-10",
+   "url": "/jobs/job-409.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Kelpworks",
+   "location": "Cork",
+   "salary_min": 85000,
+   "salary_max": 125000,
+   "posted": "2026-11-28",
+   "url": "/jobs/job-410.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Brightloop",
+   "location": "Ghent",
+   "salary_min": 120000,
+   "salary_max": 160000,
+   "posted": "2026-12-01",
+   "url": "/jobs/job-411.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Kelpworks",
+   "location": "Krak\u00f3w",
+   "salary_min": 75000,
+   "salary_max": 90000,
+   "posted": "2026-11-07",
+   "url": "/jobs/job-412.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Stackyard",
+   "location": "Krak\u00f3w",
+   "salary_min": 120000,
+   "salary_max": 130000,
+   "posted": "2026-12-01",
+   "url": "/jobs/job-413.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Tidewater",
+   "location": "Bilbao",
+   "salary_min": 65000,
+   "salary_max": 80000,
+   "posted": "2026-11-07",
+   "url": "/jobs/job-414.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Pinecrest",
+   "location": "Bilbao",
+   "salary_min": 130000,
+   "salary_max": 150000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-415.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Stackyard",
+   "location": "Lyon",
+   "salary_min": 105000,
+   "salary_max": 115000,
+   "posted": "2026-11-30",
+   "url": "/jobs/job-416.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Copperfield",
+   "location": "Denver",
+   "salary_min": 110000,
+   "salary_max": 120000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-417.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Northbeam",
+   "location": "Tallinn",
+   "salary_min": 120000,
+   "salary_max": 160000,
+   "posted": "2026-11-27",
+   "url": "/jobs/job-418.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Brightloop",
+   "location": "Denver",
+   "salary_min": 55000,
+   "salary_max": 80000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-419.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Kelpworks",
+   "location": "Lyon",
+   "salary_min": 50000,
+   "salary_max": 70000,
+   "posted": "2026-12-10",
+   "url": "/jobs/job-420.html"
+  }
+ ],
+ "page-22.html": [
+  {
+   "title": "Data Engineer",
+   "company": "Kelpworks",
+   "location": "Lyon",
+   "salary_min": 50000,
+   "salary_max": 85000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-421.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Lumenfold",
+   "location": "Leeds",
+   "salary_min": 130000,
+   "salary_max": 165000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-422.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Copperfield",
+   "location": "Ghent",
+   "salary_min": 55000,
+   "salary_max": 80000,
+   "posted": "2026-12-15",
+   "url": "/jobs/job-423.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Brightloop",
+   "location": "Leeds",
+   "salary_min": 60000,
+   "salary_max": 100000,
+   "posted": "2026-11-07",
+   "url": "/jobs/job-424.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Copperfield",
+   "location": "Krak\u00f3w",
+   "salary_min": 115000,
+   "salary_max": 150000,
+   "posted": "2026-12-04",
+   "url": "/jobs/job-425.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Kelpworks",
+   "location": "Cork",
+   "salary_min": 95000,
+   "salary_max": 130000,
+   "posted": "2026-12-09",
+   "url": "/jobs/job-426.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Tidewater",
+   "location": "Krak\u00f3w",
+   "salary_min": 135000,
+   "salary_max": 155000,
+   "posted": "2026-11-13",
+   "url": "/jobs/job-427.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Copperfield",
+   "location": "Osaka",
+   "salary_min": 130000,
+   "salary_max": 165000,
+   "posted": "2026-12-09",
+   "url": "/jobs/job-428.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Quarry Labs",
+   "location": "Lyon",
+   "salary_min": 95000,
+   "salary_max": 125000,
+   "posted": "2026-11-12",
+   "url": "/jobs/job-429.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Stackyard",
+   "location": "Tallinn",
+   "salary_min": 135000,
+   "salary_max": 160000,
+   "posted": "2026-12-05",
+   "url": "/jobs/job-430.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Tidewater",
+   "location": "Bilbao",
+   "salary_min": 115000,
+   "salary_max": 140000,
+   "posted": "2026-11-11",
+   "url": "/jobs/job-431.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Copperfield",
+   "location": "Denver",
+   "salary_min": 65000,
+   "salary_max": 110000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-432.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Tidewater",
+   "location": "Cork",
+   "salary_min": 105000,
+   "salary_max": 120000,
+   "posted": "2026-11-15",
+   "url": "/jobs/job-433.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Copperfield",
+   "location": "Lyon",
+   "salary_min": 55000,
+   "salary_max": 100000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-434.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Lumenfold",
+   "location": "Bilbao",
+   "salary_min": 120000,
+   "salary_max": 160000,
+   "posted": "2026-11-17",
+   "url": "/jobs/job-435.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Driftmark",
+   "location": "Porto",
+   "salary_min": 70000,
+   "salary_max": 95000,
+   "posted": "2026-12-13",
+   "url": "/jobs/job-436.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Northbeam",
+   "location": "Austin",
+   "salary_min": 110000,
+   "salary_max": 145000,
+   "posted": "2026-11-28",
+   "url": "/jobs/job-437.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Lumenfold",
+   "location": "Cork",
+   "salary_min": 110000,
+   "salary_max": 150000,
+   "posted": "2026-12-07",
+   "url": "/jobs/job-438.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Kelpworks",
+   "location": "Bilbao",
+   "salary_min": 115000,
+   "salary_max": 125000,
+   "posted": "2026-12-14",
+   "url": "/jobs/job-439.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Tidewater",
+   "location": "Krak\u00f3w",
+   "salary_min": 60000,
+   "salary_max": 105000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-440.html"
+  }
+ ],
+ "page-23.html": [
+  {
+   "title": "Data Engineer",
+   "company": "Copperfield",
+   "location": "Lyon",
+   "salary_min": 120000,
+   "salary_max": 145000,
+   "posted": "2026-11-26",
+   "url": "/jobs/job-441.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Lumenfold",
+   "location": "Austin",
+   "salary_min": 105000,
+   "salary_max": 150000,
+   "posted": "2026-12-07",
+   "url": "/jobs/job-442.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Pinecrest",
+   "location": "Lyon",
+   "salary_min": 50000,
+   "salary_max": 75000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-443.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Brightloop",
+   "location": "Tallinn",
+   "salary_min": 135000,
+   "salary_max": 170000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-444.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Stackyard",
+   "location": "Bilbao",
+   "salary_min": 70000,
+   "salary_max": 85000,
+   "posted": "2026-11-07",
+   "url": "/jobs/job-445.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Tidewater",
+   "location": "Lyon",
+   "salary_min": 110000,
+   "salary_max": 120000,
+   "posted": "2026-11-14",
+   "url": "/jobs/job-446.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Quarry Labs",
+   "location": "Osaka",
+   "salary_min": 80000,
+   "salary_max": 105000,
+   "posted": "2026-11-26",
+   "url": "/jobs/job-447.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Driftmark",
+   "location": "Lyon",
+   "salary_min": 110000,
+   "salary_max": 125000,
+   "posted": "2026-12-06",
+   "url": "/jobs/job-448.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Quarry Labs",
+   "location": "Halifax",
+   "salary_min": 60000,
+   "salary_max": 105000,
+   "posted": "2026-11-17",
+   "url": "/jobs/job-449.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Stackyard",
+   "location": "Ghent",
+   "salary_min": 80000,
+   "salary_max": 90000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-450.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Quarry Labs",
+   "location": "Denver",
+   "salary_min": 125000,
+   "salary_max": 165000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-451.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Lumenfold",
+   "location": "Tallinn",
+   "salary_min": 130000,
+   "salary_max": 175000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-452.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Kelpworks",
+   "location": "Tallinn",
+   "salary_min": 105000,
+   "salary_max": 140000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-453.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Stackyard",
+   "location": "Krak\u00f3w",
+   "salary_min": 125000,
+   "salary_max": 145000,
+   "posted": "2026-11-21",
+   "url": "/jobs/job-454.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Lumenfold",
+   "location": "Austin",
+   "salary_min": 115000,
+   "salary_max": 160000,
+   "posted": "2026-11-24",
+   "url": "/jobs/job-455.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Kelpworks",
+   "location": "Halifax",
+   "salary_min": 85000,
+   "salary_max": 110000,
+   "posted": "2026-12-10",
+   "url": "/jobs/job-456.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Brightloop",
+   "location": "Lyon",
+   "salary_min": 70000,
+   "salary_max": 85000,
+   "posted": "2026-12-02",
+   "url": "/jobs/job-457.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Kelpworks",
+   "location": "Krak\u00f3w",
+   "salary_min": 105000,
+   "salary_max": 125000,
+   "posted": "2026-11-20",
+   "url": "/jobs/job-458.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Driftmark",
+   "location": "Lyon",
+   "salary_min": 75000,
+   "salary_max": 115000,
+   "posted": "2026-12-14",
+   "url": "/jobs/job-459.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Lumenfold",
+   "location": "Austin",
+   "salary_min": 130000,
+   "salary_max": 140000,
+   "posted": "2026-11-08",
+   "url": "/jobs/job-460.html"
+  }
+ ],
+ "page-24.html": [
+  {
+   "title": "Product Designer",
+   "company": "Driftmark",
+   "location": "Lyon",
+   "salary_min": 50000,
+   "salary_max": 70000,
+   "posted": "2026-11-22",
+   "url": "/jobs/job-461.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Lumenfold",
+   "location": "Ghent",
+   "salary_min": 100000,
+   "salary_max": 120000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-462.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Lumenfold",
+   "location": "Ghent",
+   "salary_min": 105000,
+   "salary_max": 140000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-463.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Tidewater",
+   "location": "Austin",
+   "salary_min": 115000,
+   "salary_max": 130000,
+   "posted": "2026-11-16",
+   "url": "/jobs/job-464.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Kelpworks",
+   "location": "Denver",
+   "salary_min": 65000,
+   "salary_max": 110000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-465.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Copperfield",
+   "location": "Bilbao",
+   "salary_min": 80000,
+   "salary_max": 120000,
+   "posted": "2026-12-15",
+   "url": "/jobs/job-466.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Lumenfold",
+   "location": "Leeds",
+   "salary_min": 120000,
+   "salary_max": 165000,
+   "posted": "2026-11-29",
+   "url": "/jobs/job-467.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Copperfield",
+   "location": "Bilbao",
+   "salary_min": 105000,
+   "salary_max": 125000,
+   "posted": "2026-11-27",
+   "url": "/jobs/job-468.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Brightloop",
+   "location": "Cork",
+   "salary_min": 115000,
+   "salary_max": 130000,
+   "posted": "2026-11-27",
+   "url": "/jobs/job-469.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Lumenfold",
+   "location": "Krak\u00f3w",
+   "salary_min": 85000,
+   "salary_max": 110000,
+   "posted": "2026-11-28",
+   "url": "/jobs/job-470.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Northbeam",
+   "location": "Krak\u00f3w",
+   "salary_min": 60000,
+   "salary_max": 70000,
+   "posted": "2026-11-26",
+   "url": "/jobs/job-471.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Lumenfold",
+   "location": "Krak\u00f3w",
+   "salary_min": 125000,
+   "salary_max": 140000,
+   "posted": "2026-11-12",
+   "url": "/jobs/job-472.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Brightloop",
+   "location": "Lyon",
+   "salary_min": 50000,
+   "salary_max": 95000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-473.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Pinecrest",
+   "location": "Halifax",
+   "salary_min": 100000,
+   "salary_max": 135000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-474.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Pinecrest",
+   "location": "Ghent",
+   "salary_min": 50000,
+   "salary_max": 85000,
+   "posted": "2026-12-11",
+   "url": "/jobs/job-475.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Brightloop",
+   "location": "Porto",
+   "salary_min": 105000,
+   "salary_max": 115000,
+   "posted": "2026-11-10",
+   "url": "/jobs/job-476.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Lumenfold",
+   "location": "Krak\u00f3w",
+   "salary_min": 105000,
+   "salary_max": 115000,
+   "posted": "2026-11-25",
+   "url": "/jobs/job-477.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Northbeam",
+   "location": "Leeds",
+   "salary_min": 100000,
+   "salary_max": 140000,
+   "posted": "2026-11-05",
+   "url": "/jobs/job-478.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Brightloop",
+   "location": "Osaka",
+   "salary_min": 125000,
+   "salary_max": 145000,
+   "posted": "2026-11-20",
+   "url": "/jobs/job-479.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Kelpworks",
+   "location": "Ghent",
+   "salary_min": 125000,
+   "salary_max": 140000,
+   "posted": "2026-12-01",
+   "url": "/jobs/job-480.html"
+  }
+ ],
+ "page-25.html": [
+  {
+   "title": "Data Analyst",
+   "company": "Northbeam",
+   "location": "Leeds",
+   "salary_min": 125000,
+   "salary_max": 140000,
+   "posted": "2026-12-06",
+   "url": "/jobs/job-481.html"
+  },
+  {
+   "title": "Backend Engineer",
+   "company": "Stackyard",
+   "location": "Osaka",
+   "salary_min": 55000,
+   "salary_max": 100000,
+   "posted": "2026-12-02",
+   "url": "/jobs/job-482.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Quarry Labs",
+   "location": "Krak\u00f3w",
+   "salary_min": 60000,
+   "salary_max": 85000,
+   "posted": "2026-12-07",
+   "url": "/jobs/job-483.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Quarry Labs",
+   "location": "Tallinn",
+   "salary_min": 65000,
+   "salary_max": 85000,
+   "posted": "2026-11-07",
+   "url": "/jobs/job-484.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Northbeam",
+   "location": "Austin",
+   "salary_min": 85000,
+   "salary_max": 130000,
+   "posted": "2026-11-30",
+   "url": "/jobs/job-485.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Driftmark",
+   "location": "Lyon",
+   "salary_min": 125000,
+   "salary_max": 170000,
+   "posted": "2026-11-11",
+   "url": "/jobs/job-486.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Copperfield",
+   "location": "Porto",
+   "salary_min": 50000,
+   "salary_max": 80000,
+   "posted": "2026-12-15",
+   "url": "/jobs/job-487.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Driftmark",
+   "location": "Osaka",
+   "salary_min": 60000,
+   "salary_max": 90000,
+   "posted": "2026-12-07",
+   "url": "/jobs/job-488.html"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Tidewater",
+   "location": "Leeds",
+   "salary_min": 105000,
+   "salary_max": 150000,
+   "posted": "2026-12-15",
+   "url": "/jobs/job-489.html"
+  },
+  {
+   "title": "QA Engineer",
+   "company": "Lumenfold",
+   "location": "Osaka",
+   "salary_min": 90000,
+   "salary_max": 125000,
+   "posted": "2026-11-24",
+   "url": "/jobs/job-490.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Driftmark",
+   "location": "Halifax",
+   "salary_min": 55000,
+   "salary_max": 90000,
+   "posted": "2026-11-26",
+   "url": "/jobs/job-491.html"
+  },
+  {
+   "title": "Frontend Developer",
+   "company": "Pinecrest",
+   "location": "Osaka",
+   "salary_min": 125000,
+   "salary_max": 150000,
+   "posted": "2026-11-20",
+   "url": "/jobs/job-492.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Stackyard",
+   "location": "Osaka",
+   "salary_min": 135000,
+   "salary_max": 145000,
+   "posted": "2026-12-02",
+   "url": "/jobs/job-493.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Brightloop",
+   "location": "Cork",
+   "salary_min": 135000,
+   "salary_max": 160000,
+   "posted": "2026-12-02",
+   "url": "/jobs/job-494.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Northbeam",
+   "location": "Lyon",
+   "salary_min": 130000,
+   "salary_max": 170000,
+   "posted": "2026-11-30",
+   "url": "/jobs/job-495.html"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Kelpworks",
+   "location": "Austin",
+   "salary_min": 120000,
+   "salary_max": 160000,
+   "posted": "2026-12-04",
+   "url": "/jobs/job-496.html"
+  },
+  {
+   "title": "Engineering Manager",
+   "company": "Kelpworks",
+   "location": "Porto",
+   "salary_min": 80000,
+   "salary_max": 105000,
+   "posted": "2026-11-19",
+   "url": "/jobs/job-497.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Tidewater",
+   "location": "Halifax",
+   "salary_min": 100000,
+   "salary_max": 140000,
+   "posted": "2026-11-23",
+   "url": "/jobs/job-498.html"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Tidewater",
+   "location": "Ghent",
+   "salary_min": 135000,
+   "salary_max": 175000,
+   "posted": "2026-11-17",
+   "url": "/jobs/job-499.html"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "Northbeam",
+   "location": "Bilbao",
+   "salary_min": 130000,
+   "salary_max": 150000,
+   "posted": "2026-11-27",
+   "url": "/jobs/job-500.html"
+  }
+ ]
+}

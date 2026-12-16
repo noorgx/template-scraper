@@ -1,0 +1,48 @@
+{
+ "item_selector": "article.product_pod",
+ "next_page_selector": "a.next",
+ "fields": [
+  {
+   "name": "title",
+   "selector": "h3 a",
+   "attr": "title"
+  },
+  {
+   "name": "author",
+   "selector": ".author",
+   "regex": "by (.+)"
+  },
+  {
+   "name": "price",
+   "selector": ".price_color",
+   "type": "number"
+  },
+  {
+   "name": "rating",
+   "selector": ".star-rating",
+   "attr": "class",
+   "map": {
+    "One": "1",
+    "Two": "2",
+    "Three": "3",
+    "Four": "4",
+    "Five": "5"
+   },
+   "type": "integer"
+  },
+  {
+   "name": "in_stock",
+   "selector": ".availability",
+   "type": "boolean",
+   "true_values": [
+    "In stock"
+   ]
+  },
+  {
+   "name": "url",
+   "selector": "h3 a",
+   "attr": "href",
+   "type": "url"
+  }
+ ]
+}

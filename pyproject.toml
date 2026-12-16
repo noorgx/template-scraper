@@ -1,0 +1,50 @@
+[project]
+name = "template-scraper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=2.21.0",
+    "fastapi>=0.168.1",
+    "httpx>=0.29.0",
+    "openai>=3.70.0",
+    "parsel>=1.12.1",
+    "playwright>=1.66.0",
+    "prometheus-client>=0.27.0",
+    "psycopg[binary,pool]>=3.3.10",
+    "pydantic>=2.14.4",
+    "selectolax>=1.0.2",
+    "uvicorn>=0.57.0",
+]
+
+[project.scripts]
+template-scraper = "template_scraper:main"
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
+
+[tool.ruff]
+line-length = 130
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+
+[tool.ruff.lint.per-file-ignores]
+# SQL, prompts and generated markup read better unwrapped.
+"src/template_scraper/service.py" = ["E501"]
+"src/template_scraper/generate.py" = ["E501"]
+"src/template_scraper/testweb.py" = ["E501"]
+"scripts/generate_sites.py" = ["E501"]

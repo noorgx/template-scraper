@@ -1,0 +1,25 @@
+name: template-scraper
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment: { POSTGRES_USER: ts, POSTGRES_PASSWORD: ts_local_only, POSTGRES_DB: ts }
+    ports: ["54470:5432"]
+    volumes: [db:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U ts"], interval: 3s, retries: 20 }
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: [llm]
+    ports: ["11437:11434"]
+    volumes: [ollama:/root/.ollama]
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: all, capabilities: [gpu] }]
+
+volumes:
+  db:
+  # Reuses the model store other local projects already pulled into (no second copy).
+  ollama:
+    name: ${OLLAMA_VOLUME:-template_scraper_ollama}

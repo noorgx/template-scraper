@@ -1,0 +1,39 @@
+{
+ "item_selector": "tr.bk-row",
+ "next_page_selector": "a.next",
+ "fields": [
+  {
+   "name": "title",
+   "selector": ".bk-title a"
+  },
+  {
+   "name": "author",
+   "selector": ".bk-by"
+  },
+  {
+   "name": "price",
+   "selector": ".bk-cost",
+   "type": "number"
+  },
+  {
+   "name": "rating",
+   "selector": "",
+   "attr": "data-rating",
+   "type": "integer"
+  },
+  {
+   "name": "in_stock",
+   "selector": ".bk-stock",
+   "type": "boolean",
+   "true_values": [
+    "Available"
+   ]
+  },
+  {
+   "name": "url",
+   "selector": ".bk-title a",
+   "attr": "href",
+   "type": "url"
+  }
+ ]
+}

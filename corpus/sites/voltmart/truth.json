@@ -1,0 +1,4052 @@
+{
+ "page-1.html": [
+  {
+   "name": "Corax USB-C Hub X",
+   "price": 577.47,
+   "sale_price": null,
+   "sku": "G73399",
+   "stock": 174,
+   "url": "/gadgets/p-1.html"
+  },
+  {
+   "name": "Strata Wireless Earbuds Pro",
+   "price": 277.03,
+   "sale_price": 221.62,
+   "sku": "E23548",
+   "stock": 90,
+   "url": "/gadgets/p-2.html"
+  },
+  {
+   "name": "Lumio Mechanical Keyboard X",
+   "price": 622.1,
+   "sale_price": 497.68,
+   "sku": "C22001",
+   "stock": 37,
+   "url": "/gadgets/p-3.html"
+  },
+  {
+   "name": "Pellet Wireless Earbuds Max",
+   "price": 723.96,
+   "sale_price": 615.37,
+   "sku": "D31720",
+   "stock": 169,
+   "url": "/gadgets/p-4.html"
+  },
+  {
+   "name": "Nimbus 4K Monitor S",
+   "price": 246.19,
+   "sale_price": null,
+   "sku": "G70985",
+   "stock": 191,
+   "url": "/gadgets/p-5.html"
+  },
+  {
+   "name": "Pellet 4K Monitor Mini",
+   "price": 781.15,
+   "sale_price": null,
+   "sku": "C92601",
+   "stock": 103,
+   "url": "/gadgets/p-6.html"
+  },
+  {
+   "name": "Voltra Router Pro",
+   "price": 296.31,
+   "sale_price": null,
+   "sku": "H37463",
+   "stock": 173,
+   "url": "/gadgets/p-7.html"
+  },
+  {
+   "name": "Pellet Smart Speaker Pro",
+   "price": 736.74,
+   "sale_price": 626.23,
+   "sku": "A32304",
+   "stock": 212,
+   "url": "/gadgets/p-8.html"
+  },
+  {
+   "name": "Strata Router S",
+   "price": 710.96,
+   "sale_price": null,
+   "sku": "C94619",
+   "stock": 63,
+   "url": "/gadgets/p-9.html"
+  },
+  {
+   "name": "Lumio 4K Monitor Pro",
+   "price": 159.31,
+   "sale_price": 135.41,
+   "sku": "C89618",
+   "stock": 214,
+   "url": "/gadgets/p-10.html"
+  },
+  {
+   "name": "Nimbus Mechanical Keyboard Max",
+   "price": 564.76,
+   "sale_price": null,
+   "sku": "A25559",
+   "stock": 224,
+   "url": "/gadgets/p-11.html"
+  },
+  {
+   "name": "Lumio Smart Speaker S",
+   "price": 199.16,
+   "sale_price": null,
+   "sku": "G99362",
+   "stock": 109,
+   "url": "/gadgets/p-12.html"
+  },
+  {
+   "name": "Corax Webcam Pro",
+   "price": 624.49,
+   "sale_price": null,
+   "sku": "F52845",
+   "stock": 119,
+   "url": "/gadgets/p-13.html"
+  },
+  {
+   "name": "Pellet Mechanical Keyboard Pro",
+   "price": 511.77,
+   "sale_price": null,
+   "sku": "H51569",
+   "stock": 71,
+   "url": "/gadgets/p-14.html"
+  },
+  {
+   "name": "Lumio USB-C Hub Max",
+   "price": 330.22,
+   "sale_price": null,
+   "sku": "B44770",
+   "stock": 145,
+   "url": "/gadgets/p-15.html"
+  },
+  {
+   "name": "Voltra Mechanical Keyboard Pro",
+   "price": 54.08,
+   "sale_price": 45.97,
+   "sku": "E11997",
+   "stock": 126,
+   "url": "/gadgets/p-16.html"
+  },
+  {
+   "name": "Corax Webcam X",
+   "price": 25.85,
+   "sale_price": null,
+   "sku": "C24873",
+   "stock": 73,
+   "url": "/gadgets/p-17.html"
+  },
+  {
+   "name": "Lumio Webcam X",
+   "price": 367.0,
+   "sale_price": 293.6,
+   "sku": "F17551",
+   "stock": 53,
+   "url": "/gadgets/p-18.html"
+  },
+  {
+   "name": "Strata Webcam S",
+   "price": 171.0,
+   "sale_price": null,
+   "sku": "A28697",
+   "stock": 54,
+   "url": "/gadgets/p-19.html"
+  },
+  {
+   "name": "Pellet Webcam S",
+   "price": 38.41,
+   "sale_price": null,
+   "sku": "H83875",
+   "stock": 41,
+   "url": "/gadgets/p-20.html"
+  }
+ ],
+ "page-2.html": [
+  {
+   "name": "Voltra Mechanical Keyboard X",
+   "price": 532.27,
+   "sale_price": 425.82,
+   "sku": "B28834",
+   "stock": 104,
+   "url": "/gadgets/p-21.html"
+  },
+  {
+   "name": "Pellet Portable SSD S",
+   "price": 485.86,
+   "sale_price": null,
+   "sku": "A13342",
+   "stock": 157,
+   "url": "/gadgets/p-22.html"
+  },
+  {
+   "name": "Nimbus Webcam X",
+   "price": 314.11,
+   "sale_price": null,
+   "sku": "E16636",
+   "stock": 224,
+   "url": "/gadgets/p-23.html"
+  },
+  {
+   "name": "Corax Router Mini",
+   "price": 778.53,
+   "sale_price": null,
+   "sku": "B22068",
+   "stock": 100,
+   "url": "/gadgets/p-24.html"
+  },
+  {
+   "name": "Strata Smart Speaker Mini",
+   "price": 47.55,
+   "sale_price": null,
+   "sku": "B98898",
+   "stock": 248,
+   "url": "/gadgets/p-25.html"
+  },
+  {
+   "name": "Voltra Portable SSD Max",
+   "price": 71.77,
+   "sale_price": 61.0,
+   "sku": "F38766",
+   "stock": 214,
+   "url": "/gadgets/p-26.html"
+  },
+  {
+   "name": "Corax Smart Speaker S",
+   "price": 212.23,
+   "sale_price": null,
+   "sku": "E42454",
+   "stock": 174,
+   "url": "/gadgets/p-27.html"
+  },
+  {
+   "name": "Lumio Webcam S",
+   "price": 386.12,
+   "sale_price": null,
+   "sku": "C86445",
+   "stock": 14,
+   "url": "/gadgets/p-28.html"
+  },
+  {
+   "name": "Nimbus Wireless Earbuds S",
+   "price": 128.59,
+   "sale_price": null,
+   "sku": "E84916",
+   "stock": 129,
+   "url": "/gadgets/p-29.html"
+  },
+  {
+   "name": "Lumio Router Mini",
+   "price": 537.35,
+   "sale_price": null,
+   "sku": "E24522",
+   "stock": 116,
+   "url": "/gadgets/p-30.html"
+  },
+  {
+   "name": "Voltra Smart Speaker X",
+   "price": 541.98,
+   "sale_price": 487.78,
+   "sku": "B56376",
+   "stock": 123,
+   "url": "/gadgets/p-31.html"
+  },
+  {
+   "name": "Voltra Router X",
+   "price": 522.96,
+   "sale_price": 418.37,
+   "sku": "B28543",
+   "stock": 164,
+   "url": "/gadgets/p-32.html"
+  },
+  {
+   "name": "Voltra Mechanical Keyboard Max",
+   "price": 790.0,
+   "sale_price": null,
+   "sku": "C97946",
+   "stock": 128,
+   "url": "/gadgets/p-33.html"
+  },
+  {
+   "name": "Nimbus USB-C Hub Max",
+   "price": 673.45,
+   "sale_price": null,
+   "sku": "E45820",
+   "stock": 215,
+   "url": "/gadgets/p-34.html"
+  },
+  {
+   "name": "Lumio USB-C Hub X",
+   "price": 431.49,
+   "sale_price": 388.34,
+   "sku": "H17319",
+   "stock": 172,
+   "url": "/gadgets/p-35.html"
+  },
+  {
+   "name": "Nimbus USB-C Hub X",
+   "price": 398.84,
+   "sale_price": null,
+   "sku": "H11348",
+   "stock": 62,
+   "url": "/gadgets/p-36.html"
+  },
+  {
+   "name": "Voltra Smart Speaker Max",
+   "price": 239.17,
+   "sale_price": 191.34,
+   "sku": "F25552",
+   "stock": 150,
+   "url": "/gadgets/p-37.html"
+  },
+  {
+   "name": "Lumio Portable SSD X",
+   "price": 535.46,
+   "sale_price": null,
+   "sku": "B47676",
+   "stock": 242,
+   "url": "/gadgets/p-38.html"
+  },
+  {
+   "name": "Strata Portable SSD Max",
+   "price": 594.21,
+   "sale_price": null,
+   "sku": "A36927",
+   "stock": 119,
+   "url": "/gadgets/p-39.html"
+  },
+  {
+   "name": "Pellet Mechanical Keyboard X",
+   "price": 864.58,
+   "sale_price": null,
+   "sku": "F89550",
+   "stock": 185,
+   "url": "/gadgets/p-40.html"
+  }
+ ],
+ "page-3.html": [
+  {
+   "name": "Lumio 4K Monitor S",
+   "price": 580.84,
+   "sale_price": null,
+   "sku": "E74235",
+   "stock": 74,
+   "url": "/gadgets/p-41.html"
+  },
+  {
+   "name": "Nimbus Router Max",
+   "price": 676.72,
+   "sale_price": 609.05,
+   "sku": "D75400",
+   "stock": 187,
+   "url": "/gadgets/p-42.html"
+  },
+  {
+   "name": "Lumio Wireless Earbuds Max",
+   "price": 427.89,
+   "sale_price": null,
+   "sku": "E23453",
+   "stock": 149,
+   "url": "/gadgets/p-43.html"
+  },
+  {
+   "name": "Pellet 4K Monitor Max",
+   "price": 95.32,
+   "sale_price": null,
+   "sku": "E70655",
+   "stock": 28,
+   "url": "/gadgets/p-44.html"
+  },
+  {
+   "name": "Pellet Webcam S",
+   "price": 824.06,
+   "sale_price": null,
+   "sku": "F20449",
+   "stock": 129,
+   "url": "/gadgets/p-45.html"
+  },
+  {
+   "name": "Lumio Router Pro",
+   "price": 180.81,
+   "sale_price": 153.69,
+   "sku": "C40886",
+   "stock": 150,
+   "url": "/gadgets/p-46.html"
+  },
+  {
+   "name": "Lumio Wireless Earbuds Pro",
+   "price": 506.73,
+   "sale_price": 456.06,
+   "sku": "A89286",
+   "stock": 150,
+   "url": "/gadgets/p-47.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard Pro",
+   "price": 38.38,
+   "sale_price": null,
+   "sku": "A17354",
+   "stock": 53,
+   "url": "/gadgets/p-48.html"
+  },
+  {
+   "name": "Pellet Portable SSD S",
+   "price": 439.63,
+   "sale_price": null,
+   "sku": "E18282",
+   "stock": 231,
+   "url": "/gadgets/p-49.html"
+  },
+  {
+   "name": "Corax Router X",
+   "price": 820.9,
+   "sale_price": null,
+   "sku": "A19662",
+   "stock": 243,
+   "url": "/gadgets/p-50.html"
+  },
+  {
+   "name": "Voltra Smart Speaker S",
+   "price": 358.28,
+   "sale_price": 304.54,
+   "sku": "B33741",
+   "stock": 108,
+   "url": "/gadgets/p-51.html"
+  },
+  {
+   "name": "Pellet Smart Speaker Mini",
+   "price": 493.17,
+   "sale_price": 443.85,
+   "sku": "D87662",
+   "stock": 225,
+   "url": "/gadgets/p-52.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard Pro",
+   "price": 591.22,
+   "sale_price": 502.54,
+   "sku": "D96650",
+   "stock": 102,
+   "url": "/gadgets/p-53.html"
+  },
+  {
+   "name": "Nimbus Smart Speaker Pro",
+   "price": 165.0,
+   "sale_price": 140.25,
+   "sku": "E34281",
+   "stock": 91,
+   "url": "/gadgets/p-54.html"
+  },
+  {
+   "name": "Corax Mechanical Keyboard X",
+   "price": 789.93,
+   "sale_price": null,
+   "sku": "G31146",
+   "stock": 128,
+   "url": "/gadgets/p-55.html"
+  },
+  {
+   "name": "Pellet Portable SSD X",
+   "price": 284.43,
+   "sale_price": 241.77,
+   "sku": "B23356",
+   "stock": 115,
+   "url": "/gadgets/p-56.html"
+  },
+  {
+   "name": "Nimbus Smart Speaker Max",
+   "price": 791.71,
+   "sale_price": null,
+   "sku": "D60422",
+   "stock": 54,
+   "url": "/gadgets/p-57.html"
+  },
+  {
+   "name": "Pellet Router Pro",
+   "price": 196.35,
+   "sale_price": 157.08,
+   "sku": "H11836",
+   "stock": 209,
+   "url": "/gadgets/p-58.html"
+  },
+  {
+   "name": "Nimbus Wireless Earbuds Max",
+   "price": 611.96,
+   "sale_price": null,
+   "sku": "G84270",
+   "stock": 128,
+   "url": "/gadgets/p-59.html"
+  },
+  {
+   "name": "Strata Router Mini",
+   "price": 693.69,
+   "sale_price": null,
+   "sku": "E63351",
+   "stock": 151,
+   "url": "/gadgets/p-60.html"
+  }
+ ],
+ "page-4.html": [
+  {
+   "name": "Voltra Portable SSD Max",
+   "price": 662.91,
+   "sale_price": null,
+   "sku": "H41413",
+   "stock": 86,
+   "url": "/gadgets/p-61.html"
+  },
+  {
+   "name": "Voltra Webcam Max",
+   "price": 721.52,
+   "sale_price": null,
+   "sku": "A81519",
+   "stock": 192,
+   "url": "/gadgets/p-62.html"
+  },
+  {
+   "name": "Lumio Webcam S",
+   "price": 782.01,
+   "sale_price": 625.61,
+   "sku": "B14205",
+   "stock": 80,
+   "url": "/gadgets/p-63.html"
+  },
+  {
+   "name": "Voltra Webcam Pro",
+   "price": 394.88,
+   "sale_price": null,
+   "sku": "D60370",
+   "stock": 50,
+   "url": "/gadgets/p-64.html"
+  },
+  {
+   "name": "Pellet 4K Monitor X",
+   "price": 753.44,
+   "sale_price": null,
+   "sku": "C17208",
+   "stock": 163,
+   "url": "/gadgets/p-65.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard Mini",
+   "price": 720.43,
+   "sale_price": 612.37,
+   "sku": "E45068",
+   "stock": 133,
+   "url": "/gadgets/p-66.html"
+  },
+  {
+   "name": "Strata Smart Speaker Max",
+   "price": 469.43,
+   "sale_price": 422.49,
+   "sku": "D94354",
+   "stock": 90,
+   "url": "/gadgets/p-67.html"
+  },
+  {
+   "name": "Pellet Webcam Max",
+   "price": 612.45,
+   "sale_price": null,
+   "sku": "G22250",
+   "stock": 140,
+   "url": "/gadgets/p-68.html"
+  },
+  {
+   "name": "Corax Mechanical Keyboard S",
+   "price": 214.42,
+   "sale_price": 171.54,
+   "sku": "H65071",
+   "stock": 105,
+   "url": "/gadgets/p-69.html"
+  },
+  {
+   "name": "Corax Smart Speaker S",
+   "price": 764.8,
+   "sale_price": null,
+   "sku": "E92210",
+   "stock": 203,
+   "url": "/gadgets/p-70.html"
+  },
+  {
+   "name": "Strata 4K Monitor Pro",
+   "price": 82.78,
+   "sale_price": null,
+   "sku": "H18475",
+   "stock": 165,
+   "url": "/gadgets/p-71.html"
+  },
+  {
+   "name": "Corax Wireless Earbuds X",
+   "price": 741.12,
+   "sale_price": null,
+   "sku": "G50307",
+   "stock": 99,
+   "url": "/gadgets/p-72.html"
+  },
+  {
+   "name": "Voltra 4K Monitor Mini",
+   "price": 680.96,
+   "sale_price": null,
+   "sku": "E95387",
+   "stock": 245,
+   "url": "/gadgets/p-73.html"
+  },
+  {
+   "name": "Nimbus Mechanical Keyboard Max",
+   "price": 164.79,
+   "sale_price": null,
+   "sku": "A73062",
+   "stock": 21,
+   "url": "/gadgets/p-74.html"
+  },
+  {
+   "name": "Strata USB-C Hub Max",
+   "price": 468.87,
+   "sale_price": null,
+   "sku": "C86286",
+   "stock": 153,
+   "url": "/gadgets/p-75.html"
+  },
+  {
+   "name": "Voltra Smart Speaker X",
+   "price": 711.99,
+   "sale_price": 640.79,
+   "sku": "E86402",
+   "stock": 119,
+   "url": "/gadgets/p-76.html"
+  },
+  {
+   "name": "Nimbus Mechanical Keyboard Pro",
+   "price": 388.55,
+   "sale_price": 310.84,
+   "sku": "A13965",
+   "stock": 112,
+   "url": "/gadgets/p-77.html"
+  },
+  {
+   "name": "Corax Mechanical Keyboard S",
+   "price": 446.08,
+   "sale_price": null,
+   "sku": "C41187",
+   "stock": 60,
+   "url": "/gadgets/p-78.html"
+  },
+  {
+   "name": "Corax USB-C Hub Mini",
+   "price": 281.72,
+   "sale_price": null,
+   "sku": "C39723",
+   "stock": 219,
+   "url": "/gadgets/p-79.html"
+  },
+  {
+   "name": "Voltra Webcam Mini",
+   "price": 422.87,
+   "sale_price": 338.3,
+   "sku": "G87352",
+   "stock": 32,
+   "url": "/gadgets/p-80.html"
+  }
+ ],
+ "page-5.html": [
+  {
+   "name": "Corax Wireless Earbuds X",
+   "price": 806.67,
+   "sale_price": 726.0,
+   "sku": "D20742",
+   "stock": 162,
+   "url": "/gadgets/p-81.html"
+  },
+  {
+   "name": "Voltra Smart Speaker Pro",
+   "price": 390.57,
+   "sale_price": 312.46,
+   "sku": "C79279",
+   "stock": 3,
+   "url": "/gadgets/p-82.html"
+  },
+  {
+   "name": "Nimbus Wireless Earbuds Pro",
+   "price": 321.12,
+   "sale_price": null,
+   "sku": "C32603",
+   "stock": 213,
+   "url": "/gadgets/p-83.html"
+  },
+  {
+   "name": "Corax Wireless Earbuds X",
+   "price": 462.06,
+   "sale_price": null,
+   "sku": "H42421",
+   "stock": 227,
+   "url": "/gadgets/p-84.html"
+  },
+  {
+   "name": "Nimbus Portable SSD Max",
+   "price": 244.86,
+   "sale_price": null,
+   "sku": "E78791",
+   "stock": 151,
+   "url": "/gadgets/p-85.html"
+  },
+  {
+   "name": "Voltra Portable SSD Mini",
+   "price": 144.69,
+   "sale_price": null,
+   "sku": "B40228",
+   "stock": 7,
+   "url": "/gadgets/p-86.html"
+  },
+  {
+   "name": "Strata Wireless Earbuds Max",
+   "price": 649.44,
+   "sale_price": null,
+   "sku": "A44535",
+   "stock": 88,
+   "url": "/gadgets/p-87.html"
+  },
+  {
+   "name": "Corax Wireless Earbuds S",
+   "price": 838.95,
+   "sale_price": null,
+   "sku": "C39391",
+   "stock": 130,
+   "url": "/gadgets/p-88.html"
+  },
+  {
+   "name": "Strata Smart Speaker Pro",
+   "price": 110.57,
+   "sale_price": null,
+   "sku": "A86893",
+   "stock": 89,
+   "url": "/gadgets/p-89.html"
+  },
+  {
+   "name": "Strata Router X",
+   "price": 878.78,
+   "sale_price": null,
+   "sku": "A58039",
+   "stock": 163,
+   "url": "/gadgets/p-90.html"
+  },
+  {
+   "name": "Voltra Router Max",
+   "price": 491.71,
+   "sale_price": null,
+   "sku": "G90518",
+   "stock": 164,
+   "url": "/gadgets/p-91.html"
+  },
+  {
+   "name": "Corax 4K Monitor S",
+   "price": 695.27,
+   "sale_price": 590.98,
+   "sku": "D76101",
+   "stock": 248,
+   "url": "/gadgets/p-92.html"
+  },
+  {
+   "name": "Voltra Smart Speaker X",
+   "price": 48.35,
+   "sale_price": null,
+   "sku": "C72503",
+   "stock": 80,
+   "url": "/gadgets/p-93.html"
+  },
+  {
+   "name": "Lumio Smart Speaker X",
+   "price": 153.07,
+   "sale_price": 122.46,
+   "sku": "F56876",
+   "stock": 13,
+   "url": "/gadgets/p-94.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard X",
+   "price": 25.45,
+   "sale_price": null,
+   "sku": "C81328",
+   "stock": 194,
+   "url": "/gadgets/p-95.html"
+  },
+  {
+   "name": "Corax Router X",
+   "price": 349.06,
+   "sale_price": 314.15,
+   "sku": "D69837",
+   "stock": 114,
+   "url": "/gadgets/p-96.html"
+  },
+  {
+   "name": "Lumio Webcam Pro",
+   "price": 77.59,
+   "sale_price": null,
+   "sku": "B90228",
+   "stock": 221,
+   "url": "/gadgets/p-97.html"
+  },
+  {
+   "name": "Lumio Webcam Pro",
+   "price": 138.41,
+   "sale_price": null,
+   "sku": "H86621",
+   "stock": 188,
+   "url": "/gadgets/p-98.html"
+  },
+  {
+   "name": "Voltra 4K Monitor Mini",
+   "price": 427.28,
+   "sale_price": null,
+   "sku": "D43028",
+   "stock": 182,
+   "url": "/gadgets/p-99.html"
+  },
+  {
+   "name": "Lumio 4K Monitor Mini",
+   "price": 521.19,
+   "sale_price": 416.95,
+   "sku": "A18722",
+   "stock": 143,
+   "url": "/gadgets/p-100.html"
+  }
+ ],
+ "page-6.html": [
+  {
+   "name": "Voltra Mechanical Keyboard Pro",
+   "price": 756.27,
+   "sale_price": null,
+   "sku": "H18136",
+   "stock": 68,
+   "url": "/gadgets/p-101.html"
+  },
+  {
+   "name": "Corax Webcam Mini",
+   "price": 571.4,
+   "sale_price": null,
+   "sku": "A93539",
+   "stock": 186,
+   "url": "/gadgets/p-102.html"
+  },
+  {
+   "name": "Voltra 4K Monitor Pro",
+   "price": 664.14,
+   "sale_price": null,
+   "sku": "G98367",
+   "stock": 124,
+   "url": "/gadgets/p-103.html"
+  },
+  {
+   "name": "Voltra Router Max",
+   "price": 525.73,
+   "sale_price": null,
+   "sku": "E26912",
+   "stock": 219,
+   "url": "/gadgets/p-104.html"
+  },
+  {
+   "name": "Pellet Webcam X",
+   "price": 539.18,
+   "sale_price": null,
+   "sku": "D73585",
+   "stock": 33,
+   "url": "/gadgets/p-105.html"
+  },
+  {
+   "name": "Voltra 4K Monitor Mini",
+   "price": 529.28,
+   "sale_price": null,
+   "sku": "H67872",
+   "stock": 67,
+   "url": "/gadgets/p-106.html"
+  },
+  {
+   "name": "Corax Wireless Earbuds Pro",
+   "price": 761.37,
+   "sale_price": null,
+   "sku": "F38206",
+   "stock": 95,
+   "url": "/gadgets/p-107.html"
+  },
+  {
+   "name": "Corax USB-C Hub Mini",
+   "price": 384.38,
+   "sale_price": 307.5,
+   "sku": "E29598",
+   "stock": 1,
+   "url": "/gadgets/p-108.html"
+  },
+  {
+   "name": "Corax Router X",
+   "price": 427.33,
+   "sale_price": 363.23,
+   "sku": "F26590",
+   "stock": 188,
+   "url": "/gadgets/p-109.html"
+  },
+  {
+   "name": "Voltra Portable SSD S",
+   "price": 257.26,
+   "sale_price": null,
+   "sku": "F34004",
+   "stock": 115,
+   "url": "/gadgets/p-110.html"
+  },
+  {
+   "name": "Voltra Smart Speaker S",
+   "price": 842.4,
+   "sale_price": null,
+   "sku": "F64707",
+   "stock": 49,
+   "url": "/gadgets/p-111.html"
+  },
+  {
+   "name": "Pellet Router Pro",
+   "price": 821.02,
+   "sale_price": null,
+   "sku": "E35563",
+   "stock": 205,
+   "url": "/gadgets/p-112.html"
+  },
+  {
+   "name": "Corax Webcam Pro",
+   "price": 22.64,
+   "sale_price": null,
+   "sku": "D56822",
+   "stock": 124,
+   "url": "/gadgets/p-113.html"
+  },
+  {
+   "name": "Nimbus Portable SSD S",
+   "price": 609.0,
+   "sale_price": 517.65,
+   "sku": "A35892",
+   "stock": 49,
+   "url": "/gadgets/p-114.html"
+  },
+  {
+   "name": "Strata 4K Monitor S",
+   "price": 75.51,
+   "sale_price": null,
+   "sku": "G34134",
+   "stock": 249,
+   "url": "/gadgets/p-115.html"
+  },
+  {
+   "name": "Pellet Router Max",
+   "price": 388.53,
+   "sale_price": 349.68,
+   "sku": "H91275",
+   "stock": 81,
+   "url": "/gadgets/p-116.html"
+  },
+  {
+   "name": "Nimbus Webcam X",
+   "price": 734.18,
+   "sale_price": 624.05,
+   "sku": "F21408",
+   "stock": 189,
+   "url": "/gadgets/p-117.html"
+  },
+  {
+   "name": "Strata 4K Monitor Max",
+   "price": 451.8,
+   "sale_price": null,
+   "sku": "A80952",
+   "stock": 203,
+   "url": "/gadgets/p-118.html"
+  },
+  {
+   "name": "Voltra 4K Monitor X",
+   "price": 842.48,
+   "sale_price": null,
+   "sku": "E92130",
+   "stock": 13,
+   "url": "/gadgets/p-119.html"
+  },
+  {
+   "name": "Pellet Webcam S",
+   "price": 628.54,
+   "sale_price": null,
+   "sku": "A91128",
+   "stock": 154,
+   "url": "/gadgets/p-120.html"
+  }
+ ],
+ "page-7.html": [
+  {
+   "name": "Lumio Webcam Max",
+   "price": 456.02,
+   "sale_price": null,
+   "sku": "H21509",
+   "stock": 111,
+   "url": "/gadgets/p-121.html"
+  },
+  {
+   "name": "Nimbus Portable SSD S",
+   "price": 395.76,
+   "sale_price": null,
+   "sku": "G94252",
+   "stock": 74,
+   "url": "/gadgets/p-122.html"
+  },
+  {
+   "name": "Lumio Portable SSD Max",
+   "price": 500.24,
+   "sale_price": null,
+   "sku": "E74039",
+   "stock": 221,
+   "url": "/gadgets/p-123.html"
+  },
+  {
+   "name": "Lumio Portable SSD S",
+   "price": 430.58,
+   "sale_price": null,
+   "sku": "H60159",
+   "stock": 80,
+   "url": "/gadgets/p-124.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard Mini",
+   "price": 786.72,
+   "sale_price": null,
+   "sku": "G96047",
+   "stock": 152,
+   "url": "/gadgets/p-125.html"
+  },
+  {
+   "name": "Pellet USB-C Hub S",
+   "price": 88.33,
+   "sale_price": null,
+   "sku": "F31884",
+   "stock": 37,
+   "url": "/gadgets/p-126.html"
+  },
+  {
+   "name": "Lumio Portable SSD Pro",
+   "price": 440.19,
+   "sale_price": null,
+   "sku": "H33203",
+   "stock": 100,
+   "url": "/gadgets/p-127.html"
+  },
+  {
+   "name": "Corax 4K Monitor S",
+   "price": 234.97,
+   "sale_price": null,
+   "sku": "G29122",
+   "stock": 111,
+   "url": "/gadgets/p-128.html"
+  },
+  {
+   "name": "Voltra Router Max",
+   "price": 675.68,
+   "sale_price": 574.33,
+   "sku": "G45530",
+   "stock": 208,
+   "url": "/gadgets/p-129.html"
+  },
+  {
+   "name": "Voltra Smart Speaker Pro",
+   "price": 700.73,
+   "sale_price": null,
+   "sku": "H52691",
+   "stock": 194,
+   "url": "/gadgets/p-130.html"
+  },
+  {
+   "name": "Voltra Portable SSD X",
+   "price": 296.13,
+   "sale_price": null,
+   "sku": "D16709",
+   "stock": 209,
+   "url": "/gadgets/p-131.html"
+  },
+  {
+   "name": "Voltra USB-C Hub Max",
+   "price": 29.69,
+   "sale_price": null,
+   "sku": "B27859",
+   "stock": 30,
+   "url": "/gadgets/p-132.html"
+  },
+  {
+   "name": "Lumio Smart Speaker Pro",
+   "price": 504.49,
+   "sale_price": 428.82,
+   "sku": "C96148",
+   "stock": 51,
+   "url": "/gadgets/p-133.html"
+  },
+  {
+   "name": "Pellet USB-C Hub X",
+   "price": 802.99,
+   "sale_price": null,
+   "sku": "B41102",
+   "stock": 238,
+   "url": "/gadgets/p-134.html"
+  },
+  {
+   "name": "Voltra Mechanical Keyboard S",
+   "price": 98.86,
+   "sale_price": null,
+   "sku": "A31822",
+   "stock": 202,
+   "url": "/gadgets/p-135.html"
+  },
+  {
+   "name": "Corax 4K Monitor X",
+   "price": 499.16,
+   "sale_price": null,
+   "sku": "H99687",
+   "stock": 203,
+   "url": "/gadgets/p-136.html"
+  },
+  {
+   "name": "Strata USB-C Hub X",
+   "price": 24.23,
+   "sale_price": 21.81,
+   "sku": "G93811",
+   "stock": 224,
+   "url": "/gadgets/p-137.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard S",
+   "price": 168.08,
+   "sale_price": null,
+   "sku": "E16069",
+   "stock": 177,
+   "url": "/gadgets/p-138.html"
+  },
+  {
+   "name": "Voltra Portable SSD Pro",
+   "price": 653.63,
+   "sale_price": 522.9,
+   "sku": "F47555",
+   "stock": 78,
+   "url": "/gadgets/p-139.html"
+  },
+  {
+   "name": "Strata Smart Speaker Pro",
+   "price": 248.84,
+   "sale_price": null,
+   "sku": "E23559",
+   "stock": 184,
+   "url": "/gadgets/p-140.html"
+  }
+ ],
+ "page-8.html": [
+  {
+   "name": "Nimbus Webcam Pro",
+   "price": 543.19,
+   "sale_price": 461.71,
+   "sku": "E29487",
+   "stock": 247,
+   "url": "/gadgets/p-141.html"
+  },
+  {
+   "name": "Nimbus Router Pro",
+   "price": 830.87,
+   "sale_price": null,
+   "sku": "G89134",
+   "stock": 13,
+   "url": "/gadgets/p-142.html"
+  },
+  {
+   "name": "Corax Smart Speaker Max",
+   "price": 111.33,
+   "sale_price": null,
+   "sku": "F78062",
+   "stock": 39,
+   "url": "/gadgets/p-143.html"
+  },
+  {
+   "name": "Voltra USB-C Hub X",
+   "price": 424.37,
+   "sale_price": 360.71,
+   "sku": "H33350",
+   "stock": 106,
+   "url": "/gadgets/p-144.html"
+  },
+  {
+   "name": "Strata Router Mini",
+   "price": 165.44,
+   "sale_price": 140.62,
+   "sku": "G23352",
+   "stock": 92,
+   "url": "/gadgets/p-145.html"
+  },
+  {
+   "name": "Corax Smart Speaker S",
+   "price": 430.54,
+   "sale_price": 344.43,
+   "sku": "A39650",
+   "stock": 187,
+   "url": "/gadgets/p-146.html"
+  },
+  {
+   "name": "Corax Portable SSD X",
+   "price": 830.51,
+   "sale_price": 664.41,
+   "sku": "H40363",
+   "stock": 168,
+   "url": "/gadgets/p-147.html"
+  },
+  {
+   "name": "Voltra 4K Monitor Pro",
+   "price": 56.0,
+   "sale_price": 47.6,
+   "sku": "H45903",
+   "stock": 65,
+   "url": "/gadgets/p-148.html"
+  },
+  {
+   "name": "Strata Portable SSD Pro",
+   "price": 268.34,
+   "sale_price": null,
+   "sku": "B50341",
+   "stock": 233,
+   "url": "/gadgets/p-149.html"
+  },
+  {
+   "name": "Corax Mechanical Keyboard X",
+   "price": 632.8,
+   "sale_price": null,
+   "sku": "G18895",
+   "stock": 225,
+   "url": "/gadgets/p-150.html"
+  },
+  {
+   "name": "Strata Portable SSD Max",
+   "price": 379.67,
+   "sale_price": 322.72,
+   "sku": "F51035",
+   "stock": 124,
+   "url": "/gadgets/p-151.html"
+  },
+  {
+   "name": "Voltra Webcam X",
+   "price": 187.82,
+   "sale_price": null,
+   "sku": "A50270",
+   "stock": 49,
+   "url": "/gadgets/p-152.html"
+  },
+  {
+   "name": "Voltra Webcam Pro",
+   "price": 158.75,
+   "sale_price": 134.94,
+   "sku": "E57651",
+   "stock": 85,
+   "url": "/gadgets/p-153.html"
+  },
+  {
+   "name": "Pellet USB-C Hub Max",
+   "price": 384.14,
+   "sale_price": null,
+   "sku": "D55136",
+   "stock": 181,
+   "url": "/gadgets/p-154.html"
+  },
+  {
+   "name": "Nimbus 4K Monitor X",
+   "price": 679.36,
+   "sale_price": 577.46,
+   "sku": "F86319",
+   "stock": 41,
+   "url": "/gadgets/p-155.html"
+  },
+  {
+   "name": "Pellet Mechanical Keyboard Pro",
+   "price": 393.53,
+   "sale_price": null,
+   "sku": "F82704",
+   "stock": 38,
+   "url": "/gadgets/p-156.html"
+  },
+  {
+   "name": "Pellet Wireless Earbuds Pro",
+   "price": 894.29,
+   "sale_price": 804.86,
+   "sku": "C80672",
+   "stock": 86,
+   "url": "/gadgets/p-157.html"
+  },
+  {
+   "name": "Nimbus USB-C Hub Pro",
+   "price": 844.32,
+   "sale_price": null,
+   "sku": "D96380",
+   "stock": 104,
+   "url": "/gadgets/p-158.html"
+  },
+  {
+   "name": "Pellet Wireless Earbuds Max",
+   "price": 231.49,
+   "sale_price": null,
+   "sku": "H35264",
+   "stock": 177,
+   "url": "/gadgets/p-159.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard Mini",
+   "price": 762.13,
+   "sale_price": 685.92,
+   "sku": "H26563",
+   "stock": 199,
+   "url": "/gadgets/p-160.html"
+  }
+ ],
+ "page-9.html": [
+  {
+   "name": "Lumio Router Pro",
+   "price": 83.91,
+   "sale_price": null,
+   "sku": "B93442",
+   "stock": 112,
+   "url": "/gadgets/p-161.html"
+  },
+  {
+   "name": "Nimbus 4K Monitor S",
+   "price": 169.31,
+   "sale_price": null,
+   "sku": "F61836",
+   "stock": 47,
+   "url": "/gadgets/p-162.html"
+  },
+  {
+   "name": "Pellet Mechanical Keyboard S",
+   "price": 872.68,
+   "sale_price": null,
+   "sku": "F53597",
+   "stock": 59,
+   "url": "/gadgets/p-163.html"
+  },
+  {
+   "name": "Corax Webcam X",
+   "price": 757.68,
+   "sale_price": null,
+   "sku": "D18165",
+   "stock": 31,
+   "url": "/gadgets/p-164.html"
+  },
+  {
+   "name": "Corax Smart Speaker Pro",
+   "price": 798.73,
+   "sale_price": null,
+   "sku": "E96606",
+   "stock": 152,
+   "url": "/gadgets/p-165.html"
+  },
+  {
+   "name": "Nimbus Router Max",
+   "price": 893.71,
+   "sale_price": null,
+   "sku": "C90767",
+   "stock": 243,
+   "url": "/gadgets/p-166.html"
+  },
+  {
+   "name": "Lumio Portable SSD Mini",
+   "price": 332.59,
+   "sale_price": 266.07,
+   "sku": "C83581",
+   "stock": 105,
+   "url": "/gadgets/p-167.html"
+  },
+  {
+   "name": "Strata Wireless Earbuds Max",
+   "price": 563.22,
+   "sale_price": null,
+   "sku": "H95681",
+   "stock": 219,
+   "url": "/gadgets/p-168.html"
+  },
+  {
+   "name": "Lumio Smart Speaker S",
+   "price": 81.08,
+   "sale_price": null,
+   "sku": "D96153",
+   "stock": 178,
+   "url": "/gadgets/p-169.html"
+  },
+  {
+   "name": "Voltra Router X",
+   "price": 252.4,
+   "sale_price": null,
+   "sku": "E80288",
+   "stock": 218,
+   "url": "/gadgets/p-170.html"
+  },
+  {
+   "name": "Nimbus Webcam Mini",
+   "price": 831.05,
+   "sale_price": 664.84,
+   "sku": "A16004",
+   "stock": 160,
+   "url": "/gadgets/p-171.html"
+  },
+  {
+   "name": "Strata Router Max",
+   "price": 112.51,
+   "sale_price": null,
+   "sku": "D56359",
+   "stock": 132,
+   "url": "/gadgets/p-172.html"
+  },
+  {
+   "name": "Nimbus 4K Monitor Mini",
+   "price": 745.03,
+   "sale_price": null,
+   "sku": "C28999",
+   "stock": 98,
+   "url": "/gadgets/p-173.html"
+  },
+  {
+   "name": "Pellet Wireless Earbuds X",
+   "price": 366.83,
+   "sale_price": null,
+   "sku": "E68711",
+   "stock": 107,
+   "url": "/gadgets/p-174.html"
+  },
+  {
+   "name": "Nimbus Portable SSD Max",
+   "price": 659.59,
+   "sale_price": 593.63,
+   "sku": "E82555",
+   "stock": 73,
+   "url": "/gadgets/p-175.html"
+  },
+  {
+   "name": "Strata Portable SSD S",
+   "price": 544.71,
+   "sale_price": null,
+   "sku": "G12238",
+   "stock": 224,
+   "url": "/gadgets/p-176.html"
+  },
+  {
+   "name": "Nimbus Mechanical Keyboard Mini",
+   "price": 636.61,
+   "sale_price": null,
+   "sku": "E73300",
+   "stock": 155,
+   "url": "/gadgets/p-177.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard X",
+   "price": 259.08,
+   "sale_price": null,
+   "sku": "F95132",
+   "stock": 152,
+   "url": "/gadgets/p-178.html"
+  },
+  {
+   "name": "Nimbus USB-C Hub X",
+   "price": 736.48,
+   "sale_price": null,
+   "sku": "C64425",
+   "stock": 193,
+   "url": "/gadgets/p-179.html"
+  },
+  {
+   "name": "Nimbus Wireless Earbuds X",
+   "price": 267.35,
+   "sale_price": null,
+   "sku": "E93147",
+   "stock": 224,
+   "url": "/gadgets/p-180.html"
+  }
+ ],
+ "page-10.html": [
+  {
+   "name": "Nimbus Wireless Earbuds Mini",
+   "price": 343.19,
+   "sale_price": null,
+   "sku": "A23842",
+   "stock": 206,
+   "url": "/gadgets/p-181.html"
+  },
+  {
+   "name": "Pellet Webcam Mini",
+   "price": 798.88,
+   "sale_price": 639.1,
+   "sku": "H84668",
+   "stock": 192,
+   "url": "/gadgets/p-182.html"
+  },
+  {
+   "name": "Nimbus Router Mini",
+   "price": 436.85,
+   "sale_price": null,
+   "sku": "F14627",
+   "stock": 72,
+   "url": "/gadgets/p-183.html"
+  },
+  {
+   "name": "Lumio Mechanical Keyboard X",
+   "price": 494.01,
+   "sale_price": 419.91,
+   "sku": "C83780",
+   "stock": 65,
+   "url": "/gadgets/p-184.html"
+  },
+  {
+   "name": "Strata Smart Speaker Pro",
+   "price": 212.33,
+   "sale_price": null,
+   "sku": "F83548",
+   "stock": 162,
+   "url": "/gadgets/p-185.html"
+  },
+  {
+   "name": "Corax Mechanical Keyboard Pro",
+   "price": 30.79,
+   "sale_price": null,
+   "sku": "C17136",
+   "stock": 171,
+   "url": "/gadgets/p-186.html"
+  },
+  {
+   "name": "Strata Smart Speaker S",
+   "price": 171.51,
+   "sale_price": null,
+   "sku": "B64974",
+   "stock": 46,
+   "url": "/gadgets/p-187.html"
+  },
+  {
+   "name": "Strata Router Pro",
+   "price": 141.78,
+   "sale_price": null,
+   "sku": "A44393",
+   "stock": 209,
+   "url": "/gadgets/p-188.html"
+  },
+  {
+   "name": "Voltra Router Mini",
+   "price": 655.94,
+   "sale_price": 590.35,
+   "sku": "D94220",
+   "stock": 21,
+   "url": "/gadgets/p-189.html"
+  },
+  {
+   "name": "Lumio USB-C Hub Max",
+   "price": 879.31,
+   "sale_price": null,
+   "sku": "H44056",
+   "stock": 93,
+   "url": "/gadgets/p-190.html"
+  },
+  {
+   "name": "Lumio Smart Speaker Pro",
+   "price": 643.43,
+   "sale_price": null,
+   "sku": "F46537",
+   "stock": 223,
+   "url": "/gadgets/p-191.html"
+  },
+  {
+   "name": "Voltra Portable SSD S",
+   "price": 200.42,
+   "sale_price": 160.34,
+   "sku": "G84415",
+   "stock": 129,
+   "url": "/gadgets/p-192.html"
+  },
+  {
+   "name": "Pellet Portable SSD X",
+   "price": 692.15,
+   "sale_price": null,
+   "sku": "G16354",
+   "stock": 52,
+   "url": "/gadgets/p-193.html"
+  },
+  {
+   "name": "Voltra Webcam Mini",
+   "price": 731.16,
+   "sale_price": null,
+   "sku": "D95671",
+   "stock": 122,
+   "url": "/gadgets/p-194.html"
+  },
+  {
+   "name": "Strata Portable SSD S",
+   "price": 248.86,
+   "sale_price": null,
+   "sku": "E54843",
+   "stock": 168,
+   "url": "/gadgets/p-195.html"
+  },
+  {
+   "name": "Strata USB-C Hub Max",
+   "price": 251.17,
+   "sale_price": null,
+   "sku": "C22821",
+   "stock": 101,
+   "url": "/gadgets/p-196.html"
+  },
+  {
+   "name": "Nimbus Portable SSD X",
+   "price": 246.17,
+   "sale_price": null,
+   "sku": "A14380",
+   "stock": 113,
+   "url": "/gadgets/p-197.html"
+  },
+  {
+   "name": "Lumio 4K Monitor S",
+   "price": 227.53,
+   "sale_price": null,
+   "sku": "F70496",
+   "stock": 223,
+   "url": "/gadgets/p-198.html"
+  },
+  {
+   "name": "Lumio Router Max",
+   "price": 829.9,
+   "sale_price": null,
+   "sku": "G65679",
+   "stock": 90,
+   "url": "/gadgets/p-199.html"
+  },
+  {
+   "name": "Lumio Portable SSD Pro",
+   "price": 763.7,
+   "sale_price": 687.33,
+   "sku": "A41063",
+   "stock": 2,
+   "url": "/gadgets/p-200.html"
+  }
+ ],
+ "page-11.html": [
+  {
+   "name": "Nimbus Router X",
+   "price": 94.4,
+   "sale_price": null,
+   "sku": "G84422",
+   "stock": 165,
+   "url": "/gadgets/p-201.html"
+  },
+  {
+   "name": "Nimbus Router Mini",
+   "price": 442.95,
+   "sale_price": null,
+   "sku": "B65330",
+   "stock": 100,
+   "url": "/gadgets/p-202.html"
+  },
+  {
+   "name": "Nimbus Router Max",
+   "price": 455.36,
+   "sale_price": 387.06,
+   "sku": "F22315",
+   "stock": 168,
+   "url": "/gadgets/p-203.html"
+  },
+  {
+   "name": "Corax Wireless Earbuds S",
+   "price": 525.27,
+   "sale_price": null,
+   "sku": "D34739",
+   "stock": 73,
+   "url": "/gadgets/p-204.html"
+  },
+  {
+   "name": "Corax USB-C Hub Mini",
+   "price": 445.21,
+   "sale_price": 400.69,
+   "sku": "E73829",
+   "stock": 237,
+   "url": "/gadgets/p-205.html"
+  },
+  {
+   "name": "Pellet Smart Speaker Mini",
+   "price": 266.14,
+   "sale_price": null,
+   "sku": "A20219",
+   "stock": 4,
+   "url": "/gadgets/p-206.html"
+  },
+  {
+   "name": "Pellet Webcam Mini",
+   "price": 234.47,
+   "sale_price": null,
+   "sku": "A16486",
+   "stock": 212,
+   "url": "/gadgets/p-207.html"
+  },
+  {
+   "name": "Lumio Webcam Max",
+   "price": 789.53,
+   "sale_price": 710.58,
+   "sku": "F85167",
+   "stock": 37,
+   "url": "/gadgets/p-208.html"
+  },
+  {
+   "name": "Voltra Mechanical Keyboard Pro",
+   "price": 846.42,
+   "sale_price": 761.78,
+   "sku": "C25033",
+   "stock": 225,
+   "url": "/gadgets/p-209.html"
+  },
+  {
+   "name": "Corax 4K Monitor Max",
+   "price": 329.26,
+   "sale_price": 279.87,
+   "sku": "F13950",
+   "stock": 172,
+   "url": "/gadgets/p-210.html"
+  },
+  {
+   "name": "Voltra USB-C Hub S",
+   "price": 534.89,
+   "sale_price": null,
+   "sku": "G50067",
+   "stock": 97,
+   "url": "/gadgets/p-211.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard S",
+   "price": 103.53,
+   "sale_price": null,
+   "sku": "A35893",
+   "stock": 188,
+   "url": "/gadgets/p-212.html"
+  },
+  {
+   "name": "Nimbus 4K Monitor Max",
+   "price": 475.19,
+   "sale_price": null,
+   "sku": "C72865",
+   "stock": 66,
+   "url": "/gadgets/p-213.html"
+  },
+  {
+   "name": "Strata USB-C Hub Max",
+   "price": 362.07,
+   "sale_price": 289.66,
+   "sku": "F92289",
+   "stock": 222,
+   "url": "/gadgets/p-214.html"
+  },
+  {
+   "name": "Voltra Smart Speaker Pro",
+   "price": 636.4,
+   "sale_price": null,
+   "sku": "A40789",
+   "stock": 210,
+   "url": "/gadgets/p-215.html"
+  },
+  {
+   "name": "Voltra Portable SSD Mini",
+   "price": 74.15,
+   "sale_price": null,
+   "sku": "A31702",
+   "stock": 168,
+   "url": "/gadgets/p-216.html"
+  },
+  {
+   "name": "Strata Portable SSD Max",
+   "price": 130.66,
+   "sale_price": null,
+   "sku": "F60824",
+   "stock": 88,
+   "url": "/gadgets/p-217.html"
+  },
+  {
+   "name": "Strata Webcam Pro",
+   "price": 321.73,
+   "sale_price": null,
+   "sku": "B43299",
+   "stock": 178,
+   "url": "/gadgets/p-218.html"
+  },
+  {
+   "name": "Lumio USB-C Hub X",
+   "price": 230.69,
+   "sale_price": 196.09,
+   "sku": "B68882",
+   "stock": 186,
+   "url": "/gadgets/p-219.html"
+  },
+  {
+   "name": "Strata Smart Speaker S",
+   "price": 659.57,
+   "sale_price": 560.63,
+   "sku": "F92880",
+   "stock": 213,
+   "url": "/gadgets/p-220.html"
+  }
+ ],
+ "page-12.html": [
+  {
+   "name": "Voltra 4K Monitor Mini",
+   "price": 264.51,
+   "sale_price": 224.83,
+   "sku": "D77852",
+   "stock": 86,
+   "url": "/gadgets/p-221.html"
+  },
+  {
+   "name": "Voltra Smart Speaker X",
+   "price": 124.72,
+   "sale_price": 99.78,
+   "sku": "A84284",
+   "stock": 204,
+   "url": "/gadgets/p-222.html"
+  },
+  {
+   "name": "Pellet Webcam X",
+   "price": 511.81,
+   "sale_price": 409.45,
+   "sku": "H54673",
+   "stock": 56,
+   "url": "/gadgets/p-223.html"
+  },
+  {
+   "name": "Nimbus 4K Monitor Mini",
+   "price": 35.06,
+   "sale_price": null,
+   "sku": "F19860",
+   "stock": 209,
+   "url": "/gadgets/p-224.html"
+  },
+  {
+   "name": "Corax Portable SSD Mini",
+   "price": 118.9,
+   "sale_price": null,
+   "sku": "H83627",
+   "stock": 247,
+   "url": "/gadgets/p-225.html"
+  },
+  {
+   "name": "Lumio Wireless Earbuds Mini",
+   "price": 286.21,
+   "sale_price": null,
+   "sku": "F53893",
+   "stock": 187,
+   "url": "/gadgets/p-226.html"
+  },
+  {
+   "name": "Strata USB-C Hub X",
+   "price": 473.3,
+   "sale_price": null,
+   "sku": "H49449",
+   "stock": 19,
+   "url": "/gadgets/p-227.html"
+  },
+  {
+   "name": "Pellet Smart Speaker Pro",
+   "price": 768.51,
+   "sale_price": null,
+   "sku": "H42730",
+   "stock": 198,
+   "url": "/gadgets/p-228.html"
+  },
+  {
+   "name": "Lumio Wireless Earbuds Pro",
+   "price": 539.44,
+   "sale_price": 485.5,
+   "sku": "G16847",
+   "stock": 225,
+   "url": "/gadgets/p-229.html"
+  },
+  {
+   "name": "Lumio Webcam Mini",
+   "price": 163.86,
+   "sale_price": 139.28,
+   "sku": "B99945",
+   "stock": 34,
+   "url": "/gadgets/p-230.html"
+  },
+  {
+   "name": "Lumio Mechanical Keyboard Pro",
+   "price": 759.04,
+   "sale_price": null,
+   "sku": "E30602",
+   "stock": 149,
+   "url": "/gadgets/p-231.html"
+  },
+  {
+   "name": "Lumio Smart Speaker Mini",
+   "price": 154.35,
+   "sale_price": null,
+   "sku": "C22433",
+   "stock": 98,
+   "url": "/gadgets/p-232.html"
+  },
+  {
+   "name": "Lumio Portable SSD X",
+   "price": 557.44,
+   "sale_price": null,
+   "sku": "C39529",
+   "stock": 241,
+   "url": "/gadgets/p-233.html"
+  },
+  {
+   "name": "Corax Router S",
+   "price": 745.39,
+   "sale_price": 596.31,
+   "sku": "F23520",
+   "stock": 111,
+   "url": "/gadgets/p-234.html"
+  },
+  {
+   "name": "Voltra USB-C Hub Mini",
+   "price": 500.41,
+   "sale_price": null,
+   "sku": "B58394",
+   "stock": 211,
+   "url": "/gadgets/p-235.html"
+  },
+  {
+   "name": "Strata Webcam S",
+   "price": 257.04,
+   "sale_price": 205.63,
+   "sku": "C10723",
+   "stock": 136,
+   "url": "/gadgets/p-236.html"
+  },
+  {
+   "name": "Lumio Mechanical Keyboard X",
+   "price": 618.41,
+   "sale_price": 525.65,
+   "sku": "A70271",
+   "stock": 81,
+   "url": "/gadgets/p-237.html"
+  },
+  {
+   "name": "Strata USB-C Hub Mini",
+   "price": 158.59,
+   "sale_price": 134.8,
+   "sku": "C11084",
+   "stock": 76,
+   "url": "/gadgets/p-238.html"
+  },
+  {
+   "name": "Nimbus Wireless Earbuds Pro",
+   "price": 388.51,
+   "sale_price": null,
+   "sku": "D98250",
+   "stock": 15,
+   "url": "/gadgets/p-239.html"
+  },
+  {
+   "name": "Voltra 4K Monitor S",
+   "price": 764.63,
+   "sale_price": null,
+   "sku": "B31763",
+   "stock": 47,
+   "url": "/gadgets/p-240.html"
+  }
+ ],
+ "page-13.html": [
+  {
+   "name": "Lumio USB-C Hub Pro",
+   "price": 168.9,
+   "sale_price": null,
+   "sku": "B37667",
+   "stock": 173,
+   "url": "/gadgets/p-241.html"
+  },
+  {
+   "name": "Voltra USB-C Hub S",
+   "price": 374.36,
+   "sale_price": null,
+   "sku": "F28291",
+   "stock": 186,
+   "url": "/gadgets/p-242.html"
+  },
+  {
+   "name": "Lumio Mechanical Keyboard S",
+   "price": 277.46,
+   "sale_price": 221.97,
+   "sku": "E61714",
+   "stock": 24,
+   "url": "/gadgets/p-243.html"
+  },
+  {
+   "name": "Lumio Mechanical Keyboard S",
+   "price": 26.63,
+   "sale_price": null,
+   "sku": "A33268",
+   "stock": 127,
+   "url": "/gadgets/p-244.html"
+  },
+  {
+   "name": "Pellet Wireless Earbuds X",
+   "price": 659.8,
+   "sale_price": null,
+   "sku": "B53360",
+   "stock": 21,
+   "url": "/gadgets/p-245.html"
+  },
+  {
+   "name": "Pellet Wireless Earbuds X",
+   "price": 520.96,
+   "sale_price": 468.86,
+   "sku": "B58165",
+   "stock": 13,
+   "url": "/gadgets/p-246.html"
+  },
+  {
+   "name": "Pellet Wireless Earbuds S",
+   "price": 420.82,
+   "sale_price": null,
+   "sku": "C57326",
+   "stock": 46,
+   "url": "/gadgets/p-247.html"
+  },
+  {
+   "name": "Strata 4K Monitor Max",
+   "price": 630.35,
+   "sale_price": null,
+   "sku": "C91647",
+   "stock": 4,
+   "url": "/gadgets/p-248.html"
+  },
+  {
+   "name": "Nimbus Portable SSD X",
+   "price": 834.16,
+   "sale_price": null,
+   "sku": "D20484",
+   "stock": 43,
+   "url": "/gadgets/p-249.html"
+  },
+  {
+   "name": "Corax Router S",
+   "price": 885.4,
+   "sale_price": null,
+   "sku": "A20334",
+   "stock": 178,
+   "url": "/gadgets/p-250.html"
+  },
+  {
+   "name": "Strata 4K Monitor Pro",
+   "price": 60.08,
+   "sale_price": null,
+   "sku": "F71723",
+   "stock": 201,
+   "url": "/gadgets/p-251.html"
+  },
+  {
+   "name": "Strata 4K Monitor S",
+   "price": 260.74,
+   "sale_price": 208.59,
+   "sku": "C66800",
+   "stock": 27,
+   "url": "/gadgets/p-252.html"
+  },
+  {
+   "name": "Voltra Wireless Earbuds Pro",
+   "price": 103.3,
+   "sale_price": 82.64,
+   "sku": "A26297",
+   "stock": 108,
+   "url": "/gadgets/p-253.html"
+  },
+  {
+   "name": "Corax Portable SSD S",
+   "price": 612.59,
+   "sale_price": 551.33,
+   "sku": "E64917",
+   "stock": 43,
+   "url": "/gadgets/p-254.html"
+  },
+  {
+   "name": "Strata USB-C Hub Pro",
+   "price": 867.33,
+   "sale_price": null,
+   "sku": "H84071",
+   "stock": 1,
+   "url": "/gadgets/p-255.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard Max",
+   "price": 63.9,
+   "sale_price": null,
+   "sku": "E33588",
+   "stock": 190,
+   "url": "/gadgets/p-256.html"
+  },
+  {
+   "name": "Nimbus Webcam Pro",
+   "price": 72.16,
+   "sale_price": null,
+   "sku": "G13837",
+   "stock": 98,
+   "url": "/gadgets/p-257.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard Pro",
+   "price": 657.24,
+   "sale_price": 525.79,
+   "sku": "B41149",
+   "stock": 177,
+   "url": "/gadgets/p-258.html"
+  },
+  {
+   "name": "Voltra Mechanical Keyboard X",
+   "price": 764.5,
+   "sale_price": 649.82,
+   "sku": "C39977",
+   "stock": 222,
+   "url": "/gadgets/p-259.html"
+  },
+  {
+   "name": "Strata Smart Speaker X",
+   "price": 784.82,
+   "sale_price": null,
+   "sku": "D72545",
+   "stock": 246,
+   "url": "/gadgets/p-260.html"
+  }
+ ],
+ "page-14.html": [
+  {
+   "name": "Nimbus Mechanical Keyboard S",
+   "price": 878.13,
+   "sale_price": 702.5,
+   "sku": "B42032",
+   "stock": 31,
+   "url": "/gadgets/p-261.html"
+  },
+  {
+   "name": "Strata Smart Speaker Mini",
+   "price": 306.82,
+   "sale_price": 276.14,
+   "sku": "F75799",
+   "stock": 228,
+   "url": "/gadgets/p-262.html"
+  },
+  {
+   "name": "Nimbus Portable SSD Max",
+   "price": 413.65,
+   "sale_price": null,
+   "sku": "B58074",
+   "stock": 139,
+   "url": "/gadgets/p-263.html"
+  },
+  {
+   "name": "Nimbus Webcam S",
+   "price": 360.31,
+   "sale_price": null,
+   "sku": "H42015",
+   "stock": 189,
+   "url": "/gadgets/p-264.html"
+  },
+  {
+   "name": "Voltra USB-C Hub Mini",
+   "price": 243.5,
+   "sale_price": null,
+   "sku": "A67630",
+   "stock": 57,
+   "url": "/gadgets/p-265.html"
+  },
+  {
+   "name": "Corax Mechanical Keyboard Max",
+   "price": 58.01,
+   "sale_price": null,
+   "sku": "G67137",
+   "stock": 76,
+   "url": "/gadgets/p-266.html"
+  },
+  {
+   "name": "Lumio USB-C Hub Mini",
+   "price": 807.66,
+   "sale_price": 726.89,
+   "sku": "A22626",
+   "stock": 189,
+   "url": "/gadgets/p-267.html"
+  },
+  {
+   "name": "Lumio USB-C Hub Mini",
+   "price": 546.55,
+   "sale_price": 437.24,
+   "sku": "B57230",
+   "stock": 223,
+   "url": "/gadgets/p-268.html"
+  },
+  {
+   "name": "Lumio USB-C Hub Max",
+   "price": 24.21,
+   "sale_price": 20.58,
+   "sku": "G22893",
+   "stock": 234,
+   "url": "/gadgets/p-269.html"
+  },
+  {
+   "name": "Corax USB-C Hub S",
+   "price": 461.4,
+   "sale_price": null,
+   "sku": "E64508",
+   "stock": 78,
+   "url": "/gadgets/p-270.html"
+  },
+  {
+   "name": "Voltra Mechanical Keyboard Max",
+   "price": 622.4,
+   "sale_price": 560.16,
+   "sku": "C67216",
+   "stock": 214,
+   "url": "/gadgets/p-271.html"
+  },
+  {
+   "name": "Strata Wireless Earbuds Pro",
+   "price": 535.51,
+   "sale_price": 455.18,
+   "sku": "G57810",
+   "stock": 45,
+   "url": "/gadgets/p-272.html"
+  },
+  {
+   "name": "Voltra Webcam Max",
+   "price": 249.77,
+   "sale_price": null,
+   "sku": "G54819",
+   "stock": 222,
+   "url": "/gadgets/p-273.html"
+  },
+  {
+   "name": "Voltra Webcam S",
+   "price": 802.03,
+   "sale_price": null,
+   "sku": "C92256",
+   "stock": 250,
+   "url": "/gadgets/p-274.html"
+  },
+  {
+   "name": "Strata 4K Monitor Pro",
+   "price": 45.42,
+   "sale_price": null,
+   "sku": "F28418",
+   "stock": 119,
+   "url": "/gadgets/p-275.html"
+  },
+  {
+   "name": "Lumio 4K Monitor Mini",
+   "price": 758.9,
+   "sale_price": 645.06,
+   "sku": "A96559",
+   "stock": 95,
+   "url": "/gadgets/p-276.html"
+  },
+  {
+   "name": "Voltra Webcam Mini",
+   "price": 213.1,
+   "sale_price": 191.79,
+   "sku": "C24018",
+   "stock": 55,
+   "url": "/gadgets/p-277.html"
+  },
+  {
+   "name": "Nimbus Wireless Earbuds S",
+   "price": 113.51,
+   "sale_price": 96.48,
+   "sku": "E45948",
+   "stock": 12,
+   "url": "/gadgets/p-278.html"
+  },
+  {
+   "name": "Voltra Portable SSD Pro",
+   "price": 281.86,
+   "sale_price": null,
+   "sku": "C50746",
+   "stock": 91,
+   "url": "/gadgets/p-279.html"
+  },
+  {
+   "name": "Pellet Portable SSD X",
+   "price": 618.33,
+   "sale_price": null,
+   "sku": "G77969",
+   "stock": 29,
+   "url": "/gadgets/p-280.html"
+  }
+ ],
+ "page-15.html": [
+  {
+   "name": "Voltra Webcam X",
+   "price": 83.2,
+   "sale_price": null,
+   "sku": "E53990",
+   "stock": 241,
+   "url": "/gadgets/p-281.html"
+  },
+  {
+   "name": "Lumio Smart Speaker X",
+   "price": 84.4,
+   "sale_price": null,
+   "sku": "B43816",
+   "stock": 229,
+   "url": "/gadgets/p-282.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard X",
+   "price": 145.51,
+   "sale_price": 130.96,
+   "sku": "C34339",
+   "stock": 46,
+   "url": "/gadgets/p-283.html"
+  },
+  {
+   "name": "Lumio USB-C Hub Max",
+   "price": 319.01,
+   "sale_price": null,
+   "sku": "H98013",
+   "stock": 77,
+   "url": "/gadgets/p-284.html"
+  },
+  {
+   "name": "Corax Wireless Earbuds X",
+   "price": 666.53,
+   "sale_price": 599.88,
+   "sku": "B36111",
+   "stock": 60,
+   "url": "/gadgets/p-285.html"
+  },
+  {
+   "name": "Corax USB-C Hub Pro",
+   "price": 711.94,
+   "sale_price": null,
+   "sku": "F90096",
+   "stock": 17,
+   "url": "/gadgets/p-286.html"
+  },
+  {
+   "name": "Strata Webcam Mini",
+   "price": 788.88,
+   "sale_price": 631.1,
+   "sku": "E48623",
+   "stock": 61,
+   "url": "/gadgets/p-287.html"
+  },
+  {
+   "name": "Strata Portable SSD Max",
+   "price": 169.48,
+   "sale_price": null,
+   "sku": "E88381",
+   "stock": 237,
+   "url": "/gadgets/p-288.html"
+  },
+  {
+   "name": "Strata 4K Monitor Max",
+   "price": 869.88,
+   "sale_price": 695.9,
+   "sku": "B65107",
+   "stock": 31,
+   "url": "/gadgets/p-289.html"
+  },
+  {
+   "name": "Strata Portable SSD S",
+   "price": 336.6,
+   "sale_price": 286.11,
+   "sku": "G12487",
+   "stock": 193,
+   "url": "/gadgets/p-290.html"
+  },
+  {
+   "name": "Voltra Mechanical Keyboard Max",
+   "price": 679.51,
+   "sale_price": 577.58,
+   "sku": "C79427",
+   "stock": 161,
+   "url": "/gadgets/p-291.html"
+  },
+  {
+   "name": "Corax 4K Monitor Mini",
+   "price": 472.81,
+   "sale_price": null,
+   "sku": "E72450",
+   "stock": 129,
+   "url": "/gadgets/p-292.html"
+  },
+  {
+   "name": "Strata Wireless Earbuds Max",
+   "price": 72.11,
+   "sale_price": 61.29,
+   "sku": "C67419",
+   "stock": 189,
+   "url": "/gadgets/p-293.html"
+  },
+  {
+   "name": "Corax 4K Monitor X",
+   "price": 421.45,
+   "sale_price": null,
+   "sku": "D20748",
+   "stock": 76,
+   "url": "/gadgets/p-294.html"
+  },
+  {
+   "name": "Corax 4K Monitor X",
+   "price": 373.97,
+   "sale_price": 336.57,
+   "sku": "H63566",
+   "stock": 206,
+   "url": "/gadgets/p-295.html"
+  },
+  {
+   "name": "Pellet Portable SSD X",
+   "price": 243.45,
+   "sale_price": null,
+   "sku": "G72505",
+   "stock": 74,
+   "url": "/gadgets/p-296.html"
+  },
+  {
+   "name": "Pellet Router Pro",
+   "price": 178.56,
+   "sale_price": null,
+   "sku": "C92492",
+   "stock": 222,
+   "url": "/gadgets/p-297.html"
+  },
+  {
+   "name": "Nimbus Portable SSD Mini",
+   "price": 168.88,
+   "sale_price": 135.1,
+   "sku": "G92688",
+   "stock": 26,
+   "url": "/gadgets/p-298.html"
+  },
+  {
+   "name": "Strata 4K Monitor Pro",
+   "price": 526.49,
+   "sale_price": null,
+   "sku": "D37966",
+   "stock": 207,
+   "url": "/gadgets/p-299.html"
+  },
+  {
+   "name": "Pellet Router X",
+   "price": 799.16,
+   "sale_price": 679.29,
+   "sku": "F43661",
+   "stock": 109,
+   "url": "/gadgets/p-300.html"
+  }
+ ],
+ "page-16.html": [
+  {
+   "name": "Lumio Smart Speaker Max",
+   "price": 663.62,
+   "sale_price": 530.9,
+   "sku": "F26518",
+   "stock": 88,
+   "url": "/gadgets/p-301.html"
+  },
+  {
+   "name": "Corax 4K Monitor Pro",
+   "price": 717.99,
+   "sale_price": null,
+   "sku": "H21620",
+   "stock": 27,
+   "url": "/gadgets/p-302.html"
+  },
+  {
+   "name": "Nimbus Mechanical Keyboard Pro",
+   "price": 771.63,
+   "sale_price": null,
+   "sku": "B21230",
+   "stock": 245,
+   "url": "/gadgets/p-303.html"
+  },
+  {
+   "name": "Lumio Router Mini",
+   "price": 502.02,
+   "sale_price": 426.72,
+   "sku": "F66388",
+   "stock": 215,
+   "url": "/gadgets/p-304.html"
+  },
+  {
+   "name": "Pellet 4K Monitor X",
+   "price": 652.11,
+   "sale_price": null,
+   "sku": "G44194",
+   "stock": 245,
+   "url": "/gadgets/p-305.html"
+  },
+  {
+   "name": "Strata Webcam Max",
+   "price": 286.38,
+   "sale_price": null,
+   "sku": "F55873",
+   "stock": 24,
+   "url": "/gadgets/p-306.html"
+  },
+  {
+   "name": "Lumio Portable SSD X",
+   "price": 436.36,
+   "sale_price": 349.09,
+   "sku": "A25150",
+   "stock": 56,
+   "url": "/gadgets/p-307.html"
+  },
+  {
+   "name": "Lumio USB-C Hub S",
+   "price": 510.32,
+   "sale_price": 433.77,
+   "sku": "D39948",
+   "stock": 246,
+   "url": "/gadgets/p-308.html"
+  },
+  {
+   "name": "Strata Webcam Pro",
+   "price": 708.24,
+   "sale_price": null,
+   "sku": "H30870",
+   "stock": 181,
+   "url": "/gadgets/p-309.html"
+  },
+  {
+   "name": "Pellet USB-C Hub S",
+   "price": 590.32,
+   "sale_price": null,
+   "sku": "C82174",
+   "stock": 190,
+   "url": "/gadgets/p-310.html"
+  },
+  {
+   "name": "Pellet Smart Speaker X",
+   "price": 659.52,
+   "sale_price": null,
+   "sku": "G27855",
+   "stock": 53,
+   "url": "/gadgets/p-311.html"
+  },
+  {
+   "name": "Nimbus Smart Speaker X",
+   "price": 388.97,
+   "sale_price": 350.07,
+   "sku": "A48631",
+   "stock": 158,
+   "url": "/gadgets/p-312.html"
+  },
+  {
+   "name": "Pellet USB-C Hub Pro",
+   "price": 572.5,
+   "sale_price": null,
+   "sku": "C56343",
+   "stock": 157,
+   "url": "/gadgets/p-313.html"
+  },
+  {
+   "name": "Strata 4K Monitor Mini",
+   "price": 565.65,
+   "sale_price": null,
+   "sku": "E78723",
+   "stock": 12,
+   "url": "/gadgets/p-314.html"
+  },
+  {
+   "name": "Nimbus USB-C Hub Max",
+   "price": 234.53,
+   "sale_price": null,
+   "sku": "H75797",
+   "stock": 234,
+   "url": "/gadgets/p-315.html"
+  },
+  {
+   "name": "Pellet USB-C Hub X",
+   "price": 64.56,
+   "sale_price": 54.88,
+   "sku": "G42952",
+   "stock": 192,
+   "url": "/gadgets/p-316.html"
+  },
+  {
+   "name": "Lumio Smart Speaker Mini",
+   "price": 721.19,
+   "sale_price": null,
+   "sku": "H91769",
+   "stock": 183,
+   "url": "/gadgets/p-317.html"
+  },
+  {
+   "name": "Strata 4K Monitor Mini",
+   "price": 766.88,
+   "sale_price": null,
+   "sku": "H68296",
+   "stock": 108,
+   "url": "/gadgets/p-318.html"
+  },
+  {
+   "name": "Pellet Smart Speaker Max",
+   "price": 175.01,
+   "sale_price": null,
+   "sku": "D57458",
+   "stock": 172,
+   "url": "/gadgets/p-319.html"
+  },
+  {
+   "name": "Nimbus Router Mini",
+   "price": 116.23,
+   "sale_price": null,
+   "sku": "G60337",
+   "stock": 79,
+   "url": "/gadgets/p-320.html"
+  }
+ ],
+ "page-17.html": [
+  {
+   "name": "Pellet Router X",
+   "price": 603.99,
+   "sale_price": 483.19,
+   "sku": "E39328",
+   "stock": 78,
+   "url": "/gadgets/p-321.html"
+  },
+  {
+   "name": "Voltra Router Mini",
+   "price": 78.12,
+   "sale_price": 62.5,
+   "sku": "A15703",
+   "stock": 213,
+   "url": "/gadgets/p-322.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard S",
+   "price": 537.38,
+   "sale_price": null,
+   "sku": "F45569",
+   "stock": 78,
+   "url": "/gadgets/p-323.html"
+  },
+  {
+   "name": "Lumio 4K Monitor S",
+   "price": 248.2,
+   "sale_price": null,
+   "sku": "F40899",
+   "stock": 52,
+   "url": "/gadgets/p-324.html"
+  },
+  {
+   "name": "Corax Router S",
+   "price": 68.1,
+   "sale_price": 57.88,
+   "sku": "A98980",
+   "stock": 215,
+   "url": "/gadgets/p-325.html"
+  },
+  {
+   "name": "Nimbus Webcam S",
+   "price": 747.78,
+   "sale_price": null,
+   "sku": "H66257",
+   "stock": 189,
+   "url": "/gadgets/p-326.html"
+  },
+  {
+   "name": "Strata Portable SSD Mini",
+   "price": 300.11,
+   "sale_price": null,
+   "sku": "D14973",
+   "stock": 237,
+   "url": "/gadgets/p-327.html"
+  },
+  {
+   "name": "Strata USB-C Hub X",
+   "price": 627.28,
+   "sale_price": null,
+   "sku": "G93196",
+   "stock": 65,
+   "url": "/gadgets/p-328.html"
+  },
+  {
+   "name": "Strata Router X",
+   "price": 67.9,
+   "sale_price": 61.11,
+   "sku": "H26160",
+   "stock": 9,
+   "url": "/gadgets/p-329.html"
+  },
+  {
+   "name": "Pellet USB-C Hub Mini",
+   "price": 669.55,
+   "sale_price": null,
+   "sku": "E88664",
+   "stock": 62,
+   "url": "/gadgets/p-330.html"
+  },
+  {
+   "name": "Voltra Portable SSD X",
+   "price": 482.41,
+   "sale_price": 434.17,
+   "sku": "E98267",
+   "stock": 178,
+   "url": "/gadgets/p-331.html"
+  },
+  {
+   "name": "Strata Portable SSD Max",
+   "price": 117.36,
+   "sale_price": null,
+   "sku": "E91587",
+   "stock": 124,
+   "url": "/gadgets/p-332.html"
+  },
+  {
+   "name": "Nimbus Webcam Pro",
+   "price": 185.67,
+   "sale_price": null,
+   "sku": "G76831",
+   "stock": 194,
+   "url": "/gadgets/p-333.html"
+  },
+  {
+   "name": "Corax Mechanical Keyboard Max",
+   "price": 889.98,
+   "sale_price": null,
+   "sku": "A62943",
+   "stock": 121,
+   "url": "/gadgets/p-334.html"
+  },
+  {
+   "name": "Voltra Router S",
+   "price": 369.46,
+   "sale_price": null,
+   "sku": "G93230",
+   "stock": 172,
+   "url": "/gadgets/p-335.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard Pro",
+   "price": 813.95,
+   "sale_price": null,
+   "sku": "C87055",
+   "stock": 199,
+   "url": "/gadgets/p-336.html"
+  },
+  {
+   "name": "Voltra 4K Monitor Mini",
+   "price": 422.86,
+   "sale_price": null,
+   "sku": "B72552",
+   "stock": 155,
+   "url": "/gadgets/p-337.html"
+  },
+  {
+   "name": "Corax USB-C Hub Mini",
+   "price": 535.07,
+   "sale_price": null,
+   "sku": "B59044",
+   "stock": 156,
+   "url": "/gadgets/p-338.html"
+  },
+  {
+   "name": "Lumio 4K Monitor S",
+   "price": 485.72,
+   "sale_price": 388.58,
+   "sku": "G42512",
+   "stock": 204,
+   "url": "/gadgets/p-339.html"
+  },
+  {
+   "name": "Strata Webcam Max",
+   "price": 892.32,
+   "sale_price": null,
+   "sku": "D42276",
+   "stock": 129,
+   "url": "/gadgets/p-340.html"
+  }
+ ],
+ "page-18.html": [
+  {
+   "name": "Pellet USB-C Hub Pro",
+   "price": 855.36,
+   "sale_price": 727.06,
+   "sku": "F39458",
+   "stock": 201,
+   "url": "/gadgets/p-341.html"
+  },
+  {
+   "name": "Nimbus USB-C Hub Mini",
+   "price": 243.32,
+   "sale_price": null,
+   "sku": "F16876",
+   "stock": 69,
+   "url": "/gadgets/p-342.html"
+  },
+  {
+   "name": "Pellet Mechanical Keyboard Mini",
+   "price": 134.58,
+   "sale_price": 121.12,
+   "sku": "B89920",
+   "stock": 241,
+   "url": "/gadgets/p-343.html"
+  },
+  {
+   "name": "Strata Smart Speaker Mini",
+   "price": 226.39,
+   "sale_price": 192.43,
+   "sku": "H48485",
+   "stock": 221,
+   "url": "/gadgets/p-344.html"
+  },
+  {
+   "name": "Corax Mechanical Keyboard S",
+   "price": 349.95,
+   "sale_price": null,
+   "sku": "C15213",
+   "stock": 89,
+   "url": "/gadgets/p-345.html"
+  },
+  {
+   "name": "Corax Wireless Earbuds Max",
+   "price": 287.76,
+   "sale_price": 244.6,
+   "sku": "G70071",
+   "stock": 152,
+   "url": "/gadgets/p-346.html"
+  },
+  {
+   "name": "Pellet Mechanical Keyboard S",
+   "price": 886.62,
+   "sale_price": null,
+   "sku": "H73204",
+   "stock": 38,
+   "url": "/gadgets/p-347.html"
+  },
+  {
+   "name": "Nimbus Smart Speaker X",
+   "price": 735.13,
+   "sale_price": 661.62,
+   "sku": "D91682",
+   "stock": 156,
+   "url": "/gadgets/p-348.html"
+  },
+  {
+   "name": "Pellet Webcam Max",
+   "price": 93.48,
+   "sale_price": null,
+   "sku": "E72168",
+   "stock": 206,
+   "url": "/gadgets/p-349.html"
+  },
+  {
+   "name": "Pellet USB-C Hub Max",
+   "price": 279.38,
+   "sale_price": null,
+   "sku": "G29189",
+   "stock": 157,
+   "url": "/gadgets/p-350.html"
+  },
+  {
+   "name": "Corax Router Max",
+   "price": 193.55,
+   "sale_price": null,
+   "sku": "C32915",
+   "stock": 3,
+   "url": "/gadgets/p-351.html"
+  },
+  {
+   "name": "Lumio Router X",
+   "price": 575.79,
+   "sale_price": null,
+   "sku": "H65512",
+   "stock": 222,
+   "url": "/gadgets/p-352.html"
+  },
+  {
+   "name": "Voltra Mechanical Keyboard Max",
+   "price": 80.21,
+   "sale_price": null,
+   "sku": "C10784",
+   "stock": 235,
+   "url": "/gadgets/p-353.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard X",
+   "price": 765.57,
+   "sale_price": 650.73,
+   "sku": "D18543",
+   "stock": 84,
+   "url": "/gadgets/p-354.html"
+  },
+  {
+   "name": "Nimbus Mechanical Keyboard S",
+   "price": 686.09,
+   "sale_price": null,
+   "sku": "F15462",
+   "stock": 53,
+   "url": "/gadgets/p-355.html"
+  },
+  {
+   "name": "Corax USB-C Hub X",
+   "price": 677.53,
+   "sale_price": null,
+   "sku": "C38839",
+   "stock": 206,
+   "url": "/gadgets/p-356.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard Mini",
+   "price": 734.85,
+   "sale_price": 587.88,
+   "sku": "A16244",
+   "stock": 63,
+   "url": "/gadgets/p-357.html"
+  },
+  {
+   "name": "Voltra Webcam Mini",
+   "price": 277.13,
+   "sale_price": null,
+   "sku": "H82231",
+   "stock": 190,
+   "url": "/gadgets/p-358.html"
+  },
+  {
+   "name": "Lumio Smart Speaker Max",
+   "price": 580.25,
+   "sale_price": null,
+   "sku": "F76284",
+   "stock": 74,
+   "url": "/gadgets/p-359.html"
+  },
+  {
+   "name": "Strata Wireless Earbuds Mini",
+   "price": 484.22,
+   "sale_price": 387.38,
+   "sku": "G18643",
+   "stock": 25,
+   "url": "/gadgets/p-360.html"
+  }
+ ],
+ "page-19.html": [
+  {
+   "name": "Pellet Wireless Earbuds S",
+   "price": 604.29,
+   "sale_price": 513.65,
+   "sku": "F74793",
+   "stock": 172,
+   "url": "/gadgets/p-361.html"
+  },
+  {
+   "name": "Nimbus Smart Speaker S",
+   "price": 771.32,
+   "sale_price": null,
+   "sku": "F27671",
+   "stock": 8,
+   "url": "/gadgets/p-362.html"
+  },
+  {
+   "name": "Pellet Router X",
+   "price": 216.97,
+   "sale_price": null,
+   "sku": "H94220",
+   "stock": 117,
+   "url": "/gadgets/p-363.html"
+  },
+  {
+   "name": "Strata Wireless Earbuds Max",
+   "price": 892.69,
+   "sale_price": 758.79,
+   "sku": "A73385",
+   "stock": 187,
+   "url": "/gadgets/p-364.html"
+  },
+  {
+   "name": "Nimbus Portable SSD Pro",
+   "price": 647.83,
+   "sale_price": null,
+   "sku": "A60187",
+   "stock": 205,
+   "url": "/gadgets/p-365.html"
+  },
+  {
+   "name": "Lumio Portable SSD Mini",
+   "price": 67.52,
+   "sale_price": null,
+   "sku": "D12885",
+   "stock": 58,
+   "url": "/gadgets/p-366.html"
+  },
+  {
+   "name": "Voltra USB-C Hub S",
+   "price": 302.8,
+   "sale_price": null,
+   "sku": "C68126",
+   "stock": 13,
+   "url": "/gadgets/p-367.html"
+  },
+  {
+   "name": "Pellet Webcam S",
+   "price": 326.88,
+   "sale_price": 261.5,
+   "sku": "F88430",
+   "stock": 235,
+   "url": "/gadgets/p-368.html"
+  },
+  {
+   "name": "Lumio 4K Monitor Mini",
+   "price": 830.29,
+   "sale_price": 664.23,
+   "sku": "G89585",
+   "stock": 175,
+   "url": "/gadgets/p-369.html"
+  },
+  {
+   "name": "Corax Wireless Earbuds Pro",
+   "price": 613.73,
+   "sale_price": null,
+   "sku": "F65586",
+   "stock": 153,
+   "url": "/gadgets/p-370.html"
+  },
+  {
+   "name": "Nimbus Portable SSD Mini",
+   "price": 58.29,
+   "sale_price": 49.55,
+   "sku": "F68145",
+   "stock": 26,
+   "url": "/gadgets/p-371.html"
+  },
+  {
+   "name": "Nimbus 4K Monitor Mini",
+   "price": 182.5,
+   "sale_price": null,
+   "sku": "C88266",
+   "stock": 75,
+   "url": "/gadgets/p-372.html"
+  },
+  {
+   "name": "Nimbus Portable SSD S",
+   "price": 536.57,
+   "sale_price": null,
+   "sku": "C76701",
+   "stock": 137,
+   "url": "/gadgets/p-373.html"
+  },
+  {
+   "name": "Voltra USB-C Hub S",
+   "price": 804.05,
+   "sale_price": null,
+   "sku": "B73980",
+   "stock": 149,
+   "url": "/gadgets/p-374.html"
+  },
+  {
+   "name": "Nimbus Wireless Earbuds S",
+   "price": 356.64,
+   "sale_price": null,
+   "sku": "H98094",
+   "stock": 30,
+   "url": "/gadgets/p-375.html"
+  },
+  {
+   "name": "Corax Router Max",
+   "price": 869.15,
+   "sale_price": 738.78,
+   "sku": "H29625",
+   "stock": 186,
+   "url": "/gadgets/p-376.html"
+  },
+  {
+   "name": "Strata Router Max",
+   "price": 572.62,
+   "sale_price": 458.1,
+   "sku": "D68371",
+   "stock": 85,
+   "url": "/gadgets/p-377.html"
+  },
+  {
+   "name": "Corax Portable SSD Mini",
+   "price": 395.37,
+   "sale_price": null,
+   "sku": "A85828",
+   "stock": 164,
+   "url": "/gadgets/p-378.html"
+  },
+  {
+   "name": "Lumio Wireless Earbuds Max",
+   "price": 175.98,
+   "sale_price": 149.58,
+   "sku": "D95291",
+   "stock": 98,
+   "url": "/gadgets/p-379.html"
+  },
+  {
+   "name": "Lumio 4K Monitor S",
+   "price": 140.36,
+   "sale_price": null,
+   "sku": "G24443",
+   "stock": 217,
+   "url": "/gadgets/p-380.html"
+  }
+ ],
+ "page-20.html": [
+  {
+   "name": "Corax 4K Monitor Mini",
+   "price": 269.61,
+   "sale_price": null,
+   "sku": "G63661",
+   "stock": 193,
+   "url": "/gadgets/p-381.html"
+  },
+  {
+   "name": "Pellet Smart Speaker Pro",
+   "price": 293.11,
+   "sale_price": null,
+   "sku": "E49666",
+   "stock": 205,
+   "url": "/gadgets/p-382.html"
+  },
+  {
+   "name": "Voltra Portable SSD S",
+   "price": 664.16,
+   "sale_price": null,
+   "sku": "E16617",
+   "stock": 194,
+   "url": "/gadgets/p-383.html"
+  },
+  {
+   "name": "Strata Router X",
+   "price": 673.84,
+   "sale_price": null,
+   "sku": "D86603",
+   "stock": 7,
+   "url": "/gadgets/p-384.html"
+  },
+  {
+   "name": "Pellet Portable SSD S",
+   "price": 466.34,
+   "sale_price": null,
+   "sku": "E87912",
+   "stock": 44,
+   "url": "/gadgets/p-385.html"
+  },
+  {
+   "name": "Nimbus Portable SSD Pro",
+   "price": 116.62,
+   "sale_price": null,
+   "sku": "E82807",
+   "stock": 62,
+   "url": "/gadgets/p-386.html"
+  },
+  {
+   "name": "Pellet 4K Monitor S",
+   "price": 98.88,
+   "sale_price": null,
+   "sku": "B70911",
+   "stock": 20,
+   "url": "/gadgets/p-387.html"
+  },
+  {
+   "name": "Pellet Router Mini",
+   "price": 330.37,
+   "sale_price": null,
+   "sku": "E95410",
+   "stock": 41,
+   "url": "/gadgets/p-388.html"
+  },
+  {
+   "name": "Pellet Smart Speaker Pro",
+   "price": 675.38,
+   "sale_price": null,
+   "sku": "E44378",
+   "stock": 189,
+   "url": "/gadgets/p-389.html"
+  },
+  {
+   "name": "Lumio 4K Monitor S",
+   "price": 521.67,
+   "sale_price": null,
+   "sku": "G90216",
+   "stock": 240,
+   "url": "/gadgets/p-390.html"
+  },
+  {
+   "name": "Voltra Webcam S",
+   "price": 673.4,
+   "sale_price": 572.39,
+   "sku": "G78808",
+   "stock": 198,
+   "url": "/gadgets/p-391.html"
+  },
+  {
+   "name": "Pellet Smart Speaker S",
+   "price": 215.41,
+   "sale_price": null,
+   "sku": "A92482",
+   "stock": 62,
+   "url": "/gadgets/p-392.html"
+  },
+  {
+   "name": "Nimbus 4K Monitor S",
+   "price": 490.5,
+   "sale_price": null,
+   "sku": "G85949",
+   "stock": 55,
+   "url": "/gadgets/p-393.html"
+  },
+  {
+   "name": "Strata Wireless Earbuds Mini",
+   "price": 312.28,
+   "sale_price": null,
+   "sku": "D65843",
+   "stock": 231,
+   "url": "/gadgets/p-394.html"
+  },
+  {
+   "name": "Pellet Smart Speaker Max",
+   "price": 592.51,
+   "sale_price": null,
+   "sku": "B80120",
+   "stock": 80,
+   "url": "/gadgets/p-395.html"
+  },
+  {
+   "name": "Pellet Webcam Max",
+   "price": 841.33,
+   "sale_price": 673.06,
+   "sku": "C85675",
+   "stock": 232,
+   "url": "/gadgets/p-396.html"
+  },
+  {
+   "name": "Strata Smart Speaker S",
+   "price": 231.04,
+   "sale_price": null,
+   "sku": "E53430",
+   "stock": 74,
+   "url": "/gadgets/p-397.html"
+  },
+  {
+   "name": "Strata 4K Monitor Mini",
+   "price": 526.2,
+   "sale_price": null,
+   "sku": "E73598",
+   "stock": 197,
+   "url": "/gadgets/p-398.html"
+  },
+  {
+   "name": "Lumio Mechanical Keyboard Max",
+   "price": 884.29,
+   "sale_price": null,
+   "sku": "D73908",
+   "stock": 199,
+   "url": "/gadgets/p-399.html"
+  },
+  {
+   "name": "Nimbus Smart Speaker S",
+   "price": 523.7,
+   "sale_price": null,
+   "sku": "C36533",
+   "stock": 235,
+   "url": "/gadgets/p-400.html"
+  }
+ ],
+ "page-21.html": [
+  {
+   "name": "Lumio 4K Monitor X",
+   "price": 451.93,
+   "sale_price": null,
+   "sku": "C98836",
+   "stock": 225,
+   "url": "/gadgets/p-401.html"
+  },
+  {
+   "name": "Voltra Mechanical Keyboard Pro",
+   "price": 181.95,
+   "sale_price": 163.75,
+   "sku": "C15532",
+   "stock": 209,
+   "url": "/gadgets/p-402.html"
+  },
+  {
+   "name": "Nimbus Webcam S",
+   "price": 229.63,
+   "sale_price": 183.7,
+   "sku": "H92005",
+   "stock": 236,
+   "url": "/gadgets/p-403.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard Mini",
+   "price": 512.64,
+   "sale_price": null,
+   "sku": "C76734",
+   "stock": 152,
+   "url": "/gadgets/p-404.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard Mini",
+   "price": 784.36,
+   "sale_price": null,
+   "sku": "D35352",
+   "stock": 26,
+   "url": "/gadgets/p-405.html"
+  },
+  {
+   "name": "Strata Router Pro",
+   "price": 362.19,
+   "sale_price": null,
+   "sku": "F23677",
+   "stock": 54,
+   "url": "/gadgets/p-406.html"
+  },
+  {
+   "name": "Voltra Portable SSD S",
+   "price": 265.54,
+   "sale_price": 225.71,
+   "sku": "A64782",
+   "stock": 192,
+   "url": "/gadgets/p-407.html"
+  },
+  {
+   "name": "Lumio Router Mini",
+   "price": 480.41,
+   "sale_price": null,
+   "sku": "H56313",
+   "stock": 21,
+   "url": "/gadgets/p-408.html"
+  },
+  {
+   "name": "Nimbus Smart Speaker Max",
+   "price": 564.12,
+   "sale_price": null,
+   "sku": "C11826",
+   "stock": 166,
+   "url": "/gadgets/p-409.html"
+  },
+  {
+   "name": "Pellet Wireless Earbuds X",
+   "price": 805.35,
+   "sale_price": null,
+   "sku": "C72708",
+   "stock": 131,
+   "url": "/gadgets/p-410.html"
+  },
+  {
+   "name": "Nimbus 4K Monitor Pro",
+   "price": 726.17,
+   "sale_price": null,
+   "sku": "B56632",
+   "stock": 32,
+   "url": "/gadgets/p-411.html"
+  },
+  {
+   "name": "Pellet Router Mini",
+   "price": 778.65,
+   "sale_price": null,
+   "sku": "B89153",
+   "stock": 105,
+   "url": "/gadgets/p-412.html"
+  },
+  {
+   "name": "Pellet USB-C Hub Max",
+   "price": 475.16,
+   "sale_price": null,
+   "sku": "C53374",
+   "stock": 48,
+   "url": "/gadgets/p-413.html"
+  },
+  {
+   "name": "Pellet Portable SSD Max",
+   "price": 582.29,
+   "sale_price": 465.83,
+   "sku": "F77853",
+   "stock": 66,
+   "url": "/gadgets/p-414.html"
+  },
+  {
+   "name": "Pellet 4K Monitor Max",
+   "price": 385.45,
+   "sale_price": null,
+   "sku": "B17170",
+   "stock": 40,
+   "url": "/gadgets/p-415.html"
+  },
+  {
+   "name": "Pellet Smart Speaker Pro",
+   "price": 286.08,
+   "sale_price": null,
+   "sku": "C73105",
+   "stock": 162,
+   "url": "/gadgets/p-416.html"
+  },
+  {
+   "name": "Lumio Wireless Earbuds Mini",
+   "price": 688.6,
+   "sale_price": 585.31,
+   "sku": "H59044",
+   "stock": 203,
+   "url": "/gadgets/p-417.html"
+  },
+  {
+   "name": "Nimbus Smart Speaker Max",
+   "price": 817.3,
+   "sale_price": null,
+   "sku": "C73782",
+   "stock": 28,
+   "url": "/gadgets/p-418.html"
+  },
+  {
+   "name": "Nimbus Webcam X",
+   "price": 555.08,
+   "sale_price": null,
+   "sku": "E74560",
+   "stock": 239,
+   "url": "/gadgets/p-419.html"
+  },
+  {
+   "name": "Voltra Webcam X",
+   "price": 100.43,
+   "sale_price": 90.39,
+   "sku": "F67193",
+   "stock": 117,
+   "url": "/gadgets/p-420.html"
+  }
+ ],
+ "page-22.html": [
+  {
+   "name": "Voltra USB-C Hub Max",
+   "price": 274.78,
+   "sale_price": 233.56,
+   "sku": "F20125",
+   "stock": 109,
+   "url": "/gadgets/p-421.html"
+  },
+  {
+   "name": "Voltra Smart Speaker Mini",
+   "price": 519.6,
+   "sale_price": 415.68,
+   "sku": "F81636",
+   "stock": 69,
+   "url": "/gadgets/p-422.html"
+  },
+  {
+   "name": "Voltra USB-C Hub X",
+   "price": 306.49,
+   "sale_price": null,
+   "sku": "H46191",
+   "stock": 139,
+   "url": "/gadgets/p-423.html"
+  },
+  {
+   "name": "Nimbus Router Mini",
+   "price": 603.08,
+   "sale_price": null,
+   "sku": "C54106",
+   "stock": 30,
+   "url": "/gadgets/p-424.html"
+  },
+  {
+   "name": "Strata Webcam Mini",
+   "price": 128.78,
+   "sale_price": 103.02,
+   "sku": "B77742",
+   "stock": 168,
+   "url": "/gadgets/p-425.html"
+  },
+  {
+   "name": "Pellet Mechanical Keyboard Pro",
+   "price": 260.4,
+   "sale_price": null,
+   "sku": "F84529",
+   "stock": 113,
+   "url": "/gadgets/p-426.html"
+  },
+  {
+   "name": "Pellet Smart Speaker Max",
+   "price": 556.02,
+   "sale_price": null,
+   "sku": "B97617",
+   "stock": 247,
+   "url": "/gadgets/p-427.html"
+  },
+  {
+   "name": "Strata Wireless Earbuds X",
+   "price": 857.39,
+   "sale_price": 685.91,
+   "sku": "G43506",
+   "stock": 212,
+   "url": "/gadgets/p-428.html"
+  },
+  {
+   "name": "Nimbus Smart Speaker Max",
+   "price": 450.1,
+   "sale_price": 405.09,
+   "sku": "H35392",
+   "stock": 182,
+   "url": "/gadgets/p-429.html"
+  },
+  {
+   "name": "Lumio Smart Speaker Mini",
+   "price": 769.08,
+   "sale_price": null,
+   "sku": "A61803",
+   "stock": 0,
+   "url": "/gadgets/p-430.html"
+  },
+  {
+   "name": "Strata USB-C Hub X",
+   "price": 592.24,
+   "sale_price": 473.79,
+   "sku": "B36494",
+   "stock": 173,
+   "url": "/gadgets/p-431.html"
+  },
+  {
+   "name": "Corax Webcam S",
+   "price": 879.65,
+   "sale_price": 791.68,
+   "sku": "B81254",
+   "stock": 122,
+   "url": "/gadgets/p-432.html"
+  },
+  {
+   "name": "Voltra Smart Speaker X",
+   "price": 471.44,
+   "sale_price": 400.72,
+   "sku": "E81100",
+   "stock": 198,
+   "url": "/gadgets/p-433.html"
+  },
+  {
+   "name": "Strata Smart Speaker Pro",
+   "price": 863.24,
+   "sale_price": null,
+   "sku": "D56433",
+   "stock": 44,
+   "url": "/gadgets/p-434.html"
+  },
+  {
+   "name": "Corax Router Mini",
+   "price": 736.22,
+   "sale_price": 662.6,
+   "sku": "C32486",
+   "stock": 11,
+   "url": "/gadgets/p-435.html"
+  },
+  {
+   "name": "Strata 4K Monitor Mini",
+   "price": 762.96,
+   "sale_price": null,
+   "sku": "A60325",
+   "stock": 138,
+   "url": "/gadgets/p-436.html"
+  },
+  {
+   "name": "Strata USB-C Hub Mini",
+   "price": 637.69,
+   "sale_price": 573.92,
+   "sku": "D50448",
+   "stock": 212,
+   "url": "/gadgets/p-437.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard Pro",
+   "price": 103.75,
+   "sale_price": null,
+   "sku": "E96768",
+   "stock": 151,
+   "url": "/gadgets/p-438.html"
+  },
+  {
+   "name": "Pellet Webcam Mini",
+   "price": 813.75,
+   "sale_price": null,
+   "sku": "A97754",
+   "stock": 5,
+   "url": "/gadgets/p-439.html"
+  },
+  {
+   "name": "Strata 4K Monitor Max",
+   "price": 853.92,
+   "sale_price": null,
+   "sku": "A78713",
+   "stock": 247,
+   "url": "/gadgets/p-440.html"
+  }
+ ],
+ "page-23.html": [
+  {
+   "name": "Corax Mechanical Keyboard X",
+   "price": 387.84,
+   "sale_price": null,
+   "sku": "D15438",
+   "stock": 184,
+   "url": "/gadgets/p-441.html"
+  },
+  {
+   "name": "Voltra Wireless Earbuds Pro",
+   "price": 679.77,
+   "sale_price": 543.82,
+   "sku": "D74923",
+   "stock": 113,
+   "url": "/gadgets/p-442.html"
+  },
+  {
+   "name": "Strata Wireless Earbuds Max",
+   "price": 502.52,
+   "sale_price": null,
+   "sku": "A39853",
+   "stock": 146,
+   "url": "/gadgets/p-443.html"
+  },
+  {
+   "name": "Lumio Router S",
+   "price": 260.48,
+   "sale_price": null,
+   "sku": "E55035",
+   "stock": 225,
+   "url": "/gadgets/p-444.html"
+  },
+  {
+   "name": "Pellet Smart Speaker S",
+   "price": 423.69,
+   "sale_price": 338.95,
+   "sku": "G13724",
+   "stock": 153,
+   "url": "/gadgets/p-445.html"
+  },
+  {
+   "name": "Nimbus Webcam X",
+   "price": 181.7,
+   "sale_price": null,
+   "sku": "B30564",
+   "stock": 40,
+   "url": "/gadgets/p-446.html"
+  },
+  {
+   "name": "Lumio Router Max",
+   "price": 365.04,
+   "sale_price": null,
+   "sku": "H17513",
+   "stock": 173,
+   "url": "/gadgets/p-447.html"
+  },
+  {
+   "name": "Strata 4K Monitor S",
+   "price": 310.15,
+   "sale_price": null,
+   "sku": "B22835",
+   "stock": 224,
+   "url": "/gadgets/p-448.html"
+  },
+  {
+   "name": "Pellet 4K Monitor Max",
+   "price": 643.67,
+   "sale_price": 514.94,
+   "sku": "H26884",
+   "stock": 61,
+   "url": "/gadgets/p-449.html"
+  },
+  {
+   "name": "Nimbus 4K Monitor Max",
+   "price": 493.55,
+   "sale_price": null,
+   "sku": "F79523",
+   "stock": 200,
+   "url": "/gadgets/p-450.html"
+  },
+  {
+   "name": "Strata Smart Speaker X",
+   "price": 332.25,
+   "sale_price": 282.41,
+   "sku": "E18001",
+   "stock": 43,
+   "url": "/gadgets/p-451.html"
+  },
+  {
+   "name": "Corax Smart Speaker Max",
+   "price": 642.17,
+   "sale_price": 577.95,
+   "sku": "B72214",
+   "stock": 41,
+   "url": "/gadgets/p-452.html"
+  },
+  {
+   "name": "Nimbus Webcam Mini",
+   "price": 31.33,
+   "sale_price": null,
+   "sku": "H14719",
+   "stock": 193,
+   "url": "/gadgets/p-453.html"
+  },
+  {
+   "name": "Pellet USB-C Hub S",
+   "price": 319.98,
+   "sale_price": 271.98,
+   "sku": "D94946",
+   "stock": 33,
+   "url": "/gadgets/p-454.html"
+  },
+  {
+   "name": "Lumio 4K Monitor X",
+   "price": 215.41,
+   "sale_price": null,
+   "sku": "G63212",
+   "stock": 108,
+   "url": "/gadgets/p-455.html"
+  },
+  {
+   "name": "Lumio Webcam Max",
+   "price": 693.5,
+   "sale_price": null,
+   "sku": "H51820",
+   "stock": 153,
+   "url": "/gadgets/p-456.html"
+  },
+  {
+   "name": "Lumio USB-C Hub X",
+   "price": 460.7,
+   "sale_price": 368.56,
+   "sku": "D96084",
+   "stock": 78,
+   "url": "/gadgets/p-457.html"
+  },
+  {
+   "name": "Strata 4K Monitor S",
+   "price": 863.22,
+   "sale_price": null,
+   "sku": "E75510",
+   "stock": 23,
+   "url": "/gadgets/p-458.html"
+  },
+  {
+   "name": "Corax Webcam X",
+   "price": 890.85,
+   "sale_price": 712.68,
+   "sku": "F82876",
+   "stock": 206,
+   "url": "/gadgets/p-459.html"
+  },
+  {
+   "name": "Nimbus Router X",
+   "price": 780.71,
+   "sale_price": 663.6,
+   "sku": "G35002",
+   "stock": 0,
+   "url": "/gadgets/p-460.html"
+  }
+ ],
+ "page-24.html": [
+  {
+   "name": "Pellet Portable SSD S",
+   "price": 261.95,
+   "sale_price": 209.56,
+   "sku": "H42297",
+   "stock": 147,
+   "url": "/gadgets/p-461.html"
+  },
+  {
+   "name": "Pellet Mechanical Keyboard X",
+   "price": 696.92,
+   "sale_price": null,
+   "sku": "F24867",
+   "stock": 142,
+   "url": "/gadgets/p-462.html"
+  },
+  {
+   "name": "Pellet 4K Monitor Max",
+   "price": 141.01,
+   "sale_price": null,
+   "sku": "E26205",
+   "stock": 210,
+   "url": "/gadgets/p-463.html"
+  },
+  {
+   "name": "Pellet Mechanical Keyboard Pro",
+   "price": 558.23,
+   "sale_price": null,
+   "sku": "A50266",
+   "stock": 230,
+   "url": "/gadgets/p-464.html"
+  },
+  {
+   "name": "Corax USB-C Hub Mini",
+   "price": 239.99,
+   "sale_price": null,
+   "sku": "G81966",
+   "stock": 6,
+   "url": "/gadgets/p-465.html"
+  },
+  {
+   "name": "Strata Router Mini",
+   "price": 471.65,
+   "sale_price": null,
+   "sku": "E90688",
+   "stock": 81,
+   "url": "/gadgets/p-466.html"
+  },
+  {
+   "name": "Corax 4K Monitor X",
+   "price": 733.02,
+   "sale_price": null,
+   "sku": "C39958",
+   "stock": 97,
+   "url": "/gadgets/p-467.html"
+  },
+  {
+   "name": "Corax Wireless Earbuds S",
+   "price": 228.95,
+   "sale_price": null,
+   "sku": "H70020",
+   "stock": 90,
+   "url": "/gadgets/p-468.html"
+  },
+  {
+   "name": "Pellet USB-C Hub S",
+   "price": 52.73,
+   "sale_price": 47.46,
+   "sku": "H78565",
+   "stock": 19,
+   "url": "/gadgets/p-469.html"
+  },
+  {
+   "name": "Strata Portable SSD Mini",
+   "price": 84.44,
+   "sale_price": null,
+   "sku": "H24756",
+   "stock": 143,
+   "url": "/gadgets/p-470.html"
+  },
+  {
+   "name": "Nimbus Wireless Earbuds X",
+   "price": 683.7,
+   "sale_price": 581.14,
+   "sku": "C71197",
+   "stock": 183,
+   "url": "/gadgets/p-471.html"
+  },
+  {
+   "name": "Voltra Wireless Earbuds Max",
+   "price": 869.79,
+   "sale_price": 782.81,
+   "sku": "G84646",
+   "stock": 62,
+   "url": "/gadgets/p-472.html"
+  },
+  {
+   "name": "Corax Router Pro",
+   "price": 866.2,
+   "sale_price": null,
+   "sku": "F66195",
+   "stock": 178,
+   "url": "/gadgets/p-473.html"
+  },
+  {
+   "name": "Corax Router X",
+   "price": 205.18,
+   "sale_price": null,
+   "sku": "B36018",
+   "stock": 216,
+   "url": "/gadgets/p-474.html"
+  },
+  {
+   "name": "Strata Webcam Mini",
+   "price": 871.17,
+   "sale_price": 740.49,
+   "sku": "A36788",
+   "stock": 167,
+   "url": "/gadgets/p-475.html"
+  },
+  {
+   "name": "Strata 4K Monitor Mini",
+   "price": 29.7,
+   "sale_price": null,
+   "sku": "F31261",
+   "stock": 92,
+   "url": "/gadgets/p-476.html"
+  },
+  {
+   "name": "Nimbus 4K Monitor Pro",
+   "price": 571.52,
+   "sale_price": 485.79,
+   "sku": "A33141",
+   "stock": 18,
+   "url": "/gadgets/p-477.html"
+  },
+  {
+   "name": "Nimbus Router S",
+   "price": 215.22,
+   "sale_price": 193.7,
+   "sku": "C51592",
+   "stock": 8,
+   "url": "/gadgets/p-478.html"
+  },
+  {
+   "name": "Lumio Smart Speaker Max",
+   "price": 567.87,
+   "sale_price": 511.08,
+   "sku": "F65898",
+   "stock": 108,
+   "url": "/gadgets/p-479.html"
+  },
+  {
+   "name": "Voltra Wireless Earbuds Pro",
+   "price": 730.52,
+   "sale_price": null,
+   "sku": "H43440",
+   "stock": 76,
+   "url": "/gadgets/p-480.html"
+  }
+ ],
+ "page-25.html": [
+  {
+   "name": "Pellet Portable SSD S",
+   "price": 809.5,
+   "sale_price": null,
+   "sku": "D23795",
+   "stock": 48,
+   "url": "/gadgets/p-481.html"
+  },
+  {
+   "name": "Voltra Router Pro",
+   "price": 197.2,
+   "sale_price": null,
+   "sku": "D28597",
+   "stock": 70,
+   "url": "/gadgets/p-482.html"
+  },
+  {
+   "name": "Voltra Webcam Max",
+   "price": 641.26,
+   "sale_price": null,
+   "sku": "C76338",
+   "stock": 44,
+   "url": "/gadgets/p-483.html"
+  },
+  {
+   "name": "Pellet Portable SSD S",
+   "price": 277.41,
+   "sale_price": 221.93,
+   "sku": "F60426",
+   "stock": 125,
+   "url": "/gadgets/p-484.html"
+  },
+  {
+   "name": "Strata Router Max",
+   "price": 569.46,
+   "sale_price": null,
+   "sku": "E74816",
+   "stock": 131,
+   "url": "/gadgets/p-485.html"
+  },
+  {
+   "name": "Corax Router Pro",
+   "price": 71.35,
+   "sale_price": null,
+   "sku": "E88371",
+   "stock": 9,
+   "url": "/gadgets/p-486.html"
+  },
+  {
+   "name": "Voltra Portable SSD Pro",
+   "price": 873.36,
+   "sale_price": null,
+   "sku": "E94134",
+   "stock": 51,
+   "url": "/gadgets/p-487.html"
+  },
+  {
+   "name": "Voltra Wireless Earbuds X",
+   "price": 579.04,
+   "sale_price": 463.23,
+   "sku": "C66555",
+   "stock": 176,
+   "url": "/gadgets/p-488.html"
+  },
+  {
+   "name": "Corax Wireless Earbuds Pro",
+   "price": 119.84,
+   "sale_price": null,
+   "sku": "E43502",
+   "stock": 236,
+   "url": "/gadgets/p-489.html"
+  },
+  {
+   "name": "Pellet Router Mini",
+   "price": 879.71,
+   "sale_price": null,
+   "sku": "E42890",
+   "stock": 223,
+   "url": "/gadgets/p-490.html"
+  },
+  {
+   "name": "Lumio Portable SSD Pro",
+   "price": 382.66,
+   "sale_price": null,
+   "sku": "E80905",
+   "stock": 169,
+   "url": "/gadgets/p-491.html"
+  },
+  {
+   "name": "Voltra Portable SSD Pro",
+   "price": 60.24,
+   "sale_price": null,
+   "sku": "A60618",
+   "stock": 94,
+   "url": "/gadgets/p-492.html"
+  },
+  {
+   "name": "Strata Router Max",
+   "price": 35.1,
+   "sale_price": null,
+   "sku": "D88235",
+   "stock": 176,
+   "url": "/gadgets/p-493.html"
+  },
+  {
+   "name": "Strata Mechanical Keyboard Max",
+   "price": 804.35,
+   "sale_price": null,
+   "sku": "E96936",
+   "stock": 202,
+   "url": "/gadgets/p-494.html"
+  },
+  {
+   "name": "Pellet Mechanical Keyboard Max",
+   "price": 277.75,
+   "sale_price": null,
+   "sku": "C56220",
+   "stock": 20,
+   "url": "/gadgets/p-495.html"
+  },
+  {
+   "name": "Lumio Mechanical Keyboard X",
+   "price": 462.42,
+   "sale_price": null,
+   "sku": "B32047",
+   "stock": 200,
+   "url": "/gadgets/p-496.html"
+  },
+  {
+   "name": "Voltra Smart Speaker S",
+   "price": 402.29,
+   "sale_price": null,
+   "sku": "G81109",
+   "stock": 22,
+   "url": "/gadgets/p-497.html"
+  },
+  {
+   "name": "Corax 4K Monitor Max",
+   "price": 97.68,
+   "sale_price": 78.14,
+   "sku": "A85821",
+   "stock": 65,
+   "url": "/gadgets/p-498.html"
+  },
+  {
+   "name": "Strata Router Pro",
+   "price": 595.08,
+   "sale_price": null,
+   "sku": "A38036",
+   "stock": 153,
+   "url": "/gadgets/p-499.html"
+  },
+  {
+   "name": "Voltra 4K Monitor Pro",
+   "price": 333.57,
+   "sale_price": 266.86,
+   "sku": "D21334",
+   "stock": 76,
+   "url": "/gadgets/p-500.html"
+  }
+ ]
+}

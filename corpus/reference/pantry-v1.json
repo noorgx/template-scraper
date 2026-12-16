@@ -1,0 +1,38 @@
+{
+ "item_selector": "div.recipe-card",
+ "next_page_selector": "a.next",
+ "fields": [
+  {
+   "name": "title",
+   "selector": "h4"
+  },
+  {
+   "name": "author",
+   "selector": ".by",
+   "regex": "Recipe by (.+)"
+  },
+  {
+   "name": "minutes",
+   "selector": ".time",
+   "type": "integer"
+  },
+  {
+   "name": "rating",
+   "selector": ".score",
+   "regex": "([\\d.]+) stars",
+   "type": "number"
+  },
+  {
+   "name": "reviews",
+   "selector": ".score",
+   "regex": "\\((\\d+) reviews",
+   "type": "integer"
+  },
+  {
+   "name": "url",
+   "selector": "a",
+   "attr": "href",
+   "type": "url"
+  }
+ ]
+}

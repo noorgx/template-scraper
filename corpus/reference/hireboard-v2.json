@@ -1,0 +1,46 @@
+{
+ "item_selector": "li[data-job]",
+ "next_page_selector": "a.next",
+ "fields": [
+  {
+   "name": "title",
+   "selector": "a.role"
+  },
+  {
+   "name": "company",
+   "selector": "",
+   "attr": "data-company"
+  },
+  {
+   "name": "location",
+   "selector": "",
+   "attr": "data-city"
+  },
+  {
+   "name": "salary_min",
+   "selector": ".pay",
+   "regex": "(\\d+)k to",
+   "type": "integer",
+   "multiply": 1000
+  },
+  {
+   "name": "salary_max",
+   "selector": ".pay",
+   "regex": "to (\\d+)k",
+   "type": "integer",
+   "multiply": 1000
+  },
+  {
+   "name": "posted",
+   "selector": ".when",
+   "type": "date",
+   "date_format": "%d %b %Y"
+  },
+  {
+   "name": "url",
+   "selector": "a.role",
+   "attr": "href",
+   "type": "url"
+  }
+ ]
+}

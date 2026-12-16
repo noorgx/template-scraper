@@ -1,0 +1,4052 @@
+{
+ "page-1.html": [
+  {
+   "address": "679 River Street, Denver",
+   "price": 1375000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 3980,
+   "url": "/realty/home-1.html"
+  },
+  {
+   "address": "38 River Street, Bilbao",
+   "price": 250000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 2210,
+   "url": "/realty/home-2.html"
+  },
+  {
+   "address": "843 Harbor Street, Halifax",
+   "price": 750000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 1500,
+   "url": "/realty/home-3.html"
+  },
+  {
+   "address": "398 Harbor Street, Porto",
+   "price": 1280000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 760,
+   "url": "/realty/home-4.html"
+  },
+  {
+   "address": "79 Signal Street, Osaka",
+   "price": 1295000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 1110,
+   "url": "/realty/home-5.html"
+  },
+  {
+   "address": "945 Ember Street, Leeds",
+   "price": 740000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 1440,
+   "url": "/realty/home-6.html"
+  },
+  {
+   "address": "65 Harbor Street, Halifax",
+   "price": 1390000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 1250,
+   "url": "/realty/home-7.html"
+  },
+  {
+   "address": "515 Voyage Street, Krak\u00f3w",
+   "price": 515000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 3060,
+   "url": "/realty/home-8.html"
+  },
+  {
+   "address": "737 Garden Street, Porto",
+   "price": 640000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 1310,
+   "url": "/realty/home-9.html"
+  },
+  {
+   "address": "151 Atlas Street, Osaka",
+   "price": 785000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 2080,
+   "url": "/realty/home-10.html"
+  },
+  {
+   "address": "56 Ember Street, Osaka",
+   "price": 875000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 4170,
+   "url": "/realty/home-11.html"
+  },
+  {
+   "address": "259 Ledger Street, Ghent",
+   "price": 475000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 3030,
+   "url": "/realty/home-12.html"
+  },
+  {
+   "address": "803 Voyage Street, Porto",
+   "price": 670000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 1160,
+   "url": "/realty/home-13.html"
+  },
+  {
+   "address": "93 Harbor Street, Leeds",
+   "price": 645000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1870,
+   "url": "/realty/home-14.html"
+  },
+  {
+   "address": "892 Voyage Street, Porto",
+   "price": 1175000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1690,
+   "url": "/realty/home-15.html"
+  },
+  {
+   "address": "45 Lantern Street, Denver",
+   "price": 475000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 620,
+   "url": "/realty/home-16.html"
+  },
+  {
+   "address": "310 Ember Street, Cork",
+   "price": 305000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 1010,
+   "url": "/realty/home-17.html"
+  },
+  {
+   "address": "720 Atlas Street, Austin",
+   "price": 630000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 3980,
+   "url": "/realty/home-18.html"
+  },
+  {
+   "address": "460 Meadow Street, Denver",
+   "price": 1490000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1130,
+   "url": "/realty/home-19.html"
+  },
+  {
+   "address": "737 Ember Street, Denver",
+   "price": 1400000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 2770,
+   "url": "/realty/home-20.html"
+  }
+ ],
+ "page-2.html": [
+  {
+   "address": "701 Orchard Street, Lyon",
+   "price": 690000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1070,
+   "url": "/realty/home-21.html"
+  },
+  {
+   "address": "283 Meadow Street, Porto",
+   "price": 600000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 2320,
+   "url": "/realty/home-22.html"
+  },
+  {
+   "address": "788 Harbor Street, Denver",
+   "price": 1455000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 3530,
+   "url": "/realty/home-23.html"
+  },
+  {
+   "address": "704 Ledger Street, Lyon",
+   "price": 1150000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2070,
+   "url": "/realty/home-24.html"
+  },
+  {
+   "address": "452 Bridge Street, Osaka",
+   "price": 995000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 2740,
+   "url": "/realty/home-25.html"
+  },
+  {
+   "address": "994 Ledger Street, Porto",
+   "price": 425000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 1720,
+   "url": "/realty/home-26.html"
+  },
+  {
+   "address": "636 River Street, Porto",
+   "price": 830000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 2180,
+   "url": "/realty/home-27.html"
+  },
+  {
+   "address": "220 Garden Street, Bilbao",
+   "price": 1370000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 1100,
+   "url": "/realty/home-28.html"
+  },
+  {
+   "address": "63 Garden Street, Austin",
+   "price": 1240000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 550,
+   "url": "/realty/home-29.html"
+  },
+  {
+   "address": "948 Orchard Street, Tallinn",
+   "price": 820000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1730,
+   "url": "/realty/home-30.html"
+  },
+  {
+   "address": "531 Voyage Street, Austin",
+   "price": 1285000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 1520,
+   "url": "/realty/home-31.html"
+  },
+  {
+   "address": "803 Ember Street, Leeds",
+   "price": 340000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 2120,
+   "url": "/realty/home-32.html"
+  },
+  {
+   "address": "673 Garden Street, Leeds",
+   "price": 795000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 800,
+   "url": "/realty/home-33.html"
+  },
+  {
+   "address": "653 Signal Street, Cork",
+   "price": 1180000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 3750,
+   "url": "/realty/home-34.html"
+  },
+  {
+   "address": "26 River Street, Lyon",
+   "price": 1480000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3850,
+   "url": "/realty/home-35.html"
+  },
+  {
+   "address": "354 Canyon Street, Lyon",
+   "price": 690000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 2110,
+   "url": "/realty/home-36.html"
+  },
+  {
+   "address": "223 Signal Street, Halifax",
+   "price": 310000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 790,
+   "url": "/realty/home-37.html"
+  },
+  {
+   "address": "550 River Street, Halifax",
+   "price": 280000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 3950,
+   "url": "/realty/home-38.html"
+  },
+  {
+   "address": "63 Ember Street, Ghent",
+   "price": 255000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 750,
+   "url": "/realty/home-39.html"
+  },
+  {
+   "address": "818 Atlas Street, Tallinn",
+   "price": 880000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 480,
+   "url": "/realty/home-40.html"
+  }
+ ],
+ "page-3.html": [
+  {
+   "address": "705 Voyage Street, Bilbao",
+   "price": 640000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 3680,
+   "url": "/realty/home-41.html"
+  },
+  {
+   "address": "685 Archive Street, Cork",
+   "price": 320000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 4130,
+   "url": "/realty/home-42.html"
+  },
+  {
+   "address": "289 Harbor Street, Porto",
+   "price": 930000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 4100,
+   "url": "/realty/home-43.html"
+  },
+  {
+   "address": "731 Harbor Street, Ghent",
+   "price": 380000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 2540,
+   "url": "/realty/home-44.html"
+  },
+  {
+   "address": "696 Orchard Street, Halifax",
+   "price": 620000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1810,
+   "url": "/realty/home-45.html"
+  },
+  {
+   "address": "715 Ledger Street, Denver",
+   "price": 240000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 3980,
+   "url": "/realty/home-46.html"
+  },
+  {
+   "address": "964 Orchard Street, Lyon",
+   "price": 900000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 3390,
+   "url": "/realty/home-47.html"
+  },
+  {
+   "address": "550 River Street, Halifax",
+   "price": 1065000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 2520,
+   "url": "/realty/home-48.html"
+  },
+  {
+   "address": "250 Signal Street, Porto",
+   "price": 655000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 2980,
+   "url": "/realty/home-49.html"
+  },
+  {
+   "address": "123 Atlas Street, Ghent",
+   "price": 1070000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 2070,
+   "url": "/realty/home-50.html"
+  },
+  {
+   "address": "390 Lantern Street, Austin",
+   "price": 790000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 2770,
+   "url": "/realty/home-51.html"
+  },
+  {
+   "address": "592 Ledger Street, Halifax",
+   "price": 1345000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 3140,
+   "url": "/realty/home-52.html"
+  },
+  {
+   "address": "66 Orchard Street, Denver",
+   "price": 415000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3700,
+   "url": "/realty/home-53.html"
+  },
+  {
+   "address": "557 Meadow Street, Austin",
+   "price": 490000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1260,
+   "url": "/realty/home-54.html"
+  },
+  {
+   "address": "879 Orchard Street, Leeds",
+   "price": 335000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 2500,
+   "url": "/realty/home-55.html"
+  },
+  {
+   "address": "329 Garden Street, Osaka",
+   "price": 380000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 1240,
+   "url": "/realty/home-56.html"
+  },
+  {
+   "address": "519 Atlas Street, Ghent",
+   "price": 610000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 2720,
+   "url": "/realty/home-57.html"
+  },
+  {
+   "address": "567 Archive Street, Halifax",
+   "price": 305000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 3790,
+   "url": "/realty/home-58.html"
+  },
+  {
+   "address": "119 Ember Street, Tallinn",
+   "price": 1110000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1610,
+   "url": "/realty/home-59.html"
+  },
+  {
+   "address": "531 Signal Street, Bilbao",
+   "price": 1365000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 560,
+   "url": "/realty/home-60.html"
+  }
+ ],
+ "page-4.html": [
+  {
+   "address": "467 River Street, Lyon",
+   "price": 275000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 3230,
+   "url": "/realty/home-61.html"
+  },
+  {
+   "address": "461 Voyage Street, Denver",
+   "price": 380000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 520,
+   "url": "/realty/home-62.html"
+  },
+  {
+   "address": "277 Orchard Street, Leeds",
+   "price": 190000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 1110,
+   "url": "/realty/home-63.html"
+  },
+  {
+   "address": "799 Meadow Street, Cork",
+   "price": 1355000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 4160,
+   "url": "/realty/home-64.html"
+  },
+  {
+   "address": "340 Ember Street, Krak\u00f3w",
+   "price": 1375000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1890,
+   "url": "/realty/home-65.html"
+  },
+  {
+   "address": "50 Atlas Street, Bilbao",
+   "price": 245000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 2700,
+   "url": "/realty/home-66.html"
+  },
+  {
+   "address": "184 Ledger Street, Lyon",
+   "price": 1495000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 1340,
+   "url": "/realty/home-67.html"
+  },
+  {
+   "address": "417 Bridge Street, Denver",
+   "price": 960000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 2130,
+   "url": "/realty/home-68.html"
+  },
+  {
+   "address": "605 Orchard Street, Cork",
+   "price": 810000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 2410,
+   "url": "/realty/home-69.html"
+  },
+  {
+   "address": "379 Lantern Street, Tallinn",
+   "price": 1495000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 3680,
+   "url": "/realty/home-70.html"
+  },
+  {
+   "address": "630 Signal Street, Lyon",
+   "price": 1435000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 3830,
+   "url": "/realty/home-71.html"
+  },
+  {
+   "address": "378 Canyon Street, Denver",
+   "price": 1120000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 3150,
+   "url": "/realty/home-72.html"
+  },
+  {
+   "address": "745 Bridge Street, Denver",
+   "price": 200000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 3600,
+   "url": "/realty/home-73.html"
+  },
+  {
+   "address": "202 Lantern Street, Halifax",
+   "price": 875000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 2200,
+   "url": "/realty/home-74.html"
+  },
+  {
+   "address": "736 River Street, Tallinn",
+   "price": 915000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 3420,
+   "url": "/realty/home-75.html"
+  },
+  {
+   "address": "823 Ledger Street, Tallinn",
+   "price": 1045000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 3180,
+   "url": "/realty/home-76.html"
+  },
+  {
+   "address": "478 Ledger Street, Halifax",
+   "price": 1045000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1110,
+   "url": "/realty/home-77.html"
+  },
+  {
+   "address": "280 Garden Street, Osaka",
+   "price": 885000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 3880,
+   "url": "/realty/home-78.html"
+  },
+  {
+   "address": "482 Signal Street, Cork",
+   "price": 225000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 3340,
+   "url": "/realty/home-79.html"
+  },
+  {
+   "address": "340 Signal Street, Leeds",
+   "price": 450000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 470,
+   "url": "/realty/home-80.html"
+  }
+ ],
+ "page-5.html": [
+  {
+   "address": "972 Ember Street, Bilbao",
+   "price": 1460000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 1740,
+   "url": "/realty/home-81.html"
+  },
+  {
+   "address": "486 Compass Street, Cork",
+   "price": 550000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 2670,
+   "url": "/realty/home-82.html"
+  },
+  {
+   "address": "581 Atlas Street, Bilbao",
+   "price": 1110000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 2980,
+   "url": "/realty/home-83.html"
+  },
+  {
+   "address": "510 Meadow Street, Leeds",
+   "price": 1115000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2990,
+   "url": "/realty/home-84.html"
+  },
+  {
+   "address": "272 Voyage Street, Krak\u00f3w",
+   "price": 980000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 510,
+   "url": "/realty/home-85.html"
+  },
+  {
+   "address": "225 Meadow Street, Ghent",
+   "price": 260000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 1350,
+   "url": "/realty/home-86.html"
+  },
+  {
+   "address": "268 Orchard Street, Krak\u00f3w",
+   "price": 260000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 3310,
+   "url": "/realty/home-87.html"
+  },
+  {
+   "address": "288 Voyage Street, Lyon",
+   "price": 1370000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 2390,
+   "url": "/realty/home-88.html"
+  },
+  {
+   "address": "988 Lantern Street, Denver",
+   "price": 1315000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1150,
+   "url": "/realty/home-89.html"
+  },
+  {
+   "address": "785 Atlas Street, Osaka",
+   "price": 700000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 3060,
+   "url": "/realty/home-90.html"
+  },
+  {
+   "address": "981 Harbor Street, Halifax",
+   "price": 1400000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1910,
+   "url": "/realty/home-91.html"
+  },
+  {
+   "address": "792 Lantern Street, Porto",
+   "price": 855000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 3490,
+   "url": "/realty/home-92.html"
+  },
+  {
+   "address": "31 Voyage Street, Tallinn",
+   "price": 185000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 2260,
+   "url": "/realty/home-93.html"
+  },
+  {
+   "address": "447 Ledger Street, Tallinn",
+   "price": 915000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 3340,
+   "url": "/realty/home-94.html"
+  },
+  {
+   "address": "692 Garden Street, Osaka",
+   "price": 575000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 4090,
+   "url": "/realty/home-95.html"
+  },
+  {
+   "address": "795 Archive Street, Lyon",
+   "price": 1350000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 2090,
+   "url": "/realty/home-96.html"
+  },
+  {
+   "address": "511 Harbor Street, Porto",
+   "price": 920000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 4000,
+   "url": "/realty/home-97.html"
+  },
+  {
+   "address": "759 Ember Street, Krak\u00f3w",
+   "price": 1205000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 2260,
+   "url": "/realty/home-98.html"
+  },
+  {
+   "address": "771 Garden Street, Ghent",
+   "price": 1445000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 550,
+   "url": "/realty/home-99.html"
+  },
+  {
+   "address": "765 Harbor Street, Osaka",
+   "price": 480000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 2010,
+   "url": "/realty/home-100.html"
+  }
+ ],
+ "page-6.html": [
+  {
+   "address": "917 Archive Street, Cork",
+   "price": 680000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 1270,
+   "url": "/realty/home-101.html"
+  },
+  {
+   "address": "909 Orchard Street, Porto",
+   "price": 1305000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 3910,
+   "url": "/realty/home-102.html"
+  },
+  {
+   "address": "500 Bridge Street, Leeds",
+   "price": 1325000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 2180,
+   "url": "/realty/home-103.html"
+  },
+  {
+   "address": "122 Canyon Street, Denver",
+   "price": 775000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2910,
+   "url": "/realty/home-104.html"
+  },
+  {
+   "address": "714 Ember Street, Bilbao",
+   "price": 1030000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 1190,
+   "url": "/realty/home-105.html"
+  },
+  {
+   "address": "640 Orchard Street, Austin",
+   "price": 775000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 2650,
+   "url": "/realty/home-106.html"
+  },
+  {
+   "address": "645 Voyage Street, Krak\u00f3w",
+   "price": 665000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1890,
+   "url": "/realty/home-107.html"
+  },
+  {
+   "address": "390 Lantern Street, Halifax",
+   "price": 410000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 2290,
+   "url": "/realty/home-108.html"
+  },
+  {
+   "address": "302 Garden Street, Bilbao",
+   "price": 950000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 1780,
+   "url": "/realty/home-109.html"
+  },
+  {
+   "address": "345 Orchard Street, Cork",
+   "price": 730000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 1690,
+   "url": "/realty/home-110.html"
+  },
+  {
+   "address": "704 Ledger Street, Lyon",
+   "price": 485000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 860,
+   "url": "/realty/home-111.html"
+  },
+  {
+   "address": "912 Signal Street, Cork",
+   "price": 1060000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 3290,
+   "url": "/realty/home-112.html"
+  },
+  {
+   "address": "311 Atlas Street, Ghent",
+   "price": 600000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 3940,
+   "url": "/realty/home-113.html"
+  },
+  {
+   "address": "701 Archive Street, Porto",
+   "price": 475000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 2810,
+   "url": "/realty/home-114.html"
+  },
+  {
+   "address": "197 Harbor Street, Krak\u00f3w",
+   "price": 720000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 2240,
+   "url": "/realty/home-115.html"
+  },
+  {
+   "address": "933 Canyon Street, Halifax",
+   "price": 1370000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 490,
+   "url": "/realty/home-116.html"
+  },
+  {
+   "address": "544 Archive Street, Halifax",
+   "price": 1190000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 630,
+   "url": "/realty/home-117.html"
+  },
+  {
+   "address": "687 Bridge Street, Lyon",
+   "price": 655000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 3410,
+   "url": "/realty/home-118.html"
+  },
+  {
+   "address": "502 Archive Street, Austin",
+   "price": 1250000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 4100,
+   "url": "/realty/home-119.html"
+  },
+  {
+   "address": "213 Orchard Street, Denver",
+   "price": 1260000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 2510,
+   "url": "/realty/home-120.html"
+  }
+ ],
+ "page-7.html": [
+  {
+   "address": "216 Garden Street, Krak\u00f3w",
+   "price": 890000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 860,
+   "url": "/realty/home-121.html"
+  },
+  {
+   "address": "493 Canyon Street, Osaka",
+   "price": 1350000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 3120,
+   "url": "/realty/home-122.html"
+  },
+  {
+   "address": "551 Bridge Street, Cork",
+   "price": 470000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 1050,
+   "url": "/realty/home-123.html"
+  },
+  {
+   "address": "621 Compass Street, Porto",
+   "price": 1470000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 4020,
+   "url": "/realty/home-124.html"
+  },
+  {
+   "address": "775 Signal Street, Krak\u00f3w",
+   "price": 880000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 1230,
+   "url": "/realty/home-125.html"
+  },
+  {
+   "address": "759 Lantern Street, Bilbao",
+   "price": 1270000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 2260,
+   "url": "/realty/home-126.html"
+  },
+  {
+   "address": "145 Ember Street, Halifax",
+   "price": 440000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 2160,
+   "url": "/realty/home-127.html"
+  },
+  {
+   "address": "848 Canyon Street, Denver",
+   "price": 1025000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 2060,
+   "url": "/realty/home-128.html"
+  },
+  {
+   "address": "336 Garden Street, Leeds",
+   "price": 645000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 3520,
+   "url": "/realty/home-129.html"
+  },
+  {
+   "address": "493 River Street, Tallinn",
+   "price": 530000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 3600,
+   "url": "/realty/home-130.html"
+  },
+  {
+   "address": "365 Orchard Street, Porto",
+   "price": 300000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1870,
+   "url": "/realty/home-131.html"
+  },
+  {
+   "address": "281 Voyage Street, Lyon",
+   "price": 1110000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 2390,
+   "url": "/realty/home-132.html"
+  },
+  {
+   "address": "505 Signal Street, Osaka",
+   "price": 1325000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 760,
+   "url": "/realty/home-133.html"
+  },
+  {
+   "address": "741 Orchard Street, Denver",
+   "price": 330000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 4170,
+   "url": "/realty/home-134.html"
+  },
+  {
+   "address": "939 Lantern Street, Cork",
+   "price": 980000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 2920,
+   "url": "/realty/home-135.html"
+  },
+  {
+   "address": "686 Lantern Street, Austin",
+   "price": 1190000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 3450,
+   "url": "/realty/home-136.html"
+  },
+  {
+   "address": "807 Meadow Street, Halifax",
+   "price": 1265000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 3060,
+   "url": "/realty/home-137.html"
+  },
+  {
+   "address": "1 Orchard Street, Ghent",
+   "price": 520000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 2600,
+   "url": "/realty/home-138.html"
+  },
+  {
+   "address": "888 Canyon Street, Osaka",
+   "price": 425000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 2090,
+   "url": "/realty/home-139.html"
+  },
+  {
+   "address": "171 Garden Street, Leeds",
+   "price": 975000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 2680,
+   "url": "/realty/home-140.html"
+  }
+ ],
+ "page-8.html": [
+  {
+   "address": "494 Meadow Street, Austin",
+   "price": 605000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 3010,
+   "url": "/realty/home-141.html"
+  },
+  {
+   "address": "620 Atlas Street, Bilbao",
+   "price": 1055000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 2400,
+   "url": "/realty/home-142.html"
+  },
+  {
+   "address": "127 Bridge Street, Lyon",
+   "price": 920000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 2260,
+   "url": "/realty/home-143.html"
+  },
+  {
+   "address": "914 Meadow Street, Austin",
+   "price": 1010000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 3330,
+   "url": "/realty/home-144.html"
+  },
+  {
+   "address": "970 Compass Street, Porto",
+   "price": 320000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 3530,
+   "url": "/realty/home-145.html"
+  },
+  {
+   "address": "404 Harbor Street, Ghent",
+   "price": 455000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 1650,
+   "url": "/realty/home-146.html"
+  },
+  {
+   "address": "385 Ember Street, Cork",
+   "price": 1240000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 1810,
+   "url": "/realty/home-147.html"
+  },
+  {
+   "address": "269 Ledger Street, Krak\u00f3w",
+   "price": 830000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 3890,
+   "url": "/realty/home-148.html"
+  },
+  {
+   "address": "835 Ember Street, Leeds",
+   "price": 1030000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1750,
+   "url": "/realty/home-149.html"
+  },
+  {
+   "address": "668 Signal Street, Lyon",
+   "price": 610000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 3820,
+   "url": "/realty/home-150.html"
+  },
+  {
+   "address": "61 Archive Street, Denver",
+   "price": 1045000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 3120,
+   "url": "/realty/home-151.html"
+  },
+  {
+   "address": "435 Canyon Street, Denver",
+   "price": 945000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 3360,
+   "url": "/realty/home-152.html"
+  },
+  {
+   "address": "623 Harbor Street, Bilbao",
+   "price": 230000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 3980,
+   "url": "/realty/home-153.html"
+  },
+  {
+   "address": "2 Orchard Street, Ghent",
+   "price": 520000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 3640,
+   "url": "/realty/home-154.html"
+  },
+  {
+   "address": "296 Lantern Street, Bilbao",
+   "price": 205000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 960,
+   "url": "/realty/home-155.html"
+  },
+  {
+   "address": "156 Orchard Street, Cork",
+   "price": 1035000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 1130,
+   "url": "/realty/home-156.html"
+  },
+  {
+   "address": "991 Bridge Street, Leeds",
+   "price": 1335000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 2110,
+   "url": "/realty/home-157.html"
+  },
+  {
+   "address": "352 Archive Street, Osaka",
+   "price": 955000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 2110,
+   "url": "/realty/home-158.html"
+  },
+  {
+   "address": "590 Compass Street, Austin",
+   "price": 1405000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 2220,
+   "url": "/realty/home-159.html"
+  },
+  {
+   "address": "669 Atlas Street, Cork",
+   "price": 250000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 1240,
+   "url": "/realty/home-160.html"
+  }
+ ],
+ "page-9.html": [
+  {
+   "address": "927 Canyon Street, Bilbao",
+   "price": 1055000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 3220,
+   "url": "/realty/home-161.html"
+  },
+  {
+   "address": "917 Atlas Street, Lyon",
+   "price": 1400000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 930,
+   "url": "/realty/home-162.html"
+  },
+  {
+   "address": "735 Harbor Street, Denver",
+   "price": 390000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 530,
+   "url": "/realty/home-163.html"
+  },
+  {
+   "address": "151 Ember Street, Ghent",
+   "price": 1230000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 2040,
+   "url": "/realty/home-164.html"
+  },
+  {
+   "address": "354 Bridge Street, Cork",
+   "price": 940000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 1290,
+   "url": "/realty/home-165.html"
+  },
+  {
+   "address": "505 Garden Street, Cork",
+   "price": 1400000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1930,
+   "url": "/realty/home-166.html"
+  },
+  {
+   "address": "601 Ledger Street, Lyon",
+   "price": 255000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 3910,
+   "url": "/realty/home-167.html"
+  },
+  {
+   "address": "284 Canyon Street, Austin",
+   "price": 280000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1830,
+   "url": "/realty/home-168.html"
+  },
+  {
+   "address": "466 Harbor Street, Halifax",
+   "price": 945000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 2920,
+   "url": "/realty/home-169.html"
+  },
+  {
+   "address": "312 Harbor Street, Porto",
+   "price": 1205000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 1090,
+   "url": "/realty/home-170.html"
+  },
+  {
+   "address": "156 Canyon Street, Halifax",
+   "price": 1020000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 1630,
+   "url": "/realty/home-171.html"
+  },
+  {
+   "address": "521 Ember Street, Denver",
+   "price": 310000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 920,
+   "url": "/realty/home-172.html"
+  },
+  {
+   "address": "61 Voyage Street, Lyon",
+   "price": 210000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 1750,
+   "url": "/realty/home-173.html"
+  },
+  {
+   "address": "966 Orchard Street, Cork",
+   "price": 1435000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2990,
+   "url": "/realty/home-174.html"
+  },
+  {
+   "address": "800 Bridge Street, Ghent",
+   "price": 475000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 1330,
+   "url": "/realty/home-175.html"
+  },
+  {
+   "address": "293 Atlas Street, Ghent",
+   "price": 1450000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 2950,
+   "url": "/realty/home-176.html"
+  },
+  {
+   "address": "982 Bridge Street, Bilbao",
+   "price": 195000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 1050,
+   "url": "/realty/home-177.html"
+  },
+  {
+   "address": "194 Lantern Street, Austin",
+   "price": 220000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 3900,
+   "url": "/realty/home-178.html"
+  },
+  {
+   "address": "860 Meadow Street, Porto",
+   "price": 1005000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1230,
+   "url": "/realty/home-179.html"
+  },
+  {
+   "address": "588 Archive Street, Austin",
+   "price": 1410000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 3150,
+   "url": "/realty/home-180.html"
+  }
+ ],
+ "page-10.html": [
+  {
+   "address": "706 Voyage Street, Lyon",
+   "price": 1285000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 2780,
+   "url": "/realty/home-181.html"
+  },
+  {
+   "address": "299 Ledger Street, Tallinn",
+   "price": 575000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 3250,
+   "url": "/realty/home-182.html"
+  },
+  {
+   "address": "882 Archive Street, Cork",
+   "price": 1085000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 960,
+   "url": "/realty/home-183.html"
+  },
+  {
+   "address": "262 Compass Street, Lyon",
+   "price": 500000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 2780,
+   "url": "/realty/home-184.html"
+  },
+  {
+   "address": "553 Meadow Street, Tallinn",
+   "price": 395000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 2470,
+   "url": "/realty/home-185.html"
+  },
+  {
+   "address": "618 Compass Street, Halifax",
+   "price": 835000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 3970,
+   "url": "/realty/home-186.html"
+  },
+  {
+   "address": "394 Lantern Street, Bilbao",
+   "price": 1350000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 1390,
+   "url": "/realty/home-187.html"
+  },
+  {
+   "address": "530 Bridge Street, Lyon",
+   "price": 825000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 3860,
+   "url": "/realty/home-188.html"
+  },
+  {
+   "address": "298 Archive Street, Ghent",
+   "price": 1465000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 4140,
+   "url": "/realty/home-189.html"
+  },
+  {
+   "address": "50 Lantern Street, Austin",
+   "price": 1115000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 1110,
+   "url": "/realty/home-190.html"
+  },
+  {
+   "address": "20 Bridge Street, Porto",
+   "price": 850000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 4060,
+   "url": "/realty/home-191.html"
+  },
+  {
+   "address": "530 Meadow Street, Denver",
+   "price": 310000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 3100,
+   "url": "/realty/home-192.html"
+  },
+  {
+   "address": "512 Harbor Street, Porto",
+   "price": 995000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 550,
+   "url": "/realty/home-193.html"
+  },
+  {
+   "address": "521 Compass Street, Tallinn",
+   "price": 720000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 3640,
+   "url": "/realty/home-194.html"
+  },
+  {
+   "address": "58 Lantern Street, Lyon",
+   "price": 785000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2770,
+   "url": "/realty/home-195.html"
+  },
+  {
+   "address": "7 Archive Street, Ghent",
+   "price": 230000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 1160,
+   "url": "/realty/home-196.html"
+  },
+  {
+   "address": "225 Atlas Street, Bilbao",
+   "price": 730000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 480,
+   "url": "/realty/home-197.html"
+  },
+  {
+   "address": "686 Bridge Street, Bilbao",
+   "price": 1175000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 3840,
+   "url": "/realty/home-198.html"
+  },
+  {
+   "address": "845 Bridge Street, Lyon",
+   "price": 1020000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 2050,
+   "url": "/realty/home-199.html"
+  },
+  {
+   "address": "162 Atlas Street, Leeds",
+   "price": 1135000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 3910,
+   "url": "/realty/home-200.html"
+  }
+ ],
+ "page-11.html": [
+  {
+   "address": "279 Canyon Street, Cork",
+   "price": 425000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 3280,
+   "url": "/realty/home-201.html"
+  },
+  {
+   "address": "922 Canyon Street, Osaka",
+   "price": 700000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3390,
+   "url": "/realty/home-202.html"
+  },
+  {
+   "address": "845 Lantern Street, Denver",
+   "price": 1315000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 3010,
+   "url": "/realty/home-203.html"
+  },
+  {
+   "address": "747 Canyon Street, Austin",
+   "price": 1200000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 580,
+   "url": "/realty/home-204.html"
+  },
+  {
+   "address": "851 Compass Street, Austin",
+   "price": 805000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 2950,
+   "url": "/realty/home-205.html"
+  },
+  {
+   "address": "551 Bridge Street, Halifax",
+   "price": 1165000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 3430,
+   "url": "/realty/home-206.html"
+  },
+  {
+   "address": "349 Atlas Street, Osaka",
+   "price": 770000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 2870,
+   "url": "/realty/home-207.html"
+  },
+  {
+   "address": "790 Harbor Street, Leeds",
+   "price": 250000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 3530,
+   "url": "/realty/home-208.html"
+  },
+  {
+   "address": "177 Archive Street, Austin",
+   "price": 1040000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 2250,
+   "url": "/realty/home-209.html"
+  },
+  {
+   "address": "534 Lantern Street, Austin",
+   "price": 905000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 2700,
+   "url": "/realty/home-210.html"
+  },
+  {
+   "address": "51 Compass Street, Austin",
+   "price": 905000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3650,
+   "url": "/realty/home-211.html"
+  },
+  {
+   "address": "513 Ember Street, Tallinn",
+   "price": 365000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 690,
+   "url": "/realty/home-212.html"
+  },
+  {
+   "address": "11 Harbor Street, Lyon",
+   "price": 720000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 2390,
+   "url": "/realty/home-213.html"
+  },
+  {
+   "address": "528 Ember Street, Ghent",
+   "price": 1110000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 4150,
+   "url": "/realty/home-214.html"
+  },
+  {
+   "address": "391 Garden Street, Halifax",
+   "price": 1025000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3780,
+   "url": "/realty/home-215.html"
+  },
+  {
+   "address": "854 Bridge Street, Denver",
+   "price": 955000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1730,
+   "url": "/realty/home-216.html"
+  },
+  {
+   "address": "643 Compass Street, Lyon",
+   "price": 1030000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 2210,
+   "url": "/realty/home-217.html"
+  },
+  {
+   "address": "875 Bridge Street, Osaka",
+   "price": 800000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1150,
+   "url": "/realty/home-218.html"
+  },
+  {
+   "address": "554 Ember Street, Porto",
+   "price": 650000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 3230,
+   "url": "/realty/home-219.html"
+  },
+  {
+   "address": "749 Canyon Street, Krak\u00f3w",
+   "price": 235000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 640,
+   "url": "/realty/home-220.html"
+  }
+ ],
+ "page-12.html": [
+  {
+   "address": "793 Garden Street, Osaka",
+   "price": 260000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 3190,
+   "url": "/realty/home-221.html"
+  },
+  {
+   "address": "484 Orchard Street, Cork",
+   "price": 1385000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1350,
+   "url": "/realty/home-222.html"
+  },
+  {
+   "address": "595 Meadow Street, Osaka",
+   "price": 1140000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1240,
+   "url": "/realty/home-223.html"
+  },
+  {
+   "address": "20 Meadow Street, Tallinn",
+   "price": 320000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 1280,
+   "url": "/realty/home-224.html"
+  },
+  {
+   "address": "838 Meadow Street, Krak\u00f3w",
+   "price": 980000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 3370,
+   "url": "/realty/home-225.html"
+  },
+  {
+   "address": "319 Archive Street, Cork",
+   "price": 415000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1940,
+   "url": "/realty/home-226.html"
+  },
+  {
+   "address": "703 Garden Street, Ghent",
+   "price": 590000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 3090,
+   "url": "/realty/home-227.html"
+  },
+  {
+   "address": "5 Atlas Street, Lyon",
+   "price": 1150000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 520,
+   "url": "/realty/home-228.html"
+  },
+  {
+   "address": "477 Compass Street, Osaka",
+   "price": 475000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 3330,
+   "url": "/realty/home-229.html"
+  },
+  {
+   "address": "495 Bridge Street, Bilbao",
+   "price": 1440000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 2280,
+   "url": "/realty/home-230.html"
+  },
+  {
+   "address": "537 Canyon Street, Leeds",
+   "price": 1455000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 1750,
+   "url": "/realty/home-231.html"
+  },
+  {
+   "address": "65 Voyage Street, Lyon",
+   "price": 410000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 540,
+   "url": "/realty/home-232.html"
+  },
+  {
+   "address": "520 Ember Street, Porto",
+   "price": 1395000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 950,
+   "url": "/realty/home-233.html"
+  },
+  {
+   "address": "589 Archive Street, Bilbao",
+   "price": 820000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 3520,
+   "url": "/realty/home-234.html"
+  },
+  {
+   "address": "442 Ledger Street, Austin",
+   "price": 980000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 810,
+   "url": "/realty/home-235.html"
+  },
+  {
+   "address": "90 Ember Street, Krak\u00f3w",
+   "price": 1065000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1350,
+   "url": "/realty/home-236.html"
+  },
+  {
+   "address": "615 Lantern Street, Lyon",
+   "price": 230000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1860,
+   "url": "/realty/home-237.html"
+  },
+  {
+   "address": "241 Canyon Street, Cork",
+   "price": 965000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 2080,
+   "url": "/realty/home-238.html"
+  },
+  {
+   "address": "947 River Street, Cork",
+   "price": 400000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1200,
+   "url": "/realty/home-239.html"
+  },
+  {
+   "address": "89 Atlas Street, Bilbao",
+   "price": 1480000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 3110,
+   "url": "/realty/home-240.html"
+  }
+ ],
+ "page-13.html": [
+  {
+   "address": "122 Canyon Street, Lyon",
+   "price": 435000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 1150,
+   "url": "/realty/home-241.html"
+  },
+  {
+   "address": "874 Canyon Street, Austin",
+   "price": 595000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 1740,
+   "url": "/realty/home-242.html"
+  },
+  {
+   "address": "609 Ember Street, Denver",
+   "price": 315000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 4100,
+   "url": "/realty/home-243.html"
+  },
+  {
+   "address": "726 Compass Street, Austin",
+   "price": 1460000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 3930,
+   "url": "/realty/home-244.html"
+  },
+  {
+   "address": "31 Ember Street, Krak\u00f3w",
+   "price": 190000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1910,
+   "url": "/realty/home-245.html"
+  },
+  {
+   "address": "474 Orchard Street, Osaka",
+   "price": 1395000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 2110,
+   "url": "/realty/home-246.html"
+  },
+  {
+   "address": "971 Voyage Street, Krak\u00f3w",
+   "price": 495000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 3170,
+   "url": "/realty/home-247.html"
+  },
+  {
+   "address": "578 Bridge Street, Halifax",
+   "price": 345000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1450,
+   "url": "/realty/home-248.html"
+  },
+  {
+   "address": "567 Ember Street, Osaka",
+   "price": 1435000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 1170,
+   "url": "/realty/home-249.html"
+  },
+  {
+   "address": "539 Orchard Street, Lyon",
+   "price": 925000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 600,
+   "url": "/realty/home-250.html"
+  },
+  {
+   "address": "170 Ember Street, Porto",
+   "price": 1060000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 2250,
+   "url": "/realty/home-251.html"
+  },
+  {
+   "address": "962 Bridge Street, Tallinn",
+   "price": 465000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 910,
+   "url": "/realty/home-252.html"
+  },
+  {
+   "address": "733 Canyon Street, Ghent",
+   "price": 1365000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3640,
+   "url": "/realty/home-253.html"
+  },
+  {
+   "address": "5 Atlas Street, Tallinn",
+   "price": 605000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 2600,
+   "url": "/realty/home-254.html"
+  },
+  {
+   "address": "517 Ember Street, Ghent",
+   "price": 690000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 3010,
+   "url": "/realty/home-255.html"
+  },
+  {
+   "address": "544 Signal Street, Denver",
+   "price": 1410000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 2240,
+   "url": "/realty/home-256.html"
+  },
+  {
+   "address": "374 Bridge Street, Cork",
+   "price": 710000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 990,
+   "url": "/realty/home-257.html"
+  },
+  {
+   "address": "953 Atlas Street, Porto",
+   "price": 995000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 880,
+   "url": "/realty/home-258.html"
+  },
+  {
+   "address": "922 Compass Street, Ghent",
+   "price": 1325000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 1650,
+   "url": "/realty/home-259.html"
+  },
+  {
+   "address": "869 Lantern Street, Austin",
+   "price": 615000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1960,
+   "url": "/realty/home-260.html"
+  }
+ ],
+ "page-14.html": [
+  {
+   "address": "668 Lantern Street, Krak\u00f3w",
+   "price": 645000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1940,
+   "url": "/realty/home-261.html"
+  },
+  {
+   "address": "415 Lantern Street, Tallinn",
+   "price": 1195000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 820,
+   "url": "/realty/home-262.html"
+  },
+  {
+   "address": "729 Voyage Street, Krak\u00f3w",
+   "price": 200000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1870,
+   "url": "/realty/home-263.html"
+  },
+  {
+   "address": "366 Compass Street, Tallinn",
+   "price": 675000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 2050,
+   "url": "/realty/home-264.html"
+  },
+  {
+   "address": "17 Atlas Street, Denver",
+   "price": 240000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 3880,
+   "url": "/realty/home-265.html"
+  },
+  {
+   "address": "531 Lantern Street, Bilbao",
+   "price": 495000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 2750,
+   "url": "/realty/home-266.html"
+  },
+  {
+   "address": "471 Meadow Street, Halifax",
+   "price": 420000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 2430,
+   "url": "/realty/home-267.html"
+  },
+  {
+   "address": "866 Meadow Street, Denver",
+   "price": 950000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 2600,
+   "url": "/realty/home-268.html"
+  },
+  {
+   "address": "546 Meadow Street, Bilbao",
+   "price": 1135000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2650,
+   "url": "/realty/home-269.html"
+  },
+  {
+   "address": "827 Compass Street, Halifax",
+   "price": 915000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 700,
+   "url": "/realty/home-270.html"
+  },
+  {
+   "address": "978 River Street, Austin",
+   "price": 1480000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 2130,
+   "url": "/realty/home-271.html"
+  },
+  {
+   "address": "469 Ember Street, Halifax",
+   "price": 1270000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 2730,
+   "url": "/realty/home-272.html"
+  },
+  {
+   "address": "280 Signal Street, Tallinn",
+   "price": 480000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 4150,
+   "url": "/realty/home-273.html"
+  },
+  {
+   "address": "293 Atlas Street, Cork",
+   "price": 495000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 3650,
+   "url": "/realty/home-274.html"
+  },
+  {
+   "address": "572 Canyon Street, Bilbao",
+   "price": 1155000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 760,
+   "url": "/realty/home-275.html"
+  },
+  {
+   "address": "85 Ledger Street, Ghent",
+   "price": 610000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 2590,
+   "url": "/realty/home-276.html"
+  },
+  {
+   "address": "197 Ledger Street, Bilbao",
+   "price": 1430000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 2000,
+   "url": "/realty/home-277.html"
+  },
+  {
+   "address": "160 Archive Street, Cork",
+   "price": 710000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 2360,
+   "url": "/realty/home-278.html"
+  },
+  {
+   "address": "851 Compass Street, Bilbao",
+   "price": 300000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 4180,
+   "url": "/realty/home-279.html"
+  },
+  {
+   "address": "792 Voyage Street, Porto",
+   "price": 710000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 3940,
+   "url": "/realty/home-280.html"
+  }
+ ],
+ "page-15.html": [
+  {
+   "address": "374 Garden Street, Cork",
+   "price": 790000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1650,
+   "url": "/realty/home-281.html"
+  },
+  {
+   "address": "970 Meadow Street, Bilbao",
+   "price": 385000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1470,
+   "url": "/realty/home-282.html"
+  },
+  {
+   "address": "687 Ledger Street, Austin",
+   "price": 850000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 1910,
+   "url": "/realty/home-283.html"
+  },
+  {
+   "address": "714 Lantern Street, Lyon",
+   "price": 820000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 1890,
+   "url": "/realty/home-284.html"
+  },
+  {
+   "address": "547 River Street, Ghent",
+   "price": 1190000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 890,
+   "url": "/realty/home-285.html"
+  },
+  {
+   "address": "356 Voyage Street, Austin",
+   "price": 415000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 2990,
+   "url": "/realty/home-286.html"
+  },
+  {
+   "address": "58 Garden Street, Tallinn",
+   "price": 695000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 3620,
+   "url": "/realty/home-287.html"
+  },
+  {
+   "address": "555 Harbor Street, Bilbao",
+   "price": 465000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1540,
+   "url": "/realty/home-288.html"
+  },
+  {
+   "address": "47 Canyon Street, Krak\u00f3w",
+   "price": 1425000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 1060,
+   "url": "/realty/home-289.html"
+  },
+  {
+   "address": "472 River Street, Osaka",
+   "price": 910000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 3680,
+   "url": "/realty/home-290.html"
+  },
+  {
+   "address": "839 Signal Street, Bilbao",
+   "price": 745000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 1350,
+   "url": "/realty/home-291.html"
+  },
+  {
+   "address": "450 Orchard Street, Austin",
+   "price": 1310000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2030,
+   "url": "/realty/home-292.html"
+  },
+  {
+   "address": "574 River Street, Cork",
+   "price": 475000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1830,
+   "url": "/realty/home-293.html"
+  },
+  {
+   "address": "587 Voyage Street, Osaka",
+   "price": 1365000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 740,
+   "url": "/realty/home-294.html"
+  },
+  {
+   "address": "67 Archive Street, Krak\u00f3w",
+   "price": 950000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 3260,
+   "url": "/realty/home-295.html"
+  },
+  {
+   "address": "226 Ember Street, Lyon",
+   "price": 795000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 3560,
+   "url": "/realty/home-296.html"
+  },
+  {
+   "address": "51 Ledger Street, Denver",
+   "price": 420000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 1180,
+   "url": "/realty/home-297.html"
+  },
+  {
+   "address": "572 Signal Street, Osaka",
+   "price": 500000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 3200,
+   "url": "/realty/home-298.html"
+  },
+  {
+   "address": "488 Compass Street, Tallinn",
+   "price": 1175000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 1030,
+   "url": "/realty/home-299.html"
+  },
+  {
+   "address": "726 Ledger Street, Osaka",
+   "price": 620000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 2390,
+   "url": "/realty/home-300.html"
+  }
+ ],
+ "page-16.html": [
+  {
+   "address": "211 Ember Street, Austin",
+   "price": 665000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 490,
+   "url": "/realty/home-301.html"
+  },
+  {
+   "address": "93 Lantern Street, Porto",
+   "price": 820000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 1770,
+   "url": "/realty/home-302.html"
+  },
+  {
+   "address": "372 Archive Street, Krak\u00f3w",
+   "price": 765000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 1360,
+   "url": "/realty/home-303.html"
+  },
+  {
+   "address": "560 Signal Street, Osaka",
+   "price": 1375000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 3250,
+   "url": "/realty/home-304.html"
+  },
+  {
+   "address": "378 River Street, Leeds",
+   "price": 675000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 1500,
+   "url": "/realty/home-305.html"
+  },
+  {
+   "address": "287 River Street, Porto",
+   "price": 575000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 2950,
+   "url": "/realty/home-306.html"
+  },
+  {
+   "address": "922 Orchard Street, Lyon",
+   "price": 995000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 590,
+   "url": "/realty/home-307.html"
+  },
+  {
+   "address": "983 Ember Street, Bilbao",
+   "price": 1310000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 2720,
+   "url": "/realty/home-308.html"
+  },
+  {
+   "address": "69 Voyage Street, Denver",
+   "price": 375000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 2270,
+   "url": "/realty/home-309.html"
+  },
+  {
+   "address": "564 Archive Street, Lyon",
+   "price": 785000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2690,
+   "url": "/realty/home-310.html"
+  },
+  {
+   "address": "711 Ember Street, Tallinn",
+   "price": 1345000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 2530,
+   "url": "/realty/home-311.html"
+  },
+  {
+   "address": "366 Lantern Street, Bilbao",
+   "price": 1140000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3080,
+   "url": "/realty/home-312.html"
+  },
+  {
+   "address": "788 Signal Street, Lyon",
+   "price": 1490000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 3730,
+   "url": "/realty/home-313.html"
+  },
+  {
+   "address": "942 Voyage Street, Krak\u00f3w",
+   "price": 1055000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 3840,
+   "url": "/realty/home-314.html"
+  },
+  {
+   "address": "392 Canyon Street, Lyon",
+   "price": 1340000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 3560,
+   "url": "/realty/home-315.html"
+  },
+  {
+   "address": "457 Voyage Street, Bilbao",
+   "price": 1315000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 1560,
+   "url": "/realty/home-316.html"
+  },
+  {
+   "address": "165 Garden Street, Porto",
+   "price": 490000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1180,
+   "url": "/realty/home-317.html"
+  },
+  {
+   "address": "518 Ledger Street, Porto",
+   "price": 705000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 2760,
+   "url": "/realty/home-318.html"
+  },
+  {
+   "address": "94 Compass Street, Austin",
+   "price": 1160000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 2100,
+   "url": "/realty/home-319.html"
+  },
+  {
+   "address": "861 Orchard Street, Halifax",
+   "price": 810000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 1380,
+   "url": "/realty/home-320.html"
+  }
+ ],
+ "page-17.html": [
+  {
+   "address": "335 Lantern Street, Krak\u00f3w",
+   "price": 985000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 3240,
+   "url": "/realty/home-321.html"
+  },
+  {
+   "address": "275 River Street, Krak\u00f3w",
+   "price": 1025000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 3000,
+   "url": "/realty/home-322.html"
+  },
+  {
+   "address": "698 Signal Street, Ghent",
+   "price": 315000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 2550,
+   "url": "/realty/home-323.html"
+  },
+  {
+   "address": "744 Garden Street, Tallinn",
+   "price": 1325000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 3200,
+   "url": "/realty/home-324.html"
+  },
+  {
+   "address": "449 Voyage Street, Halifax",
+   "price": 1255000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 1820,
+   "url": "/realty/home-325.html"
+  },
+  {
+   "address": "20 Meadow Street, Tallinn",
+   "price": 950000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 4150,
+   "url": "/realty/home-326.html"
+  },
+  {
+   "address": "718 Compass Street, Porto",
+   "price": 1490000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 680,
+   "url": "/realty/home-327.html"
+  },
+  {
+   "address": "56 River Street, Porto",
+   "price": 475000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 1310,
+   "url": "/realty/home-328.html"
+  },
+  {
+   "address": "802 Canyon Street, Ghent",
+   "price": 1365000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 3070,
+   "url": "/realty/home-329.html"
+  },
+  {
+   "address": "410 Voyage Street, Halifax",
+   "price": 1385000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 1190,
+   "url": "/realty/home-330.html"
+  },
+  {
+   "address": "597 Canyon Street, Lyon",
+   "price": 640000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 3240,
+   "url": "/realty/home-331.html"
+  },
+  {
+   "address": "591 Ember Street, Tallinn",
+   "price": 1155000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 3160,
+   "url": "/realty/home-332.html"
+  },
+  {
+   "address": "263 Voyage Street, Lyon",
+   "price": 1275000,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 3060,
+   "url": "/realty/home-333.html"
+  },
+  {
+   "address": "700 Ledger Street, Lyon",
+   "price": 795000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 1990,
+   "url": "/realty/home-334.html"
+  },
+  {
+   "address": "456 Meadow Street, Austin",
+   "price": 1405000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 1790,
+   "url": "/realty/home-335.html"
+  },
+  {
+   "address": "956 River Street, Krak\u00f3w",
+   "price": 825000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 950,
+   "url": "/realty/home-336.html"
+  },
+  {
+   "address": "90 Bridge Street, Austin",
+   "price": 1425000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1690,
+   "url": "/realty/home-337.html"
+  },
+  {
+   "address": "628 Signal Street, Austin",
+   "price": 1400000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1410,
+   "url": "/realty/home-338.html"
+  },
+  {
+   "address": "930 Harbor Street, Ghent",
+   "price": 1120000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 4080,
+   "url": "/realty/home-339.html"
+  },
+  {
+   "address": "573 Voyage Street, Krak\u00f3w",
+   "price": 320000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 1650,
+   "url": "/realty/home-340.html"
+  }
+ ],
+ "page-18.html": [
+  {
+   "address": "926 Archive Street, Leeds",
+   "price": 385000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 3740,
+   "url": "/realty/home-341.html"
+  },
+  {
+   "address": "749 Ledger Street, Leeds",
+   "price": 345000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 530,
+   "url": "/realty/home-342.html"
+  },
+  {
+   "address": "367 Ledger Street, Leeds",
+   "price": 1070000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 4140,
+   "url": "/realty/home-343.html"
+  },
+  {
+   "address": "229 Lantern Street, Leeds",
+   "price": 870000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1620,
+   "url": "/realty/home-344.html"
+  },
+  {
+   "address": "832 Meadow Street, Denver",
+   "price": 720000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 2450,
+   "url": "/realty/home-345.html"
+  },
+  {
+   "address": "660 River Street, Ghent",
+   "price": 965000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2030,
+   "url": "/realty/home-346.html"
+  },
+  {
+   "address": "391 Garden Street, Porto",
+   "price": 180000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 2250,
+   "url": "/realty/home-347.html"
+  },
+  {
+   "address": "905 Meadow Street, Lyon",
+   "price": 935000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 1270,
+   "url": "/realty/home-348.html"
+  },
+  {
+   "address": "907 River Street, Austin",
+   "price": 1250000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 3880,
+   "url": "/realty/home-349.html"
+  },
+  {
+   "address": "653 River Street, Cork",
+   "price": 665000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1760,
+   "url": "/realty/home-350.html"
+  },
+  {
+   "address": "325 Archive Street, Osaka",
+   "price": 565000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 1850,
+   "url": "/realty/home-351.html"
+  },
+  {
+   "address": "957 Canyon Street, Tallinn",
+   "price": 1340000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1580,
+   "url": "/realty/home-352.html"
+  },
+  {
+   "address": "788 Compass Street, Halifax",
+   "price": 855000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 3800,
+   "url": "/realty/home-353.html"
+  },
+  {
+   "address": "770 River Street, Ghent",
+   "price": 575000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 3740,
+   "url": "/realty/home-354.html"
+  },
+  {
+   "address": "174 Harbor Street, Halifax",
+   "price": 1270000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 1290,
+   "url": "/realty/home-355.html"
+  },
+  {
+   "address": "843 Canyon Street, Lyon",
+   "price": 1305000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 990,
+   "url": "/realty/home-356.html"
+  },
+  {
+   "address": "174 Garden Street, Lyon",
+   "price": 535000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 3430,
+   "url": "/realty/home-357.html"
+  },
+  {
+   "address": "922 Ledger Street, Porto",
+   "price": 970000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 2070,
+   "url": "/realty/home-358.html"
+  },
+  {
+   "address": "499 Lantern Street, Halifax",
+   "price": 265000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1530,
+   "url": "/realty/home-359.html"
+  },
+  {
+   "address": "904 Ledger Street, Ghent",
+   "price": 815000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 2000,
+   "url": "/realty/home-360.html"
+  }
+ ],
+ "page-19.html": [
+  {
+   "address": "204 Meadow Street, Krak\u00f3w",
+   "price": 1255000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 1370,
+   "url": "/realty/home-361.html"
+  },
+  {
+   "address": "908 Meadow Street, Cork",
+   "price": 1300000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 3370,
+   "url": "/realty/home-362.html"
+  },
+  {
+   "address": "646 River Street, Austin",
+   "price": 1365000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 1190,
+   "url": "/realty/home-363.html"
+  },
+  {
+   "address": "454 Signal Street, Lyon",
+   "price": 885000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 1220,
+   "url": "/realty/home-364.html"
+  },
+  {
+   "address": "456 Bridge Street, Porto",
+   "price": 1120000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 1240,
+   "url": "/realty/home-365.html"
+  },
+  {
+   "address": "463 Bridge Street, Halifax",
+   "price": 1020000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2520,
+   "url": "/realty/home-366.html"
+  },
+  {
+   "address": "125 Voyage Street, Leeds",
+   "price": 1375000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 3950,
+   "url": "/realty/home-367.html"
+  },
+  {
+   "address": "397 Compass Street, Porto",
+   "price": 715000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 4180,
+   "url": "/realty/home-368.html"
+  },
+  {
+   "address": "642 Garden Street, Halifax",
+   "price": 675000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 820,
+   "url": "/realty/home-369.html"
+  },
+  {
+   "address": "260 Orchard Street, Lyon",
+   "price": 1390000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1850,
+   "url": "/realty/home-370.html"
+  },
+  {
+   "address": "292 Garden Street, Leeds",
+   "price": 1205000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 3660,
+   "url": "/realty/home-371.html"
+  },
+  {
+   "address": "153 Lantern Street, Krak\u00f3w",
+   "price": 865000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 4050,
+   "url": "/realty/home-372.html"
+  },
+  {
+   "address": "979 Archive Street, Leeds",
+   "price": 1260000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 3650,
+   "url": "/realty/home-373.html"
+  },
+  {
+   "address": "331 Garden Street, Leeds",
+   "price": 565000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3400,
+   "url": "/realty/home-374.html"
+  },
+  {
+   "address": "642 Atlas Street, Porto",
+   "price": 840000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 2590,
+   "url": "/realty/home-375.html"
+  },
+  {
+   "address": "785 Ledger Street, Lyon",
+   "price": 830000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 970,
+   "url": "/realty/home-376.html"
+  },
+  {
+   "address": "792 Harbor Street, Krak\u00f3w",
+   "price": 750000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 1560,
+   "url": "/realty/home-377.html"
+  },
+  {
+   "address": "500 Harbor Street, Austin",
+   "price": 1170000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 1140,
+   "url": "/realty/home-378.html"
+  },
+  {
+   "address": "145 Meadow Street, Lyon",
+   "price": 845000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 490,
+   "url": "/realty/home-379.html"
+  },
+  {
+   "address": "53 Bridge Street, Bilbao",
+   "price": 1430000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 3590,
+   "url": "/realty/home-380.html"
+  }
+ ],
+ "page-20.html": [
+  {
+   "address": "651 Meadow Street, Austin",
+   "price": 265000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 1410,
+   "url": "/realty/home-381.html"
+  },
+  {
+   "address": "90 Canyon Street, Osaka",
+   "price": 1115000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 2770,
+   "url": "/realty/home-382.html"
+  },
+  {
+   "address": "842 Bridge Street, Ghent",
+   "price": 1475000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1960,
+   "url": "/realty/home-383.html"
+  },
+  {
+   "address": "48 Canyon Street, Cork",
+   "price": 290000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 1890,
+   "url": "/realty/home-384.html"
+  },
+  {
+   "address": "333 Garden Street, Denver",
+   "price": 1095000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 1770,
+   "url": "/realty/home-385.html"
+  },
+  {
+   "address": "228 Lantern Street, Porto",
+   "price": 865000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 4120,
+   "url": "/realty/home-386.html"
+  },
+  {
+   "address": "403 Orchard Street, Tallinn",
+   "price": 1455000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 870,
+   "url": "/realty/home-387.html"
+  },
+  {
+   "address": "568 Bridge Street, Krak\u00f3w",
+   "price": 890000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 1260,
+   "url": "/realty/home-388.html"
+  },
+  {
+   "address": "16 Orchard Street, Leeds",
+   "price": 1355000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 2400,
+   "url": "/realty/home-389.html"
+  },
+  {
+   "address": "365 Meadow Street, Porto",
+   "price": 485000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 2860,
+   "url": "/realty/home-390.html"
+  },
+  {
+   "address": "251 Ledger Street, Osaka",
+   "price": 630000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 950,
+   "url": "/realty/home-391.html"
+  },
+  {
+   "address": "383 Orchard Street, Halifax",
+   "price": 275000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 790,
+   "url": "/realty/home-392.html"
+  },
+  {
+   "address": "399 River Street, Leeds",
+   "price": 625000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 840,
+   "url": "/realty/home-393.html"
+  },
+  {
+   "address": "255 Bridge Street, Cork",
+   "price": 375000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 460,
+   "url": "/realty/home-394.html"
+  },
+  {
+   "address": "790 Archive Street, Bilbao",
+   "price": 1235000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 2830,
+   "url": "/realty/home-395.html"
+  },
+  {
+   "address": "60 Garden Street, Tallinn",
+   "price": 1405000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 1750,
+   "url": "/realty/home-396.html"
+  },
+  {
+   "address": "134 Voyage Street, Porto",
+   "price": 1205000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2910,
+   "url": "/realty/home-397.html"
+  },
+  {
+   "address": "890 River Street, Tallinn",
+   "price": 1405000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1610,
+   "url": "/realty/home-398.html"
+  },
+  {
+   "address": "150 Compass Street, Cork",
+   "price": 560000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 1490,
+   "url": "/realty/home-399.html"
+  },
+  {
+   "address": "785 Atlas Street, Leeds",
+   "price": 915000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3830,
+   "url": "/realty/home-400.html"
+  }
+ ],
+ "page-21.html": [
+  {
+   "address": "132 River Street, Denver",
+   "price": 1425000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 1160,
+   "url": "/realty/home-401.html"
+  },
+  {
+   "address": "18 Harbor Street, Denver",
+   "price": 1495000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 2620,
+   "url": "/realty/home-402.html"
+  },
+  {
+   "address": "794 Harbor Street, Cork",
+   "price": 1485000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 3560,
+   "url": "/realty/home-403.html"
+  },
+  {
+   "address": "530 Voyage Street, Osaka",
+   "price": 1315000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2090,
+   "url": "/realty/home-404.html"
+  },
+  {
+   "address": "589 Atlas Street, Ghent",
+   "price": 1165000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 1960,
+   "url": "/realty/home-405.html"
+  },
+  {
+   "address": "101 Ember Street, Porto",
+   "price": 280000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 1590,
+   "url": "/realty/home-406.html"
+  },
+  {
+   "address": "644 Lantern Street, Krak\u00f3w",
+   "price": 1075000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 1140,
+   "url": "/realty/home-407.html"
+  },
+  {
+   "address": "799 Orchard Street, Denver",
+   "price": 1200000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 2670,
+   "url": "/realty/home-408.html"
+  },
+  {
+   "address": "668 Meadow Street, Bilbao",
+   "price": 590000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1150,
+   "url": "/realty/home-409.html"
+  },
+  {
+   "address": "136 Atlas Street, Cork",
+   "price": 225000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 510,
+   "url": "/realty/home-410.html"
+  },
+  {
+   "address": "823 Ember Street, Austin",
+   "price": 1390000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 1910,
+   "url": "/realty/home-411.html"
+  },
+  {
+   "address": "866 Ember Street, Halifax",
+   "price": 350000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 2060,
+   "url": "/realty/home-412.html"
+  },
+  {
+   "address": "295 Harbor Street, Leeds",
+   "price": 910000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 680,
+   "url": "/realty/home-413.html"
+  },
+  {
+   "address": "450 Canyon Street, Cork",
+   "price": 1230000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 2990,
+   "url": "/realty/home-414.html"
+  },
+  {
+   "address": "299 Ember Street, Osaka",
+   "price": 515000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 2920,
+   "url": "/realty/home-415.html"
+  },
+  {
+   "address": "638 Lantern Street, Krak\u00f3w",
+   "price": 1010000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 1630,
+   "url": "/realty/home-416.html"
+  },
+  {
+   "address": "124 Lantern Street, Krak\u00f3w",
+   "price": 1285000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 1590,
+   "url": "/realty/home-417.html"
+  },
+  {
+   "address": "55 Archive Street, Tallinn",
+   "price": 1375000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 3520,
+   "url": "/realty/home-418.html"
+  },
+  {
+   "address": "268 Garden Street, Tallinn",
+   "price": 1355000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 3760,
+   "url": "/realty/home-419.html"
+  },
+  {
+   "address": "373 Ember Street, Austin",
+   "price": 340000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 1590,
+   "url": "/realty/home-420.html"
+  }
+ ],
+ "page-22.html": [
+  {
+   "address": "889 Compass Street, Denver",
+   "price": 1020000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 1980,
+   "url": "/realty/home-421.html"
+  },
+  {
+   "address": "867 Bridge Street, Cork",
+   "price": 990000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 480,
+   "url": "/realty/home-422.html"
+  },
+  {
+   "address": "164 Canyon Street, Krak\u00f3w",
+   "price": 1160000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 1950,
+   "url": "/realty/home-423.html"
+  },
+  {
+   "address": "709 Ledger Street, Porto",
+   "price": 1415000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 2600,
+   "url": "/realty/home-424.html"
+  },
+  {
+   "address": "457 Compass Street, Cork",
+   "price": 1125000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 4160,
+   "url": "/realty/home-425.html"
+  },
+  {
+   "address": "344 Orchard Street, Osaka",
+   "price": 1225000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 1510,
+   "url": "/realty/home-426.html"
+  },
+  {
+   "address": "415 Signal Street, Austin",
+   "price": 1135000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1830,
+   "url": "/realty/home-427.html"
+  },
+  {
+   "address": "725 Bridge Street, Austin",
+   "price": 1275000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 2900,
+   "url": "/realty/home-428.html"
+  },
+  {
+   "address": "5 Ledger Street, Porto",
+   "price": 895000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 2750,
+   "url": "/realty/home-429.html"
+  },
+  {
+   "address": "103 River Street, Krak\u00f3w",
+   "price": 770000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 1920,
+   "url": "/realty/home-430.html"
+  },
+  {
+   "address": "391 Voyage Street, Lyon",
+   "price": 265000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 580,
+   "url": "/realty/home-431.html"
+  },
+  {
+   "address": "161 Garden Street, Osaka",
+   "price": 1265000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 3670,
+   "url": "/realty/home-432.html"
+  },
+  {
+   "address": "680 Voyage Street, Osaka",
+   "price": 1270000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 720,
+   "url": "/realty/home-433.html"
+  },
+  {
+   "address": "87 Canyon Street, Lyon",
+   "price": 345000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 3260,
+   "url": "/realty/home-434.html"
+  },
+  {
+   "address": "506 River Street, Lyon",
+   "price": 1285000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 2210,
+   "url": "/realty/home-435.html"
+  },
+  {
+   "address": "238 River Street, Halifax",
+   "price": 955000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1110,
+   "url": "/realty/home-436.html"
+  },
+  {
+   "address": "105 Harbor Street, Bilbao",
+   "price": 585000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 1900,
+   "url": "/realty/home-437.html"
+  },
+  {
+   "address": "16 Archive Street, Porto",
+   "price": 300000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 1200,
+   "url": "/realty/home-438.html"
+  },
+  {
+   "address": "705 Lantern Street, Tallinn",
+   "price": 1005000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2880,
+   "url": "/realty/home-439.html"
+  },
+  {
+   "address": "391 Canyon Street, Halifax",
+   "price": 305000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 1160,
+   "url": "/realty/home-440.html"
+  }
+ ],
+ "page-23.html": [
+  {
+   "address": "905 Atlas Street, Halifax",
+   "price": 1335000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 540,
+   "url": "/realty/home-441.html"
+  },
+  {
+   "address": "51 Harbor Street, Porto",
+   "price": 1230000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 3710,
+   "url": "/realty/home-442.html"
+  },
+  {
+   "address": "567 Ledger Street, Austin",
+   "price": 800000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 3150,
+   "url": "/realty/home-443.html"
+  },
+  {
+   "address": "243 Voyage Street, Denver",
+   "price": 420000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 3110,
+   "url": "/realty/home-444.html"
+  },
+  {
+   "address": "538 Compass Street, Tallinn",
+   "price": 1440000,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 2670,
+   "url": "/realty/home-445.html"
+  },
+  {
+   "address": "211 River Street, Lyon",
+   "price": 845000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1600,
+   "url": "/realty/home-446.html"
+  },
+  {
+   "address": "960 Garden Street, Osaka",
+   "price": 750000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3380,
+   "url": "/realty/home-447.html"
+  },
+  {
+   "address": "805 Voyage Street, Denver",
+   "price": 410000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 2350,
+   "url": "/realty/home-448.html"
+  },
+  {
+   "address": "353 Ember Street, Ghent",
+   "price": 1035000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 2260,
+   "url": "/realty/home-449.html"
+  },
+  {
+   "address": "134 River Street, Osaka",
+   "price": 200000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1570,
+   "url": "/realty/home-450.html"
+  },
+  {
+   "address": "859 Orchard Street, Leeds",
+   "price": 315000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 3890,
+   "url": "/realty/home-451.html"
+  },
+  {
+   "address": "127 Signal Street, Austin",
+   "price": 1485000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 1890,
+   "url": "/realty/home-452.html"
+  },
+  {
+   "address": "439 Ledger Street, Austin",
+   "price": 395000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 1050,
+   "url": "/realty/home-453.html"
+  },
+  {
+   "address": "13 Compass Street, Bilbao",
+   "price": 1025000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 3620,
+   "url": "/realty/home-454.html"
+  },
+  {
+   "address": "90 Compass Street, Bilbao",
+   "price": 515000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3840,
+   "url": "/realty/home-455.html"
+  },
+  {
+   "address": "231 Meadow Street, Krak\u00f3w",
+   "price": 205000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1060,
+   "url": "/realty/home-456.html"
+  },
+  {
+   "address": "411 Compass Street, Austin",
+   "price": 420000,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 1070,
+   "url": "/realty/home-457.html"
+  },
+  {
+   "address": "379 Harbor Street, Tallinn",
+   "price": 320000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 3430,
+   "url": "/realty/home-458.html"
+  },
+  {
+   "address": "921 Archive Street, Leeds",
+   "price": 610000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 590,
+   "url": "/realty/home-459.html"
+  },
+  {
+   "address": "90 Garden Street, Porto",
+   "price": 1385000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 3710,
+   "url": "/realty/home-460.html"
+  }
+ ],
+ "page-24.html": [
+  {
+   "address": "166 Bridge Street, Denver",
+   "price": 445000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1810,
+   "url": "/realty/home-461.html"
+  },
+  {
+   "address": "474 Orchard Street, Ghent",
+   "price": 290000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 770,
+   "url": "/realty/home-462.html"
+  },
+  {
+   "address": "642 Ember Street, Porto",
+   "price": 1260000,
+   "beds": 1,
+   "baths": 3,
+   "sqft": 1430,
+   "url": "/realty/home-463.html"
+  },
+  {
+   "address": "334 Meadow Street, Denver",
+   "price": 515000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2140,
+   "url": "/realty/home-464.html"
+  },
+  {
+   "address": "368 Lantern Street, Tallinn",
+   "price": 455000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 2870,
+   "url": "/realty/home-465.html"
+  },
+  {
+   "address": "822 Ledger Street, Ghent",
+   "price": 335000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 2200,
+   "url": "/realty/home-466.html"
+  },
+  {
+   "address": "667 Archive Street, Austin",
+   "price": 425000,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 1000,
+   "url": "/realty/home-467.html"
+  },
+  {
+   "address": "64 Archive Street, Leeds",
+   "price": 545000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 3980,
+   "url": "/realty/home-468.html"
+  },
+  {
+   "address": "663 Voyage Street, Lyon",
+   "price": 1330000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 4020,
+   "url": "/realty/home-469.html"
+  },
+  {
+   "address": "82 Archive Street, Porto",
+   "price": 405000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 3390,
+   "url": "/realty/home-470.html"
+  },
+  {
+   "address": "275 Harbor Street, Denver",
+   "price": 1160000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 1680,
+   "url": "/realty/home-471.html"
+  },
+  {
+   "address": "166 Garden Street, Krak\u00f3w",
+   "price": 295000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 1330,
+   "url": "/realty/home-472.html"
+  },
+  {
+   "address": "553 Signal Street, Lyon",
+   "price": 920000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1280,
+   "url": "/realty/home-473.html"
+  },
+  {
+   "address": "465 Canyon Street, Austin",
+   "price": 740000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1900,
+   "url": "/realty/home-474.html"
+  },
+  {
+   "address": "341 Compass Street, Ghent",
+   "price": 365000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 2530,
+   "url": "/realty/home-475.html"
+  },
+  {
+   "address": "452 Meadow Street, Tallinn",
+   "price": 885000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 4000,
+   "url": "/realty/home-476.html"
+  },
+  {
+   "address": "572 Meadow Street, Lyon",
+   "price": 1385000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 620,
+   "url": "/realty/home-477.html"
+  },
+  {
+   "address": "419 Harbor Street, Bilbao",
+   "price": 520000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 4120,
+   "url": "/realty/home-478.html"
+  },
+  {
+   "address": "166 Meadow Street, Osaka",
+   "price": 1030000,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 2590,
+   "url": "/realty/home-479.html"
+  },
+  {
+   "address": "265 Orchard Street, Denver",
+   "price": 1320000,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 2840,
+   "url": "/realty/home-480.html"
+  }
+ ],
+ "page-25.html": [
+  {
+   "address": "952 Ledger Street, Krak\u00f3w",
+   "price": 660000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 1110,
+   "url": "/realty/home-481.html"
+  },
+  {
+   "address": "831 Orchard Street, Tallinn",
+   "price": 985000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 650,
+   "url": "/realty/home-482.html"
+  },
+  {
+   "address": "568 Ember Street, Bilbao",
+   "price": 1415000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 3050,
+   "url": "/realty/home-483.html"
+  },
+  {
+   "address": "868 Atlas Street, Cork",
+   "price": 1350000,
+   "beds": 1,
+   "baths": 4,
+   "sqft": 4060,
+   "url": "/realty/home-484.html"
+  },
+  {
+   "address": "242 Voyage Street, Porto",
+   "price": 880000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2130,
+   "url": "/realty/home-485.html"
+  },
+  {
+   "address": "782 Compass Street, Bilbao",
+   "price": 1125000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 2860,
+   "url": "/realty/home-486.html"
+  },
+  {
+   "address": "181 Meadow Street, Krak\u00f3w",
+   "price": 1215000,
+   "beds": 2,
+   "baths": 3,
+   "sqft": 3830,
+   "url": "/realty/home-487.html"
+  },
+  {
+   "address": "720 Orchard Street, Cork",
+   "price": 870000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1480,
+   "url": "/realty/home-488.html"
+  },
+  {
+   "address": "851 Ember Street, Austin",
+   "price": 1355000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 770,
+   "url": "/realty/home-489.html"
+  },
+  {
+   "address": "294 River Street, Austin",
+   "price": 290000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 3510,
+   "url": "/realty/home-490.html"
+  },
+  {
+   "address": "908 Lantern Street, Denver",
+   "price": 425000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 3110,
+   "url": "/realty/home-491.html"
+  },
+  {
+   "address": "470 Signal Street, Lyon",
+   "price": 1275000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1470,
+   "url": "/realty/home-492.html"
+  },
+  {
+   "address": "820 River Street, Porto",
+   "price": 650000,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 1730,
+   "url": "/realty/home-493.html"
+  },
+  {
+   "address": "254 Meadow Street, Porto",
+   "price": 800000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1360,
+   "url": "/realty/home-494.html"
+  },
+  {
+   "address": "256 Canyon Street, Krak\u00f3w",
+   "price": 355000,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 2400,
+   "url": "/realty/home-495.html"
+  },
+  {
+   "address": "585 Signal Street, Porto",
+   "price": 655000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 3500,
+   "url": "/realty/home-496.html"
+  },
+  {
+   "address": "934 Canyon Street, Bilbao",
+   "price": 795000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 970,
+   "url": "/realty/home-497.html"
+  },
+  {
+   "address": "268 Orchard Street, Denver",
+   "price": 690000,
+   "beds": 6,
+   "baths": 1,
+   "sqft": 870,
+   "url": "/realty/home-498.html"
+  },
+  {
+   "address": "506 Garden Street, Tallinn",
+   "price": 790000,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 2600,
+   "url": "/realty/home-499.html"
+  },
+  {
+   "address": "144 Lantern Street, Bilbao",
+   "price": 545000,
+   "beds": 2,
+   "baths": 4,
+   "sqft": 2930,
+   "url": "/realty/home-500.html"
+  }
+ ]
+}

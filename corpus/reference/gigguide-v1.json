@@ -1,0 +1,37 @@
+{
+ "item_selector": "li.event",
+ "next_page_selector": "a.next",
+ "fields": [
+  {
+   "name": "name",
+   "selector": "strong"
+  },
+  {
+   "name": "date",
+   "selector": ".when",
+   "type": "date",
+   "date_format": "%a %d %B %Y"
+  },
+  {
+   "name": "venue",
+   "selector": ".where",
+   "regex": "^(.+),"
+  },
+  {
+   "name": "city",
+   "selector": ".where",
+   "regex": ", (.+)$"
+  },
+  {
+   "name": "price",
+   "selector": ".from",
+   "type": "number"
+  },
+  {
+   "name": "url",
+   "selector": "a",
+   "attr": "href",
+   "type": "url"
+  }
+ ]
+}
