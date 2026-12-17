@@ -1,13 +1,11 @@
 # Template Scraper: the model writes the recipe once per layout, a cheap runner does the pages
 
-Showcase project (not client work). Scraping with a model on every page costs tokens on every page, forever. This system calls the model once per site layout:
+Showcase project (not client work). Scraping with a model on every page costs tokens on every page, forever. This system calls the model once per site layout.
 
-1. The model studies 2 sample pages and writes an extraction template: CSS selectors plus small value rules.
-2. The template is checked on the samples before it is stored.
-3. A Rust (or Python) runner applies it to every page at no model cost.
-4. When a site changes its layout, fill rates drop. The run is flagged, and the model repairs the template from the old version and fresh pages.
-
-Claude (production) / qwen3.5:4b on Ollama (local) · Rust runner (scraper, reqwest, tokio, fancy-regex) · Python runner (selectolax) · Playwright for JavaScript pages · FastAPI · PostgreSQL 17 · React 19 + shadcn/ui · Terraform (AWS ECS, EventBridge, S3)
+- **Template:** the model studies 2 sample pages and writes an extraction template: CSS selectors plus small value rules.
+- **Check:** the template is checked on the samples before it is stored.
+- **Run:** a Rust (or Python) runner applies it to every page at no model cost.
+- **Repair:** when a site changes its layout, fill rates drop; the run is flagged and the model repairs the template from the old version and fresh pages.
 
 ![Site detail](docs/screenshots/03-site-repaired.png)
 
@@ -26,15 +24,7 @@ Measured with **qwen3.5:4b** (a 4-billion-parameter local model, thinking on) on
 | pantry | recipes; "by" labels, "4.5 stars (210)" | 4 | **100%** |
 | bookshelf | books; truncated titles, star ratings as CSS classes | 4 | failed the checks after 4 attempts: **flagged, not stored** |
 
-**Every template that passed the checks was 100% exact.** The checks caught each wrong template the model produced, so it was sent back with the raw values, not stored. While building, eight new checks came from real model mistakes:
-- a lazy regex capturing one letter
-- a salary missing its x1000
-- a name cut at the first space
-- a yes/no field stuck on one value
-- invalid CSS
-- keys packed into `attr`
-- truncated text
-- a label left in the value
+**Every template that passed the checks was 100% exact.** The checks caught each wrong template the model produced, so it was sent back with the raw values, not stored (see What testing found).
 
 **Layout change and repair** (3 sites redesigned; the old template is run on the new layout)
 
@@ -62,6 +52,21 @@ The baseline, where the same model extracts from every page directly, was exact 
 | Parse throughput, one thread, 10,000 pages | Rust **9,842 pages/s**, Python (selectolax) 2,771 pages/s |
 | HTTP crawl, 3,000 pages from the test web (Docker network) | Rust **2,099 pages/s** at concurrency 32, 0 errors; Python 770 pages/s (sequential) |
 | Tests | 32 pytest: extraction rules, every check, the retry and merge loop, onboard, run, drift, repair on Postgres with the live test web, Rust parity |
+
+## What testing found
+
+While building, eight new checks came from real model mistakes:
+
+1. A lazy regex capturing one letter
+2. A salary missing its x1000
+3. A name cut at the first space
+4. A yes/no field stuck on one value
+5. Invalid CSS
+6. Keys packed into `attr`
+7. Truncated text
+8. A label left in the value
+
+One site in six (bookshelf) and one repair in three failed with the 4B model. Both were flagged, not stored silently.
 
 ## How it works
 
@@ -99,35 +104,32 @@ Problems go back to the model with the raw values each failing rule read. If eve
 
 **JavaScript pages.** The sampler compares the raw HTML with the rendered DOM. When JavaScript builds the items, the site is marked `render=browser`, sampled with Playwright, and run by the Python runner with Chromium.
 
+Stack: Claude (production) / qwen3.5:4b on Ollama (local) · Rust runner (scraper, reqwest, tokio, fancy-regex) · Python runner (selectolax) · Playwright for JavaScript pages · FastAPI · PostgreSQL 17 · React 19 + shadcn/ui · Terraform (AWS ECS, EventBridge, S3)
+
 ## Screenshots
 
-| | |
-|---|---|
-| ![Sites](docs/screenshots/01-sites.png) Sites, active template version, pages run | ![Browser site](docs/screenshots/02-site-browser.png) A site fetched with a headless browser |
-| ![Repaired](docs/screenshots/03-site-repaired.png) Layout change caught, template v2 written, diff against v1 | ![Eval](docs/screenshots/04-eval.png) Accuracy per site and cost per 1,000 pages |
+<!-- gallery:screenshots:start -->
+4 screenshots from local runs (showcase, not client data).
+
+<table>
+<tr><td width="50%" valign="top"><a href="docs/screenshots/01-sites.png"><img src="docs/screenshots/01-sites.png" alt="Sites, active template version, pages run"></a><br><sub>Sites, active template version, pages run</sub></td><td width="50%" valign="top"><a href="docs/screenshots/02-site-browser.png"><img src="docs/screenshots/02-site-browser.png" alt="A site fetched with a headless browser"></a><br><sub>A site fetched with a headless browser</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="docs/screenshots/03-site-repaired.png"><img src="docs/screenshots/03-site-repaired.png" alt="Layout change caught, template v2 written, diff against v1"></a><br><sub>Layout change caught, template v2 written, diff against v1</sub></td><td width="50%" valign="top"><a href="docs/screenshots/04-eval.png"><img src="docs/screenshots/04-eval.png" alt="Accuracy per site and cost per 1,000 pages"></a><br><sub>Accuracy per site and cost per 1,000 pages</sub></td></tr>
+</table>
+<!-- gallery:screenshots:end -->
 
 ## Architecture
 
-![Containers](docs/diagrams/2-containers.png)
+<!-- gallery:architecture:start -->
+Nine draw.io diagrams; source in `docs/diagrams/architecture.drawio`. Click for full size.
 
-All 9 diagrams are pages of [docs/diagrams/architecture.drawio](docs/diagrams/architecture.drawio). They come from `scripts/generate_diagrams.py`.
+<table>
+<tr><td width="33%" valign="top"><a href="docs/diagrams/1-context.png"><img src="docs/diagrams/1-context.png" alt="1. System context"></a><br><sub>1. System context</sub></td><td width="33%" valign="top"><a href="docs/diagrams/2-containers.png"><img src="docs/diagrams/2-containers.png" alt="2. Containers"></a><br><sub>2. Containers</sub></td><td width="33%" valign="top"><a href="docs/diagrams/3-deployment.png"><img src="docs/diagrams/3-deployment.png" alt="3. Deployment (AWS)"></a><br><sub>3. Deployment (AWS)</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="docs/diagrams/4-data-flow.png"><img src="docs/diagrams/4-data-flow.png" alt="4. Data flow"></a><br><sub>4. Data flow</sub></td><td width="33%" valign="top"><a href="docs/diagrams/5-sequence.png"><img src="docs/diagrams/5-sequence.png" alt="5. Sequence: drift and repair"></a><br><sub>5. Sequence: drift and repair</sub></td><td width="33%" valign="top"><a href="docs/diagrams/6-use-cases.png"><img src="docs/diagrams/6-use-cases.png" alt="6. Use cases"></a><br><sub>6. Use cases</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="docs/diagrams/7-modules.png"><img src="docs/diagrams/7-modules.png" alt="7. Modules"></a><br><sub>7. Modules</sub></td><td width="33%" valign="top"><a href="docs/diagrams/8-data-model.png"><img src="docs/diagrams/8-data-model.png" alt="8. ERD"></a><br><sub>8. ERD</sub></td><td width="33%" valign="top"><a href="docs/diagrams/9-state-machines.png"><img src="docs/diagrams/9-state-machines.png" alt="9. State machines"></a><br><sub>9. State machines</sub></td></tr>
+</table>
+<!-- gallery:architecture:end -->
 
-1. [context](docs/diagrams/1-context.png)
-2. [containers](docs/diagrams/2-containers.png)
-3. [AWS deployment](docs/diagrams/3-deployment-aws.png)
-4. [data flow](docs/diagrams/4-data-flow.png)
-5. [sequence: drift and repair with failure paths](docs/diagrams/5-sequence.png)
-6. [use cases](docs/diagrams/6-use-cases.png)
-7. [modules](docs/diagrams/7-modules.png)
-8. [ERD](docs/diagrams/8-erd.png)
-9. [state machines](docs/diagrams/9-state-machines.png)
-
-Decisions in [docs/adr](docs/adr):
-
-- a template per layout, not records per page
-- validate before storing
-- two runners with one rule set
-- Postgres as the store and the repair queue
+Diagram source is generated by `scripts/generate_diagrams.py`.
 
 ## Run it
 
@@ -156,7 +158,7 @@ The test web (`corpus/sites`) has 6 invented sites:
 
 `corpus/reference` holds hand-written templates for every layout, used by the parity and runner tests.
 
-## Deploy
+## Cloud version
 
 `deploy/terraform` (`terraform validate` passes):
 
@@ -176,11 +178,14 @@ CI (`.github/workflows/ci.yml`):
 - images with Trivy
 - Terraform validate
 
-## Todo (needs the owner)
+## Decisions
 
-- GitHub Actions billing: CI is committed but has not run.
-- Claude API key and a spending yes, to run the eval on `claude-opus-5-5`.
-- AWS account for the deploy.
+<!-- gallery:decisions:start -->
+- [0001. The model writes a template per layout, not records per page](docs/adr/0001-template-not-per-page.md)
+- [0002. A template is stored only after it passes checks on the samples](docs/adr/0002-validate-before-store.md)
+- [0003. Two runners, one rule set: Rust for scale, Python for browser pages](docs/adr/0003-two-runners.md)
+- [0004. Postgres as template store and repair queue](docs/adr/0004-store-and-repair-queue.md)
+<!-- gallery:decisions:end -->
 
 ## Limits
 
@@ -188,3 +193,9 @@ CI (`.github/workflows/ci.yml`):
 - One site in six (bookshelf) and one repair in three failed with that model. Both were flagged, not stored silently, which is the behaviour that matters in production; a larger model or a human edit closes them.
 - Test sites are generated. Real sites add anti-bot measures, consent banners and A/B layouts.
 - No proxy rotation or CAPTCHA handling, on purpose.
+
+### Todo (needs the owner)
+
+- GitHub Actions billing: CI is committed but has not run.
+- Claude API key and a spending yes, to run the eval on `claude-opus-5-5`.
+- AWS account for the deploy.

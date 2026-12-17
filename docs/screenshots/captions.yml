@@ -1,0 +1,4 @@
+01-sites.png: "Sites, active template version, pages run"
+02-site-browser.png: "A site fetched with a headless browser"
+03-site-repaired.png: "Layout change caught, template v2 written, diff against v1"
+04-eval.png: "Accuracy per site and cost per 1,000 pages"
